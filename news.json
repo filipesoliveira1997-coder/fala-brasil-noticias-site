@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:51:20.229231+00:00",
+  "updated_at": "2026-12-04T17:02:05.255290+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -13,6 +13,132 @@
   ],
   "articles": [
     {
+      "id": "comit-gestor-da-internet-no-brasil-regular-redes-sociai-18b70a0885d369",
+      "category": "Brasil",
+      "title": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\" - Agência Brasil",
+      "snippet": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\" Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNTdoRnpJTEJRSlI2eVg0YjdqTEVwQ1U3cll5TV9GU25NeU9LM0toZzFNWDQ3MTVwMjFaR0wzNEx3alRsRUlLM2JtaXpBdzEza0ZuM0hrcXdfZzZxby1hNjdCTm9CX3FJaUdweld1SUFkNl9MU1M4RDdGMGRtTENKci0yZS1WOWctU09nYjljbmhYY1IzSkJQeG83YXNiN2o0UkZUeHJTTjZyWHFsNDZRUWtQb01wLXZlT2lJNlZsWQ?oc=5",
+      "published": "2026-12-04T16:40:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\" Agência Brasil",
+      "summary": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\" Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "cnn-brasil-e-itatiaia-transmitem-strasbourg-x-lorient-s-d6ddb9e8a05bcd",
+      "category": "Esportes",
+      "title": "CNN Brasil e Itatiaia transmitem Strasbourg x Lorient; saiba mais - CNN Brasil",
+      "snippet": "CNN Brasil e Itatiaia transmitem Strasbourg x Lorient; saiba mais CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMDhLRHpKajJvNGVET2pjRXdiLXlsQWNZakM1OWk4cmRuSUlGYnhESE9UYlk4MFlJaFlMZVJWOEpOMHlnVHNxZTduZkFPT1lQYVkwZVFHbjhETHk5RFdtTG92Ykx4Ukp2cEFjZ1lYVFI0a1NoV2d1eElwRzJYdnVrMVlLYTZ5UlV0LTZJNnVZUFlBTnozRkZ2VFhBR2JfaHdhMWhNZy1tbHZRdnZOOURNMDJQMWRjSnB0cFRwT3FRVFZ1Y2RNR2hoMUt2bWw0UQ?oc=5",
+      "published": "2026-12-04T15:34:11+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "CNN Brasil e Itatiaia transmitem Strasbourg x Lorient; saiba mais CNN Brasil",
+      "summary": "CNN Brasil e Itatiaia transmitem Strasbourg x Lorient; saiba mais CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "leila-abre-o-jogo-sobre-interesse-do-palmeiras-em-danil-434ff3c8216f4e",
+      "category": "Esportes",
+      "title": "Leila abre o jogo sobre interesse do Palmeiras em Danilo, do Botafogo - CNN Brasil",
+      "snippet": "Leila abre o jogo sobre interesse do Palmeiras em Danilo, do Botafogo CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXBNZi16UkFYQkNxamY5WlZueDFDcFV2dHRzYUxteTM4QmdaeGUxWVhrT0kyRkNTZTZwV3kxdk5fSEZZOFMwbVFudDltLW9pU216a1ZXN0I4MXJaWkhVMlozTnpSNkliWDdoSWxiaFNPX2xHUVdZUnB5YmxrRS1IOV80cVl3OGxjcXNEbDFqQlBIWG1Ba3VkSXEtT1FNX2tNbThscXRMTG9zMXNFamVTVlpGSVY0aXZNMnpJc2syQnI2N00?oc=5",
+      "published": "2026-12-04T14:49:35+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Leila abre o jogo sobre interesse do Palmeiras em Danilo, do Botafogo CNN Brasil",
+      "summary": "Leila abre o jogo sobre interesse do Palmeiras em Danilo, do Botafogo CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "n-o-gostei-das-elei-es-no-brasil-mas-gosto-do-lula-diz--f9030e362dc8cb",
+      "category": "Brasil",
+      "title": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump - Folha de S.Paulo",
+      "snippet": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump Folha de S.Paulo",
+      "source": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmFWQmpGVXAxNFZfRGhmLWE3ODh6YlFWTHNrWWNLVG1leG0wa21Yc25PUzdUTllLTzBlSFhHZk8xTEVvS25YZ2ltUVF0M1ltODBTVHQxcUJLUkxnc1ZuRm1iLUtlSHZtNklVeEx6MHVaUFhEbzNEZGY0ZTd5TW5nd2JVMXNJdk1UNndaUHJaZGV3RnNDdGtNaU1SNXlLQXY0bldSMUJQVUl1YVhOdVppMA?oc=5",
+      "published": "2026-12-04T14:26:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump Folha de S.Paulo",
+      "summary": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump Folha de S.Paulo",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "policiais-federais-veem-modelo-de-seguran-a-arcaico-e-c-42bb02d2bcce12",
+      "category": "Polícia",
+      "title": "Policiais federais veem modelo de segurança arcaico e cobram modernização - CNN Brasil",
+      "snippet": "Policiais federais veem modelo de segurança arcaico e cobram modernização CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVml6TzJscHg1RXNGYW5CRnQydTBEQ1lEbGVRNmlMaTRQWWZ2TEFlc3VhN2U5ZFRVZFNta0RhZkJxU0ZxVzVXcHVlVHZFTXFPUXU0V3d2TmtLVnFCVU9oY19zVlU0aEdfU3VvdlMyZW5JSDl1V0g0ZzZoRU10VjZjWHo4NVJ6RFBBYTVwa3lxb3EyclRaaEFRNktEcDdqeld3Tk1Rcy1FTGh4aXpMZmdCMjJUYmpOdjIybEctQ2FObC1ueXEtbkxzeF9Taw?oc=5",
+      "published": "2026-12-04T14:19:56+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Policiais federais veem modelo de segurança arcaico e cobram modernização CNN Brasil",
+      "summary": "Policiais federais veem modelo de segurança arcaico e cobram modernização CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "mundo-not-cias-rtp-not-cias-rtp-d8a2e9d0ab7021",
+      "category": "Mundo",
+      "title": "Mundo | Notícias | RTP Notícias - RTP",
+      "snippet": "Mundo | Notícias | RTP Notícias RTP",
+      "source": "RTP",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KMk1sa2FHVXRmTHluaExmYmtENzJSTWd3eDBUQ0RJRW42THV2SHM0SXVpX0k5cTJFRm41VG9hcjJhbGVfVG5YNQ?oc=5",
+      "published": "2026-12-04T14:15:36+00:00",
+      "image": "",
+      "tone": "blue",
+      "dek": "Mundo | Notícias | RTP Notícias RTP",
+      "summary": "Mundo | Notícias | RTP Notícias RTP",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "policiais-federais-elogiam-escolha-de-alckmin-para-segu-2541e87a8ea91e",
+      "category": "Polícia",
+      "title": "Policiais federais elogiam escolha de Alckmin para Segurança Pública - Metrópoles",
+      "snippet": "Policiais federais elogiam escolha de Alckmin para Segurança Pública Metrópoles",
+      "source": "Metrópoles",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFk2T1BKbzZNVWd6blVpSWJua01sSWJNcFJkc2loUFdzaU0zRElNbi1tejBYaGg1SlRZVjlNV2ZVZjZpQnlhV0VDeGMzckhOXzFka1JtdHh4Q3FDaW1yYWg3dGZGREZjeFpkYVRfLUZoNUlJbS1WTTZQM3B4Z0I4SE1SbFpQUm5qYzhhME56UDFRa241RlBlQ1VHVG1KcU91SHJqVEh5R0tDMUl1VllRa1Zn?oc=5",
+      "published": "2026-12-04T13:30:00+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Policiais federais elogiam escolha de Alckmin para Segurança Pública Metrópoles",
+      "summary": "Policiais federais elogiam escolha de Alckmin para Segurança Pública Metrópoles",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "brasil-tira-3-4-milh-es-de-pessoas-da-pobreza-em-2025-t-5b8e0ffea2df02",
+      "category": "Brasil",
+      "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8% - Agência de Notícias - IBGE",
+      "snippet": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8% Agência de Notícias - IBGE",
+      "source": "Agência de Notícias - IBGE",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxONE5NbWJweXVhSW9ZUzJRb2VhaW5TbkxTUzI3TU4xaW54UlFXVVlFVnNXQTl4X2RCRlNJN1lHa1FDTUl3alBLSmozcXQwZC1XZWZ1aV9SRmdjRnBhaVVYaVJFWWxvVllocWhLTFVWa1J1T2JhUlprdnd1UDNxS3RSb1EzMkh2SElnVldVYU1oWHZjVGFjVUduY3JyVGgxTGVhMi0yd3NyMkt2ZDB2bUw1d0tZRnhiQnpMX2R2LTRnaUhqcEc2alFZNnBtU0VGdUc0NjVxYkxURUwwVFJxdHFHV2FVRVhJMTB3UWhjbHRyQUl4MEhDdGh4Wm5oVQ?oc=5",
+      "published": "2026-12-04T13:00:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8% Agência de Notícias - IBGE",
+      "summary": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8% Agência de Notícias - IBGE",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "kremlin-autoriza-e-brasil-deve-realizar-visita-jogadora-7c554048e63bb9",
+      "category": "Brasil",
+      "title": "Kremlin autoriza e Brasil deve realizar visita à jogadora presa na Rússia - ICL Notícias",
+      "snippet": "Kremlin autoriza e Brasil deve realizar visita à jogadora presa na Rússia ICL Notícias",
+      "source": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jaG1FbGlrSXdhX1NMdzJQYXREakhjRTNOcEhMaTdaWndKa0YyNzhDcVcydk4tbVl0TkJDV2RGbFV6X1hqWXNRS3lqX0M2NTFuWGhMUnpYUGlVek50d0VlYUZjLUZtTDB5YzJmZUo1OXZlUFdjNmQ3cm1YbEdIQQ?oc=5",
+      "published": "2026-12-04T08:40:13+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Kremlin autoriza e Brasil deve realizar visita à jogadora presa na Rússia ICL Notícias",
+      "summary": "Kremlin autoriza e Brasil deve realizar visita à jogadora presa na Rússia ICL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "quang-ninh-est-criando-um-ecossistema-para-ci-ncia-e-te-ad02f0264a0855",
       "category": "Tecnologia",
       "title": "Quang Ninh está criando um ecossistema para ciência e tecnologia, inovação e transformação digital. - Vietnam.vn",
@@ -24,6 +150,20 @@
       "tone": "purple",
       "dek": "Quang Ninh está criando um ecossistema para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
       "summary": "Quang Ninh está criando um ecossistema para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "ao-vivo-jogo-aberto-projeta-palmeiras-e-gr-mio-na-final-01f810350dcf3b",
+      "category": "Esportes",
+      "title": "AO VIVO: Jogo Aberto projeta Palmeiras e Grêmio na final da Copa do Brasil - Band",
+      "snippet": "AO VIVO: Jogo Aberto projeta Palmeiras e Grêmio na final da Copa do Brasil Band",
+      "source": "Band",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUl0Vk1HbmdrVjBwdVBiNW5IYi1vSVc2SzZ1QzJrZm83VzI2V3lTb1dZWjZjNlNxOUZKT1dPWVNpVGFsQkVrbVkwU0lsZjRvYllKYXg1QnF0bDU0RWw0bWRwX1daZUFidGozUklUSmQtT0RKQklYOHl4dUJaZ1JZcEpiQml3aHJ3bmR2VjlLY2c4RE9lSkcwUXRENC1UZw?oc=5",
+      "published": "2026-12-04T03:04:03+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "AO VIVO: Jogo Aberto projeta Palmeiras e Grêmio na final da Copa do Brasil Band",
+      "summary": "AO VIVO: Jogo Aberto projeta Palmeiras e Grêmio na final da Copa do Brasil Band",
       "summary_by": "descrição da fonte"
     },
     {
@@ -139,6 +279,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "mcti-investe-r-616-milh-es-em-pesquisa-e-inova-o-na-bah-0c5c0bbf2099a7",
+      "category": "Tecnologia",
+      "title": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação - GOV.BR",
+      "snippet": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação GOV.BR",
+      "source": "GOV.BR",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNUdqQURSLW5jSnAtYjB6S2hjakx1MnVoakNxclFDRldNZ3JlbE5Bb183eXpqUWJkM21VaHpxdDF5RUpvQVlXSkZNUFo2ZjFwYXRNQTJyZ0FiOGZKdzRkcGd6SFVKTXg5UEF3TWdYZDYyS0U2RXEyRERHN2owbldlenJfd2Fwb2wzNzJyVGhIYXBpZjAwZk9JZnExckNYaWxaS3FMTF9FeGFEdXdTV1FFX1VGMlptSXhpZzgtdFB1VQ?oc=5",
+      "published": "2026-12-03T19:38:21+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação GOV.BR",
+      "summary": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação GOV.BR",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "conectar-recursos-de-conhecimento-e-fomentar-a-colabora-918cb8b783d4bc",
       "category": "Tecnologia",
       "title": "Conectar recursos de conhecimento e fomentar a colaboração editorial na era digital. - Vietnam.vn",
@@ -150,6 +304,20 @@
       "tone": "purple",
       "dek": "Conectar recursos de conhecimento e fomentar a colaboração editorial na era digital. Vietnam.vn",
       "summary": "Conectar recursos de conhecimento e fomentar a colaboração editorial na era digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "demora-de-trabuco-em-anunciar-equipe-e-medidas-pesa-sob-f7a556519aa8a0",
+      "category": "Economia",
+      "title": "Demora de Trabuco em anunciar equipe e medidas pesa sobre o mercado - CNN Brasil",
+      "snippet": "Demora de Trabuco em anunciar equipe e medidas pesa sobre o mercado CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZFdReVhQcjZmT3hsc2NBeDJDbTN3SEwxTkpjLW8yLUVwcW5tOWZpX3pIWUdYRER2QlFMM214RVZ6S29xLTRRVWw5LUgzU0NIVC1ZWlBXUjV6T0xzOVVqamV6YjFoR0tOaGNUMER0aEcydVFkWnpRUTRCX1EtMGxRRGpLS2VyODZ5cHk1bHNSLUNnbDhwbHdrMnNKMDk3c1ozZDBqTldYLWRRUWFQcTl3VlBJMl9pRFctLXNZT0JYUm9jNlNJZUthQWNjOGs5cEZuMUNtaHhJbUk1bktROXJz?oc=5",
+      "published": "2026-12-03T16:46:22+00:00",
+      "image": "",
+      "tone": "gold",
+      "dek": "Demora de Trabuco em anunciar equipe e medidas pesa sobre o mercado CNN Brasil",
+      "summary": "Demora de Trabuco em anunciar equipe e medidas pesa sobre o mercado CNN Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -181,6 +349,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "prefeitura-de-niter-i-oferece-mais-de-1600-vagas-em-cur-2e5b413b16163f",
+      "category": "Tecnologia",
+      "title": "Prefeitura de Niterói oferece mais de 1600 vagas em cursos gratuitos nas Plataformas Digitais - Prefeitura Municipal de Niterói",
+      "snippet": "Prefeitura de Niterói oferece mais de 1600 vagas em cursos gratuitos nas Plataformas Digitais Prefeitura Municipal de Niterói",
+      "source": "Prefeitura Municipal de Niterói",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMUkwNmZzMjE4cWEwTkdJc00tV3RMdjktZkVLaE96WHdKTGxFQzM1Y1JmWlgwWTFzR0lmdWxYQ0dEZGR0TmpfS29WVGlMb3JVS2NWRmNCMWJNNEJ4ME14anZmMXNLSGdaVklkQzhPb21QMUc2Q0gtZnYxSkdlaFUyUUpjeUpuSFBaMUp4WlZpTVJaMnB6UVZXMFAwMVFkNEhBR3ZZdVlfYmJVdUFxUlBwT2JMelcxcW1EZU9TYg?oc=5",
+      "published": "2026-12-03T14:43:42+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Prefeitura de Niterói oferece mais de 1600 vagas em cursos gratuitos nas Plataformas Digitais Prefeitura Municipal de Niterói",
+      "summary": "Prefeitura de Niterói oferece mais de 1600 vagas em cursos gratuitos nas Plataformas Digitais Prefeitura Municipal de Niterói",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "do-futebol-aos-esportes-eletr-nicos-e-dos-esportes-elet-1236438dc54b96",
       "category": "Esportes",
       "title": "Do futebol aos esportes eletrônicos e dos esportes eletrônicos ao futebol: governança e integridade nas parcerias esportivas no Brasil - iGaming Brazil",
@@ -192,6 +374,20 @@
       "tone": "teal",
       "dek": "Do futebol aos esportes eletrônicos e dos esportes eletrônicos ao futebol: governança e integridade nas parcerias esportivas no Brasil iGaming Brazil",
       "summary": "Do futebol aos esportes eletrônicos e dos esportes eletrônicos ao futebol: governança e integridade nas parcerias esportivas no Brasil iGaming Brazil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "por-que-cientistas-est-o-mudando-a-forma-como-medimos-o-4a65eb13eaa1d3",
+      "category": "Brasil",
+      "title": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo - BBC",
+      "snippet": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wWmcyRVRGa3NTRnhvRXdqVVFnZnRyMUZWdDhvbFNEY01mc1pQY0ZiZFN3aTQ1Tzdwa0VkUmcwNmJ5X1Vpa2wxSVVQVmdyTFYzejg2Y1h0NE14WHNFSXktRHZ6a9IBaEFVX3lxTE5JVWQzdHRyS1JrOTJjRTV5XzhXbkFoU0FQOTVwSUJXYmZkTWpCUktoZzlKWl9YdWFhQWg3eEg2VHNOaS1vd2Vja0M1VTF2Tmk1TlhUTXcxS0hCWXhqdlNCSTZ4bHlUX2JW?oc=5",
+      "published": "2026-12-03T11:14:25+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo BBC",
+      "summary": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo BBC",
       "summary_by": "descrição da fonte"
     },
     {
@@ -318,6 +514,20 @@
       "tone": "",
       "dek": "Bicampeão mundial pelo São Paulo, Palhinha morre em acidente de carro Agência Brasil",
       "summary": "Bicampeão mundial pelo São Paulo, Palhinha morre em acidente de carro Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "brasil-se-destaca-em-f-rum-cient-fico-e-pr-mio-de-inova-4882dc43005b52",
+      "category": "Tecnologia",
+      "title": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia - GOV.BR",
+      "snippet": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia GOV.BR",
+      "source": "GOV.BR",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQXlfRWZ3UVpLOG5URWR1SW13R1ZYeFJsUS1MLVBjZGlaS3FzSThQellQa3ZvSXFqMnRXdm9RdXU3cVEtWlJZODc5ZDUxV0hNWDhJY2tNZTdld0N5XzJjU3JXcEdmWHNxZG9IeDJ1cVFabjBGTkJhcnlHNnVnazFGMjBRbmhvNXdXZkI5M0RGMFRZa3pzelVrWWtBT2NzaW9yQTBlbmRGejdGRlkyMkFjWXZYTGFaVVVwNVpNcXo2aEVhcFBDbHJaWHN0dE9ZemtxVDFFWjctYw?oc=5",
+      "published": "2026-12-02T20:02:04+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia GOV.BR",
+      "summary": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia GOV.BR",
       "summary_by": "descrição da fonte"
     },
     {
@@ -573,63 +783,22 @@
       "summary_by": "descrição da fonte"
     },
     {
-      "id": "presidente-do-flamengo-defende-reduzir-rebaixamento-de--db492b8be63586",
-      "category": "Esportes",
-      "title": "Presidente do Flamengo defende reduzir rebaixamento de 4 para 2 clubes - TV Sim Brasil",
-      "snippet": "Presidente do Flamengo defende reduzir rebaixamento de 4 para 2 clubes TV Sim Brasil",
-      "source": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVkNBT3AyM0gtYS1xRGY4c2tDeWg2X0xyVWJwMnVmM2VCRGtNRllUOURlbnByZDBvUHhOLU9tcWdNZFQ3ZWw3OE1LODRWY2pwSHhLd3dJajAwQ3l0aEZROC1DYmFydFZZQ0ZuTUVpNzc2eDJNaGlPeGtJRExGc3ZWVm10d1FjTXhLVHNIUkYtTGFHSlJ5SlVZMzBIY24xWUxGSklwSzA4cFQydUllMWs0?oc=5",
-      "published": "2026-12-01T16:46:31+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Presidente do Flamengo defende reduzir rebaixamento de 4 para 2 clubes TV Sim Brasil",
-      "summary": "Presidente do Flamengo defende reduzir rebaixamento de 4 para 2 clubes TV Sim Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "pela-primeira-vez-em-40-anos-brasil-registra-queda-em-i-2d927aebbac000",
-      "category": "Brasil",
-      "title": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade - GOV.BR",
-      "snippet": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade GOV.BR",
-      "source": "GOV.BR",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOURsNWhaeHVxMTJYQmlFWkR1M1E1RXFOX0RIb0lLXzJ5WVlPWTc2SlRtVlhQQ21WY0stb0szVGdqZ2c2aDlDMTJDdnBDMkhQVWdBLWVZR0tvX01URl9uMGxZNDVqZGkwaVdNWDEwaHBBNWhYTkxMZWNZdTFldGQ3ZHljcDJkdUQ3dXh3SUtiWHA3dFpSclBZaW05bkliZDBBN2JlU1RWamp3RUs2WGxXSVBmOTNWVUh1Sk9XOGlfRW9mNGdVYVJNOFlkSEpSQ2hROHlvTU5BOXJNYmk2WjVwREVMLVplWDFDQU1uUnduWmF5a01CRlE?oc=5",
-      "published": "2026-12-01T16:32:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade GOV.BR",
-      "summary": "Pela primeira vez em 40 anos, Brasil registra queda em infecções pelo HIV, casos de aids e mortalidade GOV.BR",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "espm-lan-a-gradua-o-que-une-administra-o-e-economia-em--973b1308c0baf9",
+      "id": "mercado-j-prev-retra-o-da-economia-brasileira-fecomerci-94768b424a16b9",
       "category": "Economia",
-      "title": "ESPM lança graduação que une Administração e Economia em quatro anos - InfoMoney",
-      "snippet": "ESPM lança graduação que une Administração e Economia em quatro anos InfoMoney",
-      "source": "InfoMoney",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUhpME0tY1JQYzhJMXRjMmRTQUtnSkp0azRpdFF0b1l6dVVIRTAzT00zVUhxVDJPQUVfUklNdUx6R2dEQkJUcm8xUXdhbFFzdldJNUo5QWw5bG1Qd1I5VXk1YWE2WGtCZ1JLNkhmV0tPZm81UjQ1VUxoOVpaZXI4eU5Idjh6Tkk0RWYzaXo4LTlReC02QnliSVJfSXI2eUpqSDZsRzhGQnI3Z9IBrwFBVV95cUxNUEt2REg1SXhIQ1NzQWZhOFB3LS12Mzl4cExUYlZzUG9uMnlQTmgyN2hnUjJXckRjdVJ0WFpWVlJCcXFLUVJoRmFFSEVHTFp6YmhObjViWVdtbXk1RzJ1NV91a1VpejRJMDZrNjBVQXF0c29pcHdkT2hiaTh0Rk9NcTg3emtaMjZRbEtncmpydy1zMURHNWpOSm1LWEdNYklqWElGcDNFdnpvMHhqbFlN?oc=5",
-      "published": "2026-12-01T14:17:00+00:00",
+      "title": "Mercado já prevê retração da economia brasileira - FecomercioSP",
+      "snippet": "Mercado já prevê retração da economia brasileira FecomercioSP",
+      "source": "FecomercioSP",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOekFMeHR6aS1JUFQ1d1I5elVxa1kzTmNEZ2UwTGVGanRNSFFzb2ZpVTVCY3U4Q0tSU3BZWVlOWVkzVHQ5akVHMUlOaTVROHFUSlFnVDNpU3gwdlZsYnFJVW5TSnpMNDl1RjY4R3Y4X3RUWFZLTHZJYVBMd2Z3NVJrcE9SOTgtRnBIV2RwSThvU1dxNTlkNURRMDhycVR2ZHdMV05odGw1dGZPUFJUTlNQQ0VsUmZIMk1seGFYaGZsVTNGZnJxU01ib0k2dDBFWXRxZ1p4VnBjMGFpRVhQdXZ6QmtOMnliUHMyOXZ4Rjc3MGFXNDNUdUtOUHVWZjRlWHZTbFQ1Yi03bVdLWVV1eERvV0xLOFVDVHdha1BZMW1TX0ZBUFdPdm1rZ2l2dktqS1o0TjZhUlExWXQ2T00?oc=5",
+      "published": "2026-12-01T17:45:19+00:00",
       "image": "",
       "tone": "gold",
-      "dek": "ESPM lança graduação que une Administração e Economia em quatro anos InfoMoney",
-      "summary": "ESPM lança graduação que une Administração e Economia em quatro anos InfoMoney",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "o-pequeno-e-rico-pa-s-europeu-que-atrai-onda-de-brasile-f093c8b21461d5",
-      "category": "Brasil",
-      "title": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida' - BBC",
-      "snippet": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida' BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE41U0FKX0RfY0x4OFdqb1VWV1JjTnRRVGpfUzREMHEwbmJnWjBGQWotOEgtVzEtSlpLUDR3Sk1OOEtUMHJaVTNVRWNGSk1yOVJGazVOU2RjODFrR1pFeFB3WjFZc9IBaEFVX3lxTE9td3ZpZEZSaFZ5QVlkRldzQ0dZSnpYYzd3TlI1MEVpRWJieVRhcEJXQzVzZG1GMmp6UTdDLUdXbzJ6dlg0RkUyaGR0cmlDcG94UDVqMGJMZkFOSU5XWkFWeW5XSmc0VzEz?oc=5",
-      "published": "2026-12-01T09:48:07+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida' BBC",
-      "summary": "O pequeno e rico país europeu que atrai onda de brasileiros com 'cidadania herdada': 'Mudou minha vida' BBC",
+      "dek": "Mercado já prevê retração da economia brasileira FecomercioSP",
+      "summary": "Mercado já prevê retração da economia brasileira FecomercioSP",
       "summary_by": "descrição da fonte"
     }
   ],
   "feed_warnings": [
-    "Brasil: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Brasil+not%C3%ADcias&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+    "Entretenimento: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=entretenimento+cultura+m%C3%BAsica+cinema+Brasil&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+    "Saúde e bem-estar: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=sa%C3%BAde+ci%C3%AAncia+bem+estar+Brasil&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
   ]
 }
