@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:00:29.934051+00:00",
+  "updated_at": "2026-12-05T10:46:03.243024+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,76 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "futebol-feminino-brasil-goleia-coreia-do-sul-na-estreia-0d7e642905baa6",
+      "category": "Esportes",
+      "title": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series - CNN Brasil",
+      "snippet": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc1BfSjg3bHRteHh2MXBmSXZoR0g3dGppU0lYbEtCWm5ucnhOeVFweWRpR2plbzVfSzJmckhwQXN4dlVKdEZueURhQW1nVTZmREdnTEt5aGNXeUxISTdYeU9Zd2FvLTIxdGtkMkxtLWVYd2ltZjk0SXJxalhENzBWNmVJRHh3ekI4TkxCY3pzeDdkT2J1eUkwemdjRFFEOHFLemZfbXdqUXhzbnIxYzE2SzFKYUM5TGxtVnlYQ1RTYjZrenZiSUVwSDFaMnd5b01wb0E?oc=5",
+      "published": "2026-12-05T09:15:09+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
+      "summary": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "futebol-feminino-brasil-perde-para-jap-o-por-4-a-3-no-l-fc49ba397d7233",
+      "category": "Esportes",
+      "title": "Futebol feminino: Brasil perde para Japão por 4 a 3 no último jogo de 2026 - CNN Brasil",
+      "snippet": "Futebol feminino: Brasil perde para Japão por 4 a 3 no último jogo de 2026 CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZFNwVEJyME1GM3QyRjhCb0NaNmFLcmxkend4bWM1TkR1MjhPRm0zREJtek5UMXpVbTJqVGVLYk05NTRqbElnV2VJRllwYl93eG5TOVFOVWw2UDNTVlVDZk9SZHJHdnRsb2k4OWdvOHhmbWhXQXNhbG93aTR3NDM0QWRiQ19wa2lqT0VWZnRzODEwUVJROFNsanFNTVVNM2U1ZXFteEtRRE8xOFJ6Z1JDWjJiX3RlNEVXMkNRSw?oc=5",
+      "published": "2026-12-05T08:29:04+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Futebol feminino: Brasil perde para Japão por 4 a 3 no último jogo de 2026 CNN Brasil",
+      "summary": "Futebol feminino: Brasil perde para Japão por 4 a 3 no último jogo de 2026 CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "brasil-v-a-o-de-trump-para-desmontar-o-mercosul-icl-not-2c9accb2cd2432",
+      "category": "Brasil",
+      "title": "Brasil vê ação de Trump para desmontar o Mercosul - ICL Notícias",
+      "snippet": "Brasil vê ação de Trump para desmontar o Mercosul ICL Notícias",
+      "source": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVTNSVUJ4SWloY0NEWmZQdmVVOUFLQTB4TUtXWk5UTkg2TlZyX2RYVDVQZGFBRDJNT0pkUWVsWVBhU1R3MEJtT0UzNzJVWVdJR254TnhtYmJiS09oRDUxcXZnRnFRNHNpZEdqOGlNWEQzSE43NENnemNITFRLXzFwSFNLVEx6WXBDX0NyLWNNZ1o2eHpzYnJHMWl2WnRUVjFBdEs3bk1zTUNsWkE?oc=5",
+      "published": "2026-12-05T07:38:19+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil vê ação de Trump para desmontar o Mercosul ICL Notícias",
+      "summary": "Brasil vê ação de Trump para desmontar o Mercosul ICL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "revers-o-no-fluxo-migrat-rio-de-venezuelanos-ainda-n-o--23c05266d09127",
+      "category": "Brasil",
+      "title": "Reversão no fluxo migratório de venezuelanos ainda não se reflete no Brasil - Folha de S.Paulo",
+      "snippet": "Reversão no fluxo migratório de venezuelanos ainda não se reflete no Brasil Folha de S.Paulo",
+      "source": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbTlrUlNRSGVXYmR0cURsb3E2cDdjSHY4WWktMWpNdlNrZjJDdUJtVXQyMGUzTmdIU0RNQ2IxTFJrdUZWOHkySmhsYVAyRVhrYzJ1NjNvQ2ZCVUxtNVRSYURNWkUwUWpWRms2Ui1zaVBWOGlteXdtRS1yeEt4enppS19pdGFqcjlsMnhoa3JUVzNKNzU1WjVQOEdGTzNEaTVXVkkxQXpJTmw0N1BVOXVsSDMyYkZhSGFmZVE1NGVOU055QjQ?oc=5",
+      "published": "2026-12-05T02:00:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Reversão no fluxo migratório de venezuelanos ainda não se reflete no Brasil Folha de S.Paulo",
+      "summary": "Reversão no fluxo migratório de venezuelanos ainda não se reflete no Brasil Folha de S.Paulo",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "governo-amplia-a-es-contra-queimadas-na-regi-o-norte-ag-dc8c1d21eb604f",
+      "category": "Brasil",
+      "title": "Governo amplia ações contra queimadas na Região Norte - Agência Brasil",
+      "snippet": "Governo amplia ações contra queimadas na Região Norte Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXpsTTVZbG5WM0d6d3Y3QnZtUTAyMk5iYmRPTWEwSWd1aUFzMVZLV1VTc2JZMnV1S2tENk1lbUlIV3poQjhpOHp0bUctQ1IwRjFMaGIybF9FVF9rbUZiM1JaVHV1bjBQWHJFV3pTVDZleE1aVF9uWklVZjdwRWFlMkhTRTgwVEVpMGpOOTJId0psRGxya25rdzc4U3ZVMVZJT1pxTXdkcHU2SnV1SFRHSUc4ZlBuVnc?oc=5",
+      "published": "2026-12-05T00:33:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Governo amplia ações contra queimadas na Região Norte Agência Brasil",
+      "summary": "Governo amplia ações contra queimadas na Região Norte Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "trump-reconhece-que-huang-estava-despreparado-durante-a-effcb87ef41fcf",
       "category": "Brasil",
@@ -38,20 +108,6 @@
       "tone": "teal",
       "dek": "CBF lança Futebol do Brasil, nova marca de suas competições nacionais eLimeira",
       "summary": "CBF lança Futebol do Brasil, nova marca de suas competições nacionais eLimeira",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "futebol-feminino-brasil-goleia-coreia-do-sul-na-estreia-0d7e642905baa6",
-      "category": "Esportes",
-      "title": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series - CNN Brasil",
-      "snippet": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc1BfSjg3bHRteHh2MXBmSXZoR0g3dGppU0lYbEtCWm5ucnhOeVFweWRpR2plbzVfSzJmckhwQXN4dlVKdEZueURhQW1nVTZmREdnTEt5aGNXeUxISTdYeU9Zd2FvLTIxdGtkMkxtLWVYd2ltZjk0SXJxalhENzBWNmVJRHh3ekI4TkxCY3pzeDdkT2J1eUkwemdjRFFEOHFLemZfbXdqUXhzbnIxYzE2SzFKYUM5TGxtVnlYQ1RTYjZrenZiSUVwSDFaMnd5b01wb0E?oc=5",
-      "published": "2026-12-04T19:06:01+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
-      "summary": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -136,6 +192,20 @@
       "tone": "teal",
       "dek": "CNN Brasil e Itatiaia transmitem Strasbourg x Lorient; saiba mais CNN Brasil",
       "summary": "CNN Brasil e Itatiaia transmitem Strasbourg x Lorient; saiba mais CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "pec-da-seguran-a-e-novo-minist-rio-o-brasil-precisa-mai-6c9892bcd0cf78",
+      "category": "Polícia",
+      "title": "PEC DA SEGURANÇA E NOVO MINISTÉRIO: O BRASIL PRECISA MAIS DO QUE MUDANÇAS NO PAPEL - PÁGINA DE POLÍCIA",
+      "snippet": "PEC DA SEGURANÇA E NOVO MINISTÉRIO: O BRASIL PRECISA MAIS DO QUE MUDANÇAS NO PAPEL PÁGINA DE POLÍCIA",
+      "source": "PÁGINA DE POLÍCIA",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY1phVW1LdThwYm8tRTM3elZ6QlFsS3dmRjVmQ0d0U2JwWkpkVEpkM0VfdVR4WW9xa0NWMEVRX0hwWWdMQldaNVNERGFrZFpTdWZqWkRXOUtRWksySnRlWW5HTkl1bVJEY1BlUVN3WHUzQ21rcnpUNUZCNmxrNjRUNE53NUxQaUlNUUFJY3VXLTRUWUVrSENEclZlWUN1TjhKWEM1dzI0OW53MDgwQjZneW9jSGhwODlUWmRsclo5TVVXT2poR2dBb1BtMA?oc=5",
+      "published": "2026-12-04T15:32:47+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "PEC DA SEGURANÇA E NOVO MINISTÉRIO: O BRASIL PRECISA MAIS DO QUE MUDANÇAS NO PAPEL PÁGINA DE POLÍCIA",
+      "summary": "PEC DA SEGURANÇA E NOVO MINISTÉRIO: O BRASIL PRECISA MAIS DO QUE MUDANÇAS NO PAPEL PÁGINA DE POLÍCIA",
       "summary_by": "descrição da fonte"
     },
     {
@@ -531,6 +601,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "faltam-superlativos-para-descrev-lo-o-fen-meno-el-ni-o--4aafe1d689ec76",
+      "category": "Brasil",
+      "title": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU - BBC",
+      "snippet": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9wN2FBRFRtVnI4ZVFxbnh3cm9RREhTdG0xdnBFb0tJbTNtYl9tMWJjTGtaNHpUR1NfMF9UWTRyakE3U2Y5WkwyRUEtaFY4LVJ1YV9NeWw4ZXpvdDBqeW5peU1fUdIBaEFVX3lxTE9icTU3QVpITnZ1U2VoTG43Q2wwMlF4RU41SVBlMURacFYyNkhJMkwzQk5FMjJVbHpHR1NvZmI2dURrNFJkUVZJSkNnYzI2QnBGRHI0eWlackNsanVNX1o3TlJKekwzeVhO?oc=5",
+      "published": "2026-12-03T16:21:12+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU BBC",
+      "summary": "'Faltam superlativos para descrevê-lo': o fenômeno El Niño de 2026 torna-se o mais forte já registrado, segundo a ONU BBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "congresso-promulga-emenda-com-novo-pacto-federativo-par-42ddf1e79af5a5",
       "category": "Polícia",
       "title": "Congresso promulga Emenda com novo pacto federativo para a segurança - Agência Brasil",
@@ -766,90 +850,6 @@
       "tone": "",
       "dek": "Opinião - Vinicius Torres Freire: PIB do Brasil foi fraco no trimestre e está fraco faz uns 40 anos Folha de S.Paulo",
       "summary": "Opinião - Vinicius Torres Freire: PIB do Brasil foi fraco no trimestre e está fraco faz uns 40 anos Folha de S.Paulo",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "avan-os-cient-ficos-e-tecnol-gicos-inova-o-e-transforma-bbb8b3704d2cc8",
-      "category": "Tecnologia",
-      "title": "Avanços científicos e tecnológicos, inovação e transformação digital: argumentos científicos e experiência internacional para o desenvolvimento sustentável. - Vietnam.vn",
-      "snippet": "Avanços científicos e tecnológicos, inovação e transformação digital: argumentos científicos e experiência internacional para o desenvolvimento sustentável. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdGJHODBQblJUS3l0bXYwTnF2ckF2VlF4NWZ6eTJMTEZrb2R4X28xQlJKT3pXTWExYnFVd2ttTEdYV0VlMWlUYnJhbWVPVVRHYzNHY0lVUjZwb3VZTVJ1U1hCVDFvLS1nenNZeFN2eVl5SE1KTm8tY0I5X2Znd1BIaUVjeXF4anoyMDRDS05WT0wtTEk1eUswbEtQWXplWThrLUpTZl9VVTkwVTIzbHJyRy1fMmI0X25ocVRXaThaeFYydGNYNHhKYVZZUFFLMTR2VHdyUlM0NThlT3p0WGstazBNS1M?oc=5",
-      "published": "2026-12-02T14:01:22+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Avanços científicos e tecnológicos, inovação e transformação digital: argumentos científicos e experiência internacional para o desenvolvimento sustentável. Vietnam.vn",
-      "summary": "Avanços científicos e tecnológicos, inovação e transformação digital: argumentos científicos e experiência internacional para o desenvolvimento sustentável. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "em-jo-o-pessoa-fest-aruanda-re-ne-cinema-m-sica-e-mem-r-e6eb7f5341cf0b",
-      "category": "Entretenimento",
-      "title": "Em João Pessoa: Fest Aruanda reúne cinema, música e memória cultural - ParaibaOnline",
-      "snippet": "Em João Pessoa: Fest Aruanda reúne cinema, música e memória cultural ParaibaOnline",
-      "source": "ParaibaOnline",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZkFaR0ZEQ19jZ1l6b2xiREpodVVHZjZ4b0ZDVWdYWnBTWDZkRXM1b085cmRhYjFrbjRlbjZnbm1peEpsOTBTU3ZVYi1PVkRURWpBS0lQQnJHZ1ZJMTNqeW5rM2FRZlR4Ny1JWUs2SHF6S2RxX0lCWHZDbzVVa0dncUpKUHFvWDZOUHhTRE5JbTdlNUFvazRjYnB3Z2hzQU51Yk15dEZlVHBtWEVIU3Y2OUMwS3ZiaktONmxDUG5DYw?oc=5",
-      "published": "2026-12-02T13:26:01+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Em João Pessoa: Fest Aruanda reúne cinema, música e memória cultural ParaibaOnline",
-      "summary": "Em João Pessoa: Fest Aruanda reúne cinema, música e memória cultural ParaibaOnline",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "efeito-trabuco-por-que-economistas-est-o-mais-otimistas-d6641ef444363d",
-      "category": "Brasil",
-      "title": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB - BBC",
-      "snippet": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tUlZQS1U2RFEwdGQ3T3RBUW02dmpzZFZqUlNMNFVWdWZBTDZkaFdmUUtqaE1mdVozTF9VSTdGZEZwTlNva0ZVTzRaY3QxZFl3eGk1UmE4STVTdWFUd3drTXBiRdIBaEFVX3lxTE51RDhVUkNIZF9ZTk5kYS1oaDdZMzVJZ3J6alpkN1pxRUFmY3JtdUJCMGQyS2YwbHgzSlpQWlVWOVJ4cjhUNVR2YmYxUDRJWF9jclhZVVgwS3ZtZDA2SmNTWGlSZzFWMEpu?oc=5",
-      "published": "2026-12-02T12:22:12+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB BBC",
-      "summary": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB BBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "economia-brasileira-recua-0-4-no-terceiro-trimestre-mos-75b44f2f11a80d",
-      "category": "Brasil",
-      "title": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE - Agência Brasil",
-      "snippet": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcHg0T0RMNFVJT1VmSzFISm0tUWZsWG11dGtPUlFBUk50cjNtclUtNGVsaDlMemFSRVNrOHpfWmNUYXFnbEEtdG82MHFwVDhJcjVzRnFyZGJBRTJSemZobUVkRkpHTUN6ZWJqdG9jdGRYSDhrdmg3UFd3Q3AzYy05cjRseWNFWVJzRDU1VDZacnAyeXlKMkV3RWM3MmRpVF9QczNWbE54VUZSZlN4N3h5QllRdzNkTnVuM0M2NQ?oc=5",
-      "published": "2026-12-02T12:04:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE Agência Brasil",
-      "summary": "Economia brasileira recua 0,4% no terceiro trimestre, mostra IBGE Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "rio-recebe-sistema-antidrone-para-combater-crime-organi-0b4a930876ef47",
-      "category": "Polícia",
-      "title": "Rio recebe sistema antidrone para combater crime organizado - Agência Brasil",
-      "snippet": "Rio recebe sistema antidrone para combater crime organizado Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYlktZFQ5ejJkR2xxM3ZhZDZGbmxYamRja001UkFQRWdMbDZKVDcwaWtvVjgzb2hDYXVFMzBQRG1Ic3BmbndITEUwMi1zbGhyTFpoRHRSYVJub1NuYVJWRk1nVkJqTkNDZUxKdThHbFV2LXg4a0JHREFycVQwdGE4VmZqZXY2TTlvOVRZRHlMVXZVckhIUUNUR1lLSWpuSUN4cURZeXZ5dktrcGxkN0J1OHgwN2lCbkE?oc=5",
-      "published": "2026-12-02T11:49:00+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "Rio recebe sistema antidrone para combater crime organizado Agência Brasil",
-      "summary": "Rio recebe sistema antidrone para combater crime organizado Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "a-cidade-de-ho-chi-minh-promove-a-inova-o-ligada-econom-9dd7b4914fa661",
-      "category": "Tecnologia",
-      "title": "A cidade de Ho Chi Minh promove a inovação ligada à economia digital. - Vietnam.vn",
-      "snippet": "A cidade de Ho Chi Minh promove a inovação ligada à economia digital. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd0RSX2lUbkROTU15ckJBMXl5aUxtbERtaFphbTRXZ25rdnBFcEZCYU5xRmZxb2YtVHBOVWIyNXozYjNlQXFCQzJkRkg2RzlmTklPc1ZVcE52MUFrOHlXdVFsSVdZazBfejZVN1g5cnk0VEdQcHJfRnNBZXBtVXVJdjBaZjN5dXQwMHA1QXN3?oc=5",
-      "published": "2026-12-02T11:13:07+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "A cidade de Ho Chi Minh promove a inovação ligada à economia digital. Vietnam.vn",
-      "summary": "A cidade de Ho Chi Minh promove a inovação ligada à economia digital. Vietnam.vn",
       "summary_by": "descrição da fonte"
     }
   ],
