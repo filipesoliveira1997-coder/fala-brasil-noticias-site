@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:02:05.255290+00:00",
+  "updated_at": "2026-12-05T01:00:29.934051+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -13,6 +13,76 @@
   ],
   "articles": [
     {
+      "id": "trump-reconhece-que-huang-estava-despreparado-durante-a-effcb87ef41fcf",
+      "category": "Brasil",
+      "title": "Trump reconhece que Huang estava despreparado durante audiência no Senado - CNN Brasil",
+      "snippet": "Trump reconhece que Huang estava despreparado durante audiência no Senado CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRGtsY010Mnpubzc3MHdYNXFQdWNRVUhlU0hGWi05S1FBRW9WZ1JqRkNOb1ZadnNPN0xSVGNGSHVzNnNkVWNJdkVhZTJXYno2VkszZlVYem5HT2ZwYnl5UzljN2pUT0pOSWhScjUwcnFRUFBaZnU1Z3NoeHlvMl8yRTMxcG91anlkdUlRQVhFN2F0SDQxUm02Z1JETVJRUDRsV004Q2h1b19FOE1Jakk1MFNVckZnc2xj?oc=5",
+      "published": "2026-12-04T21:40:50+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Trump reconhece que Huang estava despreparado durante audiência no Senado CNN Brasil",
+      "summary": "Trump reconhece que Huang estava despreparado durante audiência no Senado CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "cbf-lan-a-futebol-do-brasil-nova-marca-de-suas-competi--0455f9c94b6041",
+      "category": "Esportes",
+      "title": "CBF lança Futebol do Brasil, nova marca de suas competições nacionais - eLimeira",
+      "snippet": "CBF lança Futebol do Brasil, nova marca de suas competições nacionais eLimeira",
+      "source": "eLimeira",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUENCTjRrbURJX1lCemlwNGRxa3hiYjJnc1dISzUySlZOaHJSalR6Rm1tS3FEdU9EMktKT2VscklmOWRBYzIzUVQzV2lVTkRZWWptSUg3VUxlMGxSYWpmSTNmTGNEQWtZc0g3S05Mc2trNjk2LXlfMWQ3XzBRZHFLYmN4Zk9uM0FZTm1oU3lZdFR1NGU1Rkt4NWF3R3NRWWkyX0E?oc=5",
+      "published": "2026-12-04T19:59:38+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "CBF lança Futebol do Brasil, nova marca de suas competições nacionais eLimeira",
+      "summary": "CBF lança Futebol do Brasil, nova marca de suas competições nacionais eLimeira",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "futebol-feminino-brasil-goleia-coreia-do-sul-na-estreia-0d7e642905baa6",
+      "category": "Esportes",
+      "title": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series - CNN Brasil",
+      "snippet": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc1BfSjg3bHRteHh2MXBmSXZoR0g3dGppU0lYbEtCWm5ucnhOeVFweWRpR2plbzVfSzJmckhwQXN4dlVKdEZueURhQW1nVTZmREdnTEt5aGNXeUxISTdYeU9Zd2FvLTIxdGtkMkxtLWVYd2ltZjk0SXJxalhENzBWNmVJRHh3ekI4TkxCY3pzeDdkT2J1eUkwemdjRFFEOHFLemZfbXdqUXhzbnIxYzE2SzFKYUM5TGxtVnlYQ1RTYjZrenZiSUVwSDFaMnd5b01wb0E?oc=5",
+      "published": "2026-12-04T19:06:01+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
+      "summary": "Futebol feminino: Brasil goleia Coreia do Sul na estreia do Fifa Series CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "minist-rio-da-seguran-a-p-blica-fica-com-pol-cia-federa-c146cc36394fe9",
+      "category": "Polícia",
+      "title": "Ministério da Segurança Pública fica com Polícia Federal e PRF; Abin vai para Ministério da Justiça - Grupo Lomes de Comunicação",
+      "snippet": "Ministério da Segurança Pública fica com Polícia Federal e PRF; Abin vai para Ministério da Justiça Grupo Lomes de Comunicação",
+      "source": "Grupo Lomes de Comunicação",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPY3ZQNGFQVVVXeVNSN1o4WnV5ZGVia0FkVkRmYUxoNWVXanNBRjZteHozdFNVajVtdXhxN1o2aElZa0dXQU9rTmxEbl9aSnJBMUpKSEVyZFAtWTJKV09wWWZ3Rk9aMk9TaVBfRkZxS1gzNTN4alpqNVNuZ29aWHNhUkh1UTRZelh0b1Jlb0JjV0FYQVdIeHJKbEg5VTB1dEZCMnZuRnVEWHB3Yk5z?oc=5",
+      "published": "2026-12-04T18:54:00+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Ministério da Segurança Pública fica com Polícia Federal e PRF; Abin vai para Ministério da Justiça Grupo Lomes de Comunicação",
+      "summary": "Ministério da Segurança Pública fica com Polícia Federal e PRF; Abin vai para Ministério da Justiça Grupo Lomes de Comunicação",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "palmeiras-x-gr-mio-e-brasileir-o-assista-ao-vivo-ao-pr--7fb10dcb1789e4",
+      "category": "Esportes",
+      "title": "Palmeiras x Grêmio e Brasileirão: assista ao vivo ao pré-jogo da final - Band",
+      "snippet": "Palmeiras x Grêmio e Brasileirão: assista ao vivo ao pré-jogo da final Band",
+      "source": "Band",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOGxZMGZPdjRuN0ZxOWZGemd1ajc5NHhhb21tLUlHVmlRSDJkSWtpN0dTanhZbnpyVnU2NnF4WVQzSFNZakh4dVZSUk9LMWd6OUMxaG1mdlI1eVJuUlpuWTROS1o2MEt3R085RFQ4QV80RlpYOE1VdTdvcm9pZWRzYy1GSFNSSEZFaHR2WmphaFdSTjFhUzFPS0ZjQWV6RTlOQWpFNHA1eWsxRzkyM0FiaVF3U1RtU2NvQmNtR3pJc19ydjA?oc=5",
+      "published": "2026-12-04T17:02:32+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Palmeiras x Grêmio e Brasileirão: assista ao vivo ao pré-jogo da final Band",
+      "summary": "Palmeiras x Grêmio e Brasileirão: assista ao vivo ao pré-jogo da final Band",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "comit-gestor-da-internet-no-brasil-regular-redes-sociai-18b70a0885d369",
       "category": "Brasil",
       "title": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\" - Agência Brasil",
@@ -24,6 +94,34 @@
       "tone": "",
       "dek": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\" Agência Brasil",
       "summary": "Comitê Gestor da Internet no Brasil: regular redes sociais é \"urgente\" Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "lula-critica-parceiros-do-mercosul-e-diz-que-brasil-tam-7e8b1609e7a920",
+      "category": "Brasil",
+      "title": "Lula critica parceiros do Mercosul e diz que Brasil também vai negociar por fora do bloco - Folha de S.Paulo",
+      "snippet": "Lula critica parceiros do Mercosul e diz que Brasil também vai negociar por fora do bloco Folha de S.Paulo",
+      "source": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRjhZUElreG96RGtFSUpuYXNYNkQtOVdPdWVJeDVnbjZBVG8zb0dQcGRVSkN0UHp4Q3ZPRGd4bG5sRzdUeUY0a3lrZ2wyVlJtRHZ6YThSTW44blhXZ1lpZjdQdmlrWWcxdWV6YzVHeXNweEVEdkRIZXdEdDYtem54SkJ6MzFFVzlmcTczcHpLVG5OV05BTjFGMTZRZ0QyQlh6c2Q0bGMxNHM1OE5EWHF6QmtrZ2xaWnVHTFY4X1V5bmZXYUlYYUtOVjFYOWRETE5I?oc=5",
+      "published": "2026-12-04T16:01:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Lula critica parceiros do Mercosul e diz que Brasil também vai negociar por fora do bloco Folha de S.Paulo",
+      "summary": "Lula critica parceiros do Mercosul e diz que Brasil também vai negociar por fora do bloco Folha de S.Paulo",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "f-e-espiritualidade-ap-s-os-60-o-que-a-ci-ncia-diz-sobr-d89552b9416f7c",
+      "category": "Saúde e bem-estar",
+      "title": "Fé e espiritualidade após os 60: o que a ciência diz sobre viver bem - viva.com.br",
+      "snippet": "Fé e espiritualidade após os 60: o que a ciência diz sobre viver bem viva.com.br",
+      "source": "viva.com.br",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRnowZ3QyUlRneHhlMHkyUDEwcFJBWi1FMlR6dGs0d0lTT3hiaDIyN0pBOWhPM3dvSjN0QlBvbkRiTzBBTW5kUzIzeEx4b21Nd29IZG1aQzIweTBGYnpGcG83dWpZd3c3dXB0Uy1OMmNNa2xpTmhISXNkZENWVmtpQ3JyREY2V1dfM0hkODQwWHJZRkhXMFJEa21OYnJMb0RQZUZlVktNa1NTUkFpUUs0?oc=5",
+      "published": "2026-12-04T15:38:00+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Fé e espiritualidade após os 60: o que a ciência diz sobre viver bem viva.com.br",
+      "summary": "Fé e espiritualidade após os 60: o que a ciência diz sobre viver bem viva.com.br",
       "summary_by": "descrição da fonte"
     },
     {
@@ -97,6 +195,48 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "policiais-federais-elogiam-escolha-de-alckmin-para-segu-0987a010b5fd95",
+      "category": "Polícia",
+      "title": "Policiais federais elogiam escolha de Alckmin para Segurança Pública - Portal Diário do RN",
+      "snippet": "Policiais federais elogiam escolha de Alckmin para Segurança Pública Portal Diário do RN",
+      "source": "Portal Diário do RN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOanE0UUZQSGo3VHFlOVFhV1FuTjVkVE5Bd1YtMXBQV3J6S0xKdnI4OFBCUzlUektoM0g4amtERC0zYlpKZlg0RHZ4OHREU056Szg3WXFZMklBUTVUMnNqcENYNndXM29ZczJSTWZ6eko1ckNDeDBrY3FjQXlwMlg2ekgySlFXR1JqSmxyZUFKbmpOQ0JEbG9NU2hTVQ?oc=5",
+      "published": "2026-12-04T13:47:50+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Policiais federais elogiam escolha de Alckmin para Segurança Pública Portal Diário do RN",
+      "summary": "Policiais federais elogiam escolha de Alckmin para Segurança Pública Portal Diário do RN",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "ibge-pobreza-atinge-menor-valor-da-s-rie-hist-rica-ag-n-5520f5c2e0078a",
+      "category": "Brasil",
+      "title": "IBGE: pobreza atinge menor valor da série histórica - Agência Brasil",
+      "snippet": "IBGE: pobreza atinge menor valor da série histórica Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0ZjNXhpdlVFb280aXZXLUNFbmpocUpja2R5RDNmMnpuTTlXaVFYSng4NW42am9BUHpsNi1DQ25sSmpOWXdGTy1oNV8zeTU0MnFKWEMwMTVydGFtOWl1WTFwWkpDTFVkU3hlZmFwRE1iNHRhT3A2TjZvZm40Q092SjlhdjczUE1QQU5TX3hldVBwNlZfUENHMmluYV9IbXVSN2RSejd1VGlHb0FR?oc=5",
+      "published": "2026-12-04T13:47:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "IBGE: pobreza atinge menor valor da série histórica Agência Brasil",
+      "summary": "IBGE: pobreza atinge menor valor da série histórica Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "trump-volta-a-contestar-elei-es-no-brasil-mas-diz-que-g-312cfd4d76ce07",
+      "category": "Brasil",
+      "title": "Trump volta a contestar eleições no Brasil, mas diz que gosta de Lula - G1",
+      "snippet": "Trump volta a contestar eleições no Brasil, mas diz que gosta de Lula G1",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0U0aWdUYnk0cFlsQ1F0UVlqM1dGcFlJWHdBR2ZKek9nanNZMlRiZnczRVNISDRvRVRQakRqb2VWMmN1Vzhma1hld2NlaEROdlpoNXFlRlZJYlZWOS0yZTJPVnhLQ21OVDJ4c2VueVY0YUZKb19oLUZUdjFMUzFVTWRMQnpMVzN4TXlfeTh6UGRsQ2hCQ3lyNklWcjFENko5eHpGVVZ1T01QUVptTkd2d0Fja0l6MXNmX2NEUdIBywFBVV95cUxPRl80TElKX0lqYjhGc2tNbUtJdjF5NmdxMUwtbTctYTNsdVN3cHliT3h4T0EwN2xuSW1aLVVPclM1cVFiNlhzLVNGeDk5c3o5d2VubWVUc1BVZGZlcWpLZ0NQamNiNkVOU25TSkxJQzBEWV9GQUpQTmhBcGI5SzZTLXE1a2EyY1pvRWdBN21jTFJHYklVak1BTGU1SWpzMW53NU1IbXI2UHhiN1Qxb0xCdWdJaXNxaXlwOUxFNVlFNWZuOEpXY29lcmlTdw?oc=5",
+      "published": "2026-12-04T13:45:30+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Trump volta a contestar eleições no Brasil, mas diz que gosta de Lula G1",
+      "summary": "Trump volta a contestar eleições no Brasil, mas diz que gosta de Lula G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "policiais-federais-elogiam-escolha-de-alckmin-para-segu-2541e87a8ea91e",
       "category": "Polícia",
       "title": "Policiais federais elogiam escolha de Alckmin para Segurança Pública - Metrópoles",
@@ -111,6 +251,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "o-distrito-de-binh-phuoc-assina-acordo-de-coopera-o-em--eaaa29aa5b8ee2",
+      "category": "Tecnologia",
+      "title": "O distrito de Binh Phuoc assina acordo de cooperação em ciência, desenvolvimento tecnológico e transformação digital. - Vietnam.vn",
+      "snippet": "O distrito de Binh Phuoc assina acordo de cooperação em ciência, desenvolvimento tecnológico e transformação digital. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWRMZFZISmNWS09FYW0wQkFsWHNTZm9rTHZ6SmJzQURhRkZrdXhVVDF2SGwtQkJBQjZ2YkhEMzgzQjZGZHNySWFQb1pYSVJwdGJGa2Rpc2lQYkdvUU12dkpqOHdlN1AxeVpQMnUzSFI2UWlZQXVBUExaRFpsbnNFRktPSnNpbExuSFhGbGVDSmxrcVNYLUFtd244SXVrTmxRdm16VUxqVW4?oc=5",
+      "published": "2026-12-04T13:02:13+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "O distrito de Binh Phuoc assina acordo de cooperação em ciência, desenvolvimento tecnológico e transformação digital. Vietnam.vn",
+      "summary": "O distrito de Binh Phuoc assina acordo de cooperação em ciência, desenvolvimento tecnológico e transformação digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "brasil-tira-3-4-milh-es-de-pessoas-da-pobreza-em-2025-t-5b8e0ffea2df02",
       "category": "Brasil",
       "title": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8% - Agência de Notícias - IBGE",
@@ -122,6 +276,20 @@
       "tone": "",
       "dek": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8% Agência de Notícias - IBGE",
       "summary": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8% Agência de Notícias - IBGE",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "niter-i-abre-mais-de-1-600-vagas-em-cursos-gratuitos-de-a4e8007f9d18de",
+      "category": "Tecnologia",
+      "title": "Niterói abre mais de 1.600 vagas em cursos gratuitos de tecnologia nas PUDs - A Tribuna RJ",
+      "snippet": "Niterói abre mais de 1.600 vagas em cursos gratuitos de tecnologia nas PUDs A Tribuna RJ",
+      "source": "A Tribuna RJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQM0xaLUJxMzlCVWFwX2hHSnBuU0h2T3JKLXd0dHNIRVVZSF83aDFrWFhVMlE2ZktJd09HV3hmZDdrUWNhTnExeVV0UW9WaEFrQVlmV3BWM3ZBbk9CbUdhVjJ0TjFkRUgzT3R2Ulo2ZUVJejFKRnc2NlRDMGd1N0JXb3BtYmdJWTlPZnk3Mk9aalRsNGN4MVdrbHUyRFF0MVFaRWFjbEtPT3p2azgtMllUMFh3?oc=5",
+      "published": "2026-12-04T12:22:00+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Niterói abre mais de 1.600 vagas em cursos gratuitos de tecnologia nas PUDs A Tribuna RJ",
+      "summary": "Niterói abre mais de 1.600 vagas em cursos gratuitos de tecnologia nas PUDs A Tribuna RJ",
       "summary_by": "descrição da fonte"
     },
     {
@@ -265,6 +433,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "saiba-o-que-muda-na-seguran-a-p-blica-com-a-nova-emenda-7baa05542e2d51",
+      "category": "Polícia",
+      "title": "Saiba o que muda na segurança pública com a nova emenda à Constituição - Partido dos Trabalhadores",
+      "snippet": "Saiba o que muda na segurança pública com a nova emenda à Constituição Partido dos Trabalhadores",
+      "source": "Partido dos Trabalhadores",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWTI2N0JuR040R3B5cUt1Z3ZFODYyVVY1N2xjQ0RndjFKblpLTHlUYUJNbnBJSTl4bFcwUTNvZWludjJGS0VkMnN6ZmlxeHdEVjRhaGJtaXhJYkc5V1ktbkVVbnA0Y2N1MlkydUp1ZjhobmlLdkJkSHJ1Qk43S1ZjaEI1dHJqRUs0bjB2eng2ZllRSUXSAZsBQVVfeXFMUDZoTkdqTGJ5cFkzbU5CODkzbkh5UVRLaDBlTzN4X2ROY0p3TlV6RWFqbzh5bTlXV3NtNHplZlQ3RFpib0VjX2dLZGhEVnVEV0d3cWxRaTJlNnRiQkw2UUZrcXQwNmViLVA0RndHX3ZzNVNqWHBaTlhmbXBzSDh0S25iNHBOdktLYTNfMDFZRjlZcVJMcEc0UFItM1E?oc=5",
+      "published": "2026-12-03T20:17:00+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Saiba o que muda na segurança pública com a nova emenda à Constituição Partido dos Trabalhadores",
+      "summary": "Saiba o que muda na segurança pública com a nova emenda à Constituição Partido dos Trabalhadores",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "brasil-bate-marrocos-e-enfrentar-it-lia-nas-quartas-do--611f6bd1291e2b",
       "category": "Esportes",
       "title": "Brasil bate Marrocos e enfrentará Itália nas quartas do Mundial Sub-17 - Agência Brasil",
@@ -279,6 +461,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "venda-de-ingressos-da-copa-do-mundo-feminina-no-brasil--062fb60c68538f",
+      "category": "Brasil",
+      "title": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'? - BBC",
+      "snippet": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'? BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QT0pKdkx2QTZpcnBSNnFkZG1rSnZWZHZ6NEh0dElLdy0wNk5YdkxkMVZDMFVfOUhWTy1nX3NzZ0hXRkEzMnIxNUxYU3BvdW53SXJicnZnTjVYUHh4X1RTWUZid9IBaEFVX3lxTE41SkNYMVl4WlFlUl80MWFEbEFXaUh3ZmlBdXVQUWdoMkpYZXBNeUpWcXA2VHVjbWxyR09NYVFvVlJ6dFl2VmlXaWJ3YklOcWI2ZHQzd0JzTXJNbEw3Q0NKS1pDcUk0OGhK?oc=5",
+      "published": "2026-12-03T19:46:43+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'? BBC",
+      "summary": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'? BBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "mcti-investe-r-616-milh-es-em-pesquisa-e-inova-o-na-bah-0c5c0bbf2099a7",
       "category": "Tecnologia",
       "title": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação - GOV.BR",
@@ -290,6 +486,20 @@
       "tone": "purple",
       "dek": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação GOV.BR",
       "summary": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia — Ministério da Ciência, Tecnologia e Inovação GOV.BR",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "jovem-do-interior-do-amazonas-cria-jogo-para-apresentar-97cb48ec132a1a",
+      "category": "Tecnologia",
+      "title": "Jovem do interior do Amazonas cria jogo para apresentar mulheres cientistas da Amazônia - GOV.BR",
+      "snippet": "Jovem do interior do Amazonas cria jogo para apresentar mulheres cientistas da Amazônia GOV.BR",
+      "source": "GOV.BR",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZTNyVE4wc1g5X2tTdWVGdGY5bFRfTWY3WlkwOGRaY09pZFl4TlM0NjdNT2lvcHBzaENLNVE3MkxudHpnR3RZaWZBZG13aHl5SzYzbGZ6UFFnSzM3RkREZjQzQUtDemhxWFJYMmV2RVk2SHBBTVJvQVpCTnhwRmRUTzVOSmJmek9VbWg3RnQ5Tmx4NWRxSmpZRGFsN3NpNnlxSGdkdTlJSGZseVYxSU4tTDMtZlhmbHBVZ1Vlc1BFVlIzVl9XeENUeHk5b19POHJGOVJZaVNmZnVuNXl3Y1d6LWJ1NFN1dw?oc=5",
+      "published": "2026-12-03T19:15:00+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Jovem do interior do Amazonas cria jogo para apresentar mulheres cientistas da Amazônia GOV.BR",
+      "summary": "Jovem do interior do Amazonas cria jogo para apresentar mulheres cientistas da Amazônia GOV.BR",
       "summary_by": "descrição da fonte"
     },
     {
@@ -641,164 +851,7 @@
       "dek": "A cidade de Ho Chi Minh promove a inovação ligada à economia digital. Vietnam.vn",
       "summary": "A cidade de Ho Chi Minh promove a inovação ligada à economia digital. Vietnam.vn",
       "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "empenhados-em-concluir-as-tarefas-de-desenvolvimento-da-0c9863f525b461",
-      "category": "Tecnologia",
-      "title": "Empenhados em concluir as tarefas de desenvolvimento da ciência e tecnologia, inovação e transformação digital. - Vietnam.vn",
-      "snippet": "Empenhados em concluir as tarefas de desenvolvimento da ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlJaNlFEMUwwVkVXbkg5X2tld3ZESFJNTmNGYVFTNGQ2R3RZdEF3RVgzbW5WT0hPLWUxUUpvUER4c0NseXctRVpGMWNPYkZvNWdjNkUybjAxU3NFRi1ScE9mTjJwSXg4ajZzZlk3enVXSU5GdWplbmF1Q3otMHFjVkQ2SVgxWFNBMWhhcXRJbGYweVoyd1FyR2NhMW9QX3hCbkpRclg5eTJZM1luQWd2UEY0VUMwUzB3ZnlYQmVqUQ?oc=5",
-      "published": "2026-12-02T00:29:17+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Empenhados em concluir as tarefas de desenvolvimento da ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary": "Empenhados em concluir as tarefas de desenvolvimento da ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "copa-feminina-pacotes-para-jogos-do-brasil-esgotam-em-u-1d25b86d2ddc7f",
-      "category": "Esportes",
-      "title": "Copa Feminina: pacotes para jogos do Brasil esgotam em uma hora - Jovem Pan",
-      "snippet": "Copa Feminina: pacotes para jogos do Brasil esgotam em uma hora Jovem Pan",
-      "source": "Jovem Pan",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNnlfX0h1SDdYTTE4SWZoLU9GRWp2MTlZM0V3VGF6WjhwbFI4ZmFJLU9CR2pLNEVGdVBncEVUSTEtdjlSNUljYnJISjdPN1laTkxLM1NwVUhoTTgzRjRpUnNTU01ibml0dDBRRHdJeXVYWE9NeXByVXNOLXozd3I3Z0dlY0h3cmRUeWM0Wmg4em1CRlVDa1JDV0VtSUpWUnFiNllyRnY4WQ?oc=5",
-      "published": "2026-12-01T21:49:56+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Copa Feminina: pacotes para jogos do Brasil esgotam em uma hora Jovem Pan",
-      "summary": "Copa Feminina: pacotes para jogos do Brasil esgotam em uma hora Jovem Pan",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "reas-queimadas-na-amaz-nia-ser-o-embargadas-para-evitar-5b9cc187aa0422",
-      "category": "Brasil",
-      "title": "Áreas queimadas na Amazônia serão embargadas para evitar uso econômico - Agência Brasil",
-      "snippet": "Áreas queimadas na Amazônia serão embargadas para evitar uso econômico Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbWswRVBBN1N4WjhmM1Bzby1TbXdYZmp2MDhRdGxZUGhMbkZaSGpjQkpIMU9zRWRlZVZfMXZGR2s2eGtEMVZQZmY2aGJfUWpmVkR1TmVfWTZLRGllek1nRXFPM1N0SFN3MG9mbmFRSFc2VU01MzczTnBZMlpzS3dHeHBOUm9EMk9KcHgtMWRyQ2hLLW1TVGZVbW02QUl5N2NLbzY4Zm5YLUNfNlEtTTlveWk4REUtaDZhTkhUTzB0T194VGZhNzJlZnlOLXBOdw?oc=5",
-      "published": "2026-12-01T21:22:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Áreas queimadas na Amazônia serão embargadas para evitar uso econômico Agência Brasil",
-      "summary": "Áreas queimadas na Amazônia serão embargadas para evitar uso econômico Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "menina-de-6-anos-parece-idosa-de-80-e-sonha-em-ser-m-di-aa9d2c19c5be1b",
-      "category": "Brasil",
-      "title": "Menina de 6 anos parece idosa de 80 e sonha em ser médica - BBC",
-      "snippet": "Menina de 6 anos parece idosa de 80 e sonha em ser médica BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBra21XUHpOSHRZbnMzZW9LMDA2S1V6NWcybzkxRGx4b3B1LUdiSERyUDRPRW95REpxamVpbnRTVXdYWjVDZlBoQXhrZklFS21DWTNtVEhUSW5uY19yOVJKN2s1SdIBaEFVX3lxTE5zSERXUlF3YW1ZdmM1aG5UVUpOLV85ZTVqaC1KQVFTWVBfWVAzQUlhUHcxc0lub2RkWmpKUjlQY3djT0hhY0FyM3VaM3h0YTVPX2NuNXYxdEdySkJ1QV9zUU5UVk1hV3ZX?oc=5",
-      "published": "2026-12-01T20:25:20+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Menina de 6 anos parece idosa de 80 e sonha em ser médica BBC",
-      "summary": "Menina de 6 anos parece idosa de 80 e sonha em ser médica BBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-assume-presid-ncia-de-confer-ncia-ministerial-so-c9106e55cf7eea",
-      "category": "Tecnologia",
-      "title": "Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe - Governo Federal",
-      "snippet": "Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe Governo Federal",
-      "source": "Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVXlhMnRhQ2Q0d05ZOEw1b2RvZ0hhY20tT3B4YUQ3Q1FBZUtIMWJHTi12bmNyTm9UblFrQVRxVnV0cGtVeHRoZ2FtZkFHd3lfQXl1QTdoZ1ZzZkFLRlVXOTdUMWpyeUV2a3M0N3Z6OGJrYlRFM0lDUi1wR3BmMElrVm5LMjl2NFRyZEVBVnR6LW1LeUw3QmJuWlVqZ2JNZW1TZXFjU0xxSjltczdMV2Z3WUVqRFZod2hJaHlxSzAzQWpEcHBBNWFFMGU4SzRYdGlFLTZJTW05YXJVN0NORmtTYVRLU1RHLTUyYmxTc0NodU1hbGNOT00xTWF0VUZ5MzU2NEhrcA?oc=5",
-      "published": "2026-12-01T20:23:48+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe GOV.BR",
-      "summary": "Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe GOV.BR",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "para-voc-quais-medidas-devem-ser-tomadas-para-melhorar--c372ba38359e10",
-      "category": "Polícia",
-      "title": "Para você, quais medidas devem ser tomadas para melhorar a segurança pública no Brasil? - Folha de S.Paulo",
-      "snippet": "Para você, quais medidas devem ser tomadas para melhorar a segurança pública no Brasil? Folha de S.Paulo",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTy1STi1PRU1zMG9hdENzdDh5ek1KNEZ0N2dwQ3ZnUDd0aXlzNUNCZzk1UWVXaGY0cDI4OWZrTmpPVWtvUVpraUFqWThlc1FDWnY2LXN5dDBtVWk1TFNRVGlRMnNrb1Z6dGpNMlJMWVhsakxzZDBjOUNzOVlPd0FtY0xnRTZscUc4bWF5dDZxejljRTdQSVg2a0lXQzFGODNNVmpJLUJGWnRNR0xOeUtMNUFwRUR5Ui16aDI1VnkwN3VMTTVXOWhnYUp4eEpySG5VMmlLV0VTREhsV29G?oc=5",
-      "published": "2026-12-01T20:12:00+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "Para você, quais medidas devem ser tomadas para melhorar a segurança pública no Brasil? Folha de S.Paulo",
-      "summary": "Para você, quais medidas devem ser tomadas para melhorar a segurança pública no Brasil? Folha de S.Paulo",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "inter-distribui-ingressos-gr-tis-para-jogo-decisivo-con-f2a76e8f8f9c43",
-      "category": "Esportes",
-      "title": "Inter distribui ingressos grátis para jogo decisivo contra o Cruzeiro - CNN Brasil",
-      "snippet": "Inter distribui ingressos grátis para jogo decisivo contra o Cruzeiro CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONlBLalFrX1dCUWRvVHBzOF9RUTFOZF85TE1xTGVCRlJiVUtHNnlDSW9NODRzRnhJUFp3MzdCVHFLeGJkQ2I2QkhCa3BKN2txM25fNGZHQTQ4T0YySnQ1cGpncXZMTndnMmlhMExhR2lsRERTb1ptS3JlRGN0RkFzVW91VG9SLUNIbllHWHhzcW5QRjRCYkVPdnZCcmZHZ25lLXh5QlJfNTE5NlVWQ1dsTVlYU2ZTX0M3Z1RoRDg5cHBYbHFwNEpkNlk2eUJpSHhSeUFITA?oc=5",
-      "published": "2026-12-01T19:57:51+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Inter distribui ingressos grátis para jogo decisivo contra o Cruzeiro CNN Brasil",
-      "summary": "Inter distribui ingressos grátis para jogo decisivo contra o Cruzeiro CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "afeganist-o-o-que-se-sabe-sobre-a-suposta-substitui-o-d-bd47ee3f9ad921",
-      "category": "Mundo",
-      "title": "Afeganistão: o que se sabe sobre a suposta substituição de nomes de mulheres afegãs - G1",
-      "snippet": "Afeganistão: o que se sabe sobre a suposta substituição de nomes de mulheres afegãs G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeVByR2VIQXVPbWp6OVhnWTMxQWhxWGdraEVGVjNpMHR1TDZUQnhJQ2JmcE5vWGVPLXZlZm50UFVzeEtFZ2ZndExLb29mbWRLNFFEWlk5bUFFQm1GWDVGb1J5SG5tNlBzVmozbWV1Tkg5eFZXS2tFTFFfNFYyVnNSNmcyZGs0ZnQxNWd4eFh3c0R0UGFpb2I1YkZINDd5M1FBSGw1NEZqelpUbFlaRUJxdWRaeTdhTUExNlpkTHVB0gHMAUFVX3lxTE1FTFVWMTZEUWZkQXY1RHVkWVNkdWg2cXZ5Z1lrU2xlRXhMc05ITl9uakR5QkRTLVZtMThSeFRYUmNkb1U2NXVtS2RFNTB6VldtOWpJM0d3NndkZW9LSFdJazdROTByTlVtTndwRkFuOE9RSzRUZjVlUVM3NlZ1Vk0tVDdSejBRWXpwRlFYVzZnWFlPYUQ5ZVZYajdMRTczQUR4R25xd2tvNW9VRnV0OW9OMmRndlJvUkJrNzdHeC1Yb2MzY1ROMXdodXZxQQ?oc=5",
-      "published": "2026-12-01T19:22:12+00:00",
-      "image": "",
-      "tone": "blue",
-      "dek": "Afeganistão: o que se sabe sobre a suposta substituição de nomes de mulheres afegãs G1",
-      "summary": "Afeganistão: o que se sabe sobre a suposta substituição de nomes de mulheres afegãs G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "com-rcio-exterior-rom-nia-diplomacia-business-625cb0bd7b1457",
-      "category": "Economia",
-      "title": "Comércio Exterior: Romênia - Diplomacia Business",
-      "snippet": "Comércio Exterior: Romênia Diplomacia Business",
-      "source": "Diplomacia Business",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xYmtoUlhuTHp4OVUtZkk0eG45NTl6enFCZmpSd21DSUhPUDR4cWdKaDJHd2FNQkR1RDZnLXQ1bExzeU00MFduaGJtXzdfeGJKdUh3eldnQnRuWkNKS1ltUDdKcnpfdi02NXczY0Q5M3kyWkpud0dn?oc=5",
-      "published": "2026-12-01T18:45:27+00:00",
-      "image": "",
-      "tone": "gold",
-      "dek": "Comércio Exterior: Romênia Diplomacia Business",
-      "summary": "Comércio Exterior: Romênia Diplomacia Business",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "uol-lidera-em-not-cias-no-youtube-brasil-pelo-7-m-s-seg-6d310e5af266fb",
-      "category": "Brasil",
-      "title": "UOL lidera em notícias no YouTube Brasil pelo 7º mês seguido - UOL Notícias",
-      "snippet": "UOL lidera em notícias no YouTube Brasil pelo 7º mês seguido UOL Notícias",
-      "source": "UOL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSENoY081a291c25nR1R6ZjVDXzE1am5obk5BQUozdFV3cFZVQ0xjOXZWaEVLYWtSbi1JNmpGc0podWNIcmJ4WHRNVW5Sb2wtZS15QzZhTk5LMTUxRnpGR0MxUHRxTE8tcG5vWGMzM1Bfa1pKenJGVE11QUktNG8yUVMzbVpNUUd1OGhKaE9BRjlwS2NEYTZVT2RDZ1publZuSlRMd2ZwbUNVRUdEeUVtODFzNmk4QUppNFdGMzlGcXYxbDY1eXZv?oc=5",
-      "published": "2026-12-01T18:15:21+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "UOL lidera em notícias no YouTube Brasil pelo 7º mês seguido UOL Notícias",
-      "summary": "UOL lidera em notícias no YouTube Brasil pelo 7º mês seguido UOL Notícias",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "mercado-j-prev-retra-o-da-economia-brasileira-fecomerci-94768b424a16b9",
-      "category": "Economia",
-      "title": "Mercado já prevê retração da economia brasileira - FecomercioSP",
-      "snippet": "Mercado já prevê retração da economia brasileira FecomercioSP",
-      "source": "FecomercioSP",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOekFMeHR6aS1JUFQ1d1I5elVxa1kzTmNEZ2UwTGVGanRNSFFzb2ZpVTVCY3U4Q0tSU3BZWVlOWVkzVHQ5akVHMUlOaTVROHFUSlFnVDNpU3gwdlZsYnFJVW5TSnpMNDl1RjY4R3Y4X3RUWFZLTHZJYVBMd2Z3NVJrcE9SOTgtRnBIV2RwSThvU1dxNTlkNURRMDhycVR2ZHdMV05odGw1dGZPUFJUTlNQQ0VsUmZIMk1seGFYaGZsVTNGZnJxU01ib0k2dDBFWXRxZ1p4VnBjMGFpRVhQdXZ6QmtOMnliUHMyOXZ4Rjc3MGFXNDNUdUtOUHVWZjRlWHZTbFQ1Yi03bVdLWVV1eERvV0xLOFVDVHdha1BZMW1TX0ZBUFdPdm1rZ2l2dktqS1o0TjZhUlExWXQ2T00?oc=5",
-      "published": "2026-12-01T17:45:19+00:00",
-      "image": "",
-      "tone": "gold",
-      "dek": "Mercado já prevê retração da economia brasileira FecomercioSP",
-      "summary": "Mercado já prevê retração da economia brasileira FecomercioSP",
-      "summary_by": "descrição da fonte"
     }
   ],
-  "feed_warnings": [
-    "Entretenimento: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=entretenimento+cultura+m%C3%BAsica+cinema+Brasil&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-    "Saúde e bem-estar: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=sa%C3%BAde+ci%C3%AAncia+bem+estar+Brasil&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
-  ]
+  "feed_warnings": []
 }
