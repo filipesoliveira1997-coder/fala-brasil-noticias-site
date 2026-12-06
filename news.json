@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:33:10.684585+00:00",
+  "updated_at": "2026-12-06T03:17:08.782459+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,62 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "lula-retira-les-o-no-bra-o-e-passa-por-cirurgia-nas-p-l-a1c99e0595d631",
+      "category": "Brasil",
+      "title": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP - Agência Brasil",
+      "snippet": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPXzlteWRGZXNYMTJpTVFiX2x0Q2lLamR4d1lBTnlFMDRGUUlUTUp0UjZ1S2tSYnYxNi1CRlVMVkZ3WEV0VXNOZ052clhla3RONTJLcUZuRGtIbFBfQ3FqbVZ0cVJVTXdKYjZzRWNBUmhqd29UQWRuYndLMUNaVnJRWnNqcl81aHhjMEVyMzg1ZUhxcjdQdmF6OHB4UDJHZS1McXgtUlFtRVN2ZXRXb1FkYUVoOHdwTmFrNmFpZ2pqS1FyTGs?oc=5",
+      "published": "2026-12-05T22:05:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP Agência Brasil",
+      "summary": "Lula retira lesão no braço e passa por cirurgia nas pálpebras em SP Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "morre-marlyne-barrett-de-chicago-med-aos-48-anos-diz-si-dfa94918bcdeaa",
+      "category": "Brasil",
+      "title": "Morre Marlyne Barrett, de \"Chicago Med\", aos 48 anos, diz site - CNN Brasil",
+      "snippet": "Morre Marlyne Barrett, de \"Chicago Med\", aos 48 anos, diz site CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2RHNkpaV0pWNmxydWg3cnl6aHVpa2txZHdpRFA2bW5WTFh0aVBodHZIT29CTXl5NDFLTjlVMjJRUWJMVDV4aU1wOURUVFIwenpvLUhJRjAtM0JQdnNSNEFDNUxoX3N2SHNvOVBHXzk0MXJTX0xCOUlhWkNkUEdmRTFra1FBWWhlb1NlM3ZxTWdDaWpKS0JNa1pBN0drUnZ1SlRzNVRfWQ?oc=5",
+      "published": "2026-12-05T20:57:04+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Morre Marlyne Barrett, de \"Chicago Med\", aos 48 anos, diz site CNN Brasil",
+      "summary": "Morre Marlyne Barrett, de \"Chicago Med\", aos 48 anos, diz site CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "o-que-muda-para-2-200-empresas-com-o-novo-mercado-de-ca-8d26b878161c55",
+      "category": "Economia",
+      "title": "O que muda para 2.200 empresas com o novo mercado de carbono - TV Sim Brasil",
+      "snippet": "O que muda para 2.200 empresas com o novo mercado de carbono TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZXdlRUdqUGViSjdZUm5NWVNBeW4tUi1uMlVMeDl5M0p5ZkxrX2s1aU10Si1UWU5yd0VYeElqdnlwVWEzWFlSOHJWTzNacmJvOUt3UmpNMWNnTWRpenhVOUlNTklaT3NDRF9JMnlLS3F2UHZlTnd3Zmlrd3FDeUhDTWcxNm9vNG52UnlsS0ZwMC1PNzZPMWw1VS0zLVlMVkdtS09GM0xrNWs2Q2xMV2c?oc=5",
+      "published": "2026-12-05T18:47:58+00:00",
+      "image": "",
+      "tone": "gold",
+      "dek": "O que muda para 2.200 empresas com o novo mercado de carbono TV Sim Brasil",
+      "summary": "O que muda para 2.200 empresas com o novo mercado de carbono TV Sim Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "os-americanos-que-testemunharam-execu-es-por-fuzilament-7a9fe4d009177f",
+      "category": "Brasil",
+      "title": "Os americanos que testemunharam execuções por fuzilamento: 'Não há como se preparar para isso' - BBC",
+      "snippet": "Os americanos que testemunharam execuções por fuzilamento: 'Não há como se preparar para isso' BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMWm44TlFtRHhKY1M2V3N0VzFCQkdmY1JXb1F0VTRXS2hIWlNwby04Nm5lMUZlNmpWVHJXTkFESHZzakhUOVlvVHZJejdYODAyZEVONTRkMHJxNnVjMjNQaXRRONIBaEFVX3lxTE9FTFZhZVE1VWZpNDJzdW1YX0F5a3hvWkdqT0FTVzR2SnJQREQ0OGVXaXVabXpuVHJxaU5kMldoZFZTaGFsNUFSaFhYU0d4Y2pSUXp4ODc0T25WRWZ2U3Y4S21HandScjVf?oc=5",
+      "published": "2026-12-05T17:37:05+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Os americanos que testemunharam execuções por fuzilamento: 'Não há como se preparar para isso' BBC",
+      "summary": "Os americanos que testemunharam execuções por fuzilamento: 'Não há como se preparar para isso' BBC",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "palmeiras-viaja-para-a-final-da-copa-do-brasil-com-fest-a7783c90dfc4c4",
       "category": "Esportes",
@@ -150,6 +206,20 @@
       "tone": "",
       "dek": "Governo amplia ações contra queimadas na Região Norte Agência Brasil",
       "summary": "Governo amplia ações contra queimadas na Região Norte Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "quanto-ganha-o-brasileiro-com-diploma-universit-rio-vej-7be7cb0596b091",
+      "category": "Brasil",
+      "title": "Quanto ganha o brasileiro com diploma universitário? Veja média de salário - UOL Notícias",
+      "snippet": "Quanto ganha o brasileiro com diploma universitário? Veja média de salário UOL Notícias",
+      "source": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQU9pS1oxbjlmaEpBRFlsVDFKRjA0eHlwazBMc3d5RVBZS0lYMFEtSW5WWHl0Ty1CUjU5Q1RVWUhhQ0F3RXZ3aEtwY0hsTDBCTEZRVFE3bHlBT3lJaV8yOHN6QUZjcnNsN3JZeE45bXQxM0FEa2lvVFlQMklhQ3doVkVwWWRuRm1Ha3dSRkZRSXJWdVY3TEwwVl9kSGVYOTNFQU0wRVd4MnpNTllyUkUta0QyZjBTcVJtQWMwc093d1ZTQ0lONzZ1dm1uWUMtY2R2X3JSbC1yWG04akw5dzNCMDdKNk0yNHFUREFqREtBcw?oc=5",
+      "published": "2026-12-04T23:37:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Quanto ganha o brasileiro com diploma universitário? Veja média de salário UOL Notícias",
+      "summary": "Quanto ganha o brasileiro com diploma universitário? Veja média de salário UOL Notícias",
       "summary_by": "descrição da fonte"
     },
     {
@@ -780,76 +850,6 @@
       "tone": "teal",
       "dek": "Do futebol aos esportes eletrônicos e dos esportes eletrônicos ao futebol: governança e integridade nas parcerias esportivas no Brasil iGaming Brazil",
       "summary": "Do futebol aos esportes eletrônicos e dos esportes eletrônicos ao futebol: governança e integridade nas parcerias esportivas no Brasil iGaming Brazil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "por-que-cientistas-est-o-mudando-a-forma-como-medimos-o-4a65eb13eaa1d3",
-      "category": "Brasil",
-      "title": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo - BBC",
-      "snippet": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wWmcyRVRGa3NTRnhvRXdqVVFnZnRyMUZWdDhvbFNEY01mc1pQY0ZiZFN3aTQ1Tzdwa0VkUmcwNmJ5X1Vpa2wxSVVQVmdyTFYzejg2Y1h0NE14WHNFSXktRHZ6a9IBaEFVX3lxTE5JVWQzdHRyS1JrOTJjRTV5XzhXbkFoU0FQOTVwSUJXYmZkTWpCUktoZzlKWl9YdWFhQWg3eEg2VHNOaS1vd2Vja0M1VTF2Tmk1TlhUTXcxS0hCWXhqdlNCSTZ4bHlUX2JW?oc=5",
-      "published": "2026-12-03T11:14:25+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo BBC",
-      "summary": "Por que cientistas estão mudando a forma como medimos o tempo — e querem redefinir o segundo BBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-ser-pa-s-de-idosos-em-2050-mas-o-mercado-ainda-o-b5620652af94c2",
-      "category": "Economia",
-      "title": "Brasil será país de idosos em 2050, mas o mercado ainda os m - O Brasilianista",
-      "snippet": "Brasil será país de idosos em 2050, mas o mercado ainda os m O Brasilianista",
-      "source": "O Brasilianista",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRWhVXzJlM2Uyc2hQUWdNaFVOenJienRDMVN5ZkpwckZUb0pEeWZsckVURkptS1pDSEVLaHpQTTdia21IYWk0M3V4em9JYVQzZ0QxNFFMdUJnbU1NRHlRbzNFQW1rb2c2SkhyZ3VvMzRYRkppMUlXZ3ZmVkZJVDVETzMxR2ZjSXdCd2wyVkxLblJ3anBoME5RclZodmdkWXJMV0ZfYTN3?oc=5",
-      "published": "2026-12-03T09:00:00+00:00",
-      "image": "",
-      "tone": "gold",
-      "dek": "Brasil será país de idosos em 2050, mas o mercado ainda os m O Brasilianista",
-      "summary": "Brasil será país de idosos em 2050, mas o mercado ainda os m O Brasilianista",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "son-la-promovendo-a-inova-o-a-transforma-o-digital-e-a--835fa90b3f339a",
-      "category": "Tecnologia",
-      "title": "Son La: Promovendo a inovação, a transformação digital e a transformação verde por meio de ações práticas. - Vietnam.vn",
-      "snippet": "Son La: Promovendo a inovação, a transformação digital e a transformação verde por meio de ações práticas. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbXpQZTJ1WXc2Y2RldWxFcmltdkZmMUl6Y0didGxld0ZXRUpfdnFyakdSdER2SDZPcDNXNnpNUUN3SXJEUllSUm5Zb3BMVXl0UWc0VGlmT3ZqNWxKLUdaZEFHU3FyM25kS2tpWWJXYjV6cTBYMWlPMy1DMmRMY3R2aW5iRUtybmFkOGxSUTF1Q0xOdU9KUndDelZFMGxmWmRydU11Wk9kMWs3b0VrMldZOU1WX3IzVERvV2lkSg?oc=5",
-      "published": "2026-12-03T04:18:10+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Son La: Promovendo a inovação, a transformação digital e a transformação verde por meio de ações práticas. Vietnam.vn",
-      "summary": "Son La: Promovendo a inovação, a transformação digital e a transformação verde por meio de ações práticas. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "cones-do-mercado-brasil-ser-primeira-grande-economia-do-be65cb218d0623",
-      "category": "Economia",
-      "title": "Ícones do Mercado: Brasil será primeira grande economia do mundo a se tornar ‘cashless’, diz Marcelo Tangioni, CEO da Mastercard - Times Brasil | CNBC",
-      "snippet": "Ícones do Mercado: Brasil será primeira grande economia do mundo a se tornar ‘cashless’, diz Marcelo Tangioni, CEO da Mastercard Times Brasil | CNBC",
-      "source": "Times Brasil | CNBC",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPc0MwVXFieUx1ZEFTM0szLWlRbnB4Y0w4SjVIQzN2Tjh0bUFlYW5TNmJvYmJRTHpQZ0dKWU1MZGpFNmRVT3R0MXZoQ1dLR25VMzY5U0Q5X1J6WnhES3pDdXhJOGpJSXN2MTlpcmxYYlpaNWhhMzBzcFlXZTgxT0ZDU2s2WkM2V3hjTDFORDN0bnN3amNMRjA3bVJCSTNxZlBrV0hMOHdFS3c1eXQ1b2w0b2puRE5DckpULXpjSDVYajM5bjRaWVJNSldDWHpzTVR5OXdQei1UNnlCb0VWR3NZZU13SXZ6dDYxdWlhOVMtdk9kejc3cmZWMFpxUFVxd1ZQ?oc=5",
-      "published": "2026-12-03T01:42:00+00:00",
-      "image": "",
-      "tone": "gold",
-      "dek": "Ícones do Mercado: Brasil será primeira grande economia do mundo a se tornar ‘cashless’, diz Marcelo Tangioni, CEO da Mastercard Times Brasil | CNBC",
-      "summary": "Ícones do Mercado: Brasil será primeira grande economia do mundo a se tornar ‘cashless’, diz Marcelo Tangioni, CEO da Mastercard Times Brasil | CNBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "cruzeiro-x-internacional-escala-es-e-onde-assistir-ao-j-e96f4e53d76d51",
-      "category": "Esportes",
-      "title": "Cruzeiro x Internacional: escalações e onde assistir ao jogo do Brasileirão - CNN Brasil",
-      "snippet": "Cruzeiro x Internacional: escalações e onde assistir ao jogo do Brasileirão CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVnJpUGE0VVRaTWJheGxiWmZTOGhnWUJkNGJBbE9tODdCandmeDYtMGJncElKeERDek9SZGFEMXFqNVF1d3pfNVlMUmlDM1Zsd3I3a2J3MGo3LVZLMG5SS1RFQXRPSDBHNHNCWmpBdU9mX2phanRTSFd6SEJmei1aMVE3LUdYVlBCelJXMHJJaWlOMWV2cl94WWdPTDRQVVFiVVRIU2U4YU05SjlXYnAza0JBWU9XazlNYVhPd2NmSUNFclhJU3c?oc=5",
-      "published": "2026-12-02T23:32:57+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Cruzeiro x Internacional: escalações e onde assistir ao jogo do Brasileirão CNN Brasil",
-      "summary": "Cruzeiro x Internacional: escalações e onde assistir ao jogo do Brasileirão CNN Brasil",
       "summary_by": "descrição da fonte"
     }
   ],
