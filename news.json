@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:02:54.956566+00:00",
+  "updated_at": "2026-12-17T23:39:33.604404+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,34 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "lula-destaca-papel-das-for-as-armadas-na-defesa-da-demo-b527a992c8f3d3",
+      "category": "Brasil",
+      "title": "Lula destaca papel das Forças Armadas na defesa da democracia - Agência Brasil",
+      "snippet": "Lula destaca papel das Forças Armadas na defesa da democracia Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRjVuOU1aX2QxRHdnYjhzMFFkTnRXZHJYMTZBVFByTjZCZjAyV0dYd21POXJVUmVqUEJQVFZfbTEwRWNNLTltdEJvZDl2ZkE5cm03SkRRMlduTHc3cUZxb2hVT05qS3k4VEFCMVh0NE5BRFRJQVB3cGxtV1lhTWRNdWxzS1QwZV9MZE92bHd6V05iNzdRQzJCdW9HYVV6a2FsRTI3ZzNaVEVtSFp6VHlqZ1JzN1o1c09vQWpz?oc=5",
+      "published": "2026-12-17T22:53:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Lula destaca papel das Forças Armadas na defesa da democracia Agência Brasil",
+      "summary": "Lula destaca papel das Forças Armadas na defesa da democracia Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "em-licita-o-in-dita-no-brasil-justi-a-e-seguran-a-p-bli-544c85fc036f93",
+      "category": "Polícia",
+      "title": "Em licitação inédita no Brasil, Justiça e Segurança Pública incorporam tecnologia de proteção balística para forças policiais - Governo Federal",
+      "snippet": "Em licitação inédita no Brasil, Justiça e Segurança Pública incorporam tecnologia de proteção balística para forças policiais Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOaV9vM0JzUnB4bTg0SUVObkFtOGRTNkJsbGxfQ0lDZDdiUUM1emM1aHNjaG1oc2xfNG5lTnBfVV9pMXAwbW8zcEZVakhBaFBpcXJaQ0YyaHBPUnYxVWVBT0JuZF96YjRQRDF2X3prMGNyVHAwOHhtdzItUGcxS0tOZzVoQ2hJQVpTanFCUlNIM2pheXVDbEtYNnJLcDY2Tm9XSlhiMmY1OFdsdDJaYkZ2U01QMzgzblVZVnYzRzVRWk5ONE9DbkJaZzB1TVQ5OGpGZDV2WmRIaEo2dFEyb3phN3BwanQ0TmhQX2xFdEdTWF9mTE5vNmVmd1JCZE16RHM?oc=5",
+      "published": "2026-12-17T21:17:36+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Em licitação inédita no Brasil, Justiça e Segurança Pública incorporam tecnologia de proteção balística para forças policiais Governo Federal",
+      "summary": "Em licitação inédita no Brasil, Justiça e Segurança Pública incorporam tecnologia de proteção balística para forças policiais Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "durigan-elogia-decis-o-da-omc-sobre-tarifas-dos-eua-ao--6ee38fd8cee8c0",
       "category": "Brasil",
@@ -83,6 +111,48 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "quando-a-vit-ria-africana-revela-o-racismo-que-o-brasil-6fa35ae27c83c7",
+      "category": "Esportes",
+      "title": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol - CNN Brasil",
+      "snippet": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNVdfazE1UV91QTBMUWpiNjNiX3VreFU2c1QyU3JzdFJJQnJWTXU1RUtJMUVVOWVnekZ1MXF5M0RUNkt0Mm5UQzlqQnFpOEZyWmhScmUzNUtvSTlmQnVJc1o1RWVHeWUyendsczl6VjlmYUpXcll3S2VkVVBuYWZnT1I0ZFdZSEc0SEhBWGlMTU05TklWLTd2bmk1aVMxVE1IQ2hvUlQ0RmE2dEJmRHJoTWZpdllsOE50Tk85OE1EaFJnc2VoLWYwakhWOTEwVk5JN0lPS1Uta2NXUm8tSmh3?oc=5",
+      "published": "2026-12-17T16:33:15+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol CNN Brasil",
+      "summary": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "sele-o-sub-20-convocada-para-sul-americano-veja-lista-c-fbaa3a76899443",
+      "category": "Esportes",
+      "title": "Seleção Sub-20 é convocada para Sul-Americano; veja lista - CNN Brasil",
+      "snippet": "Seleção Sub-20 é convocada para Sul-Americano; veja lista CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckdDbG9qM3F6bWQteUMySFdTVTJSZHJIaE5iWDc1V0Y0NWF5emJteDc5QjZqYlFaMmFGZG9ZSnBzWWR4SFVkbHB0NUhsTThfVkxMelZ5ajFNSXV3ZkJqc3B0YzNqSlI5UXNYRUdJOGJaOExFcjF1aFRFYWVWTFJZZndNWXpLX1plUlliWGVxcUt1RjBDbUtYdk1hVXFFSmdYWXBEVm9tUi1yRUhyWWY2dERTN01aWHpVaWJOTVpXVQ?oc=5",
+      "published": "2026-12-17T16:25:21+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Seleção Sub-20 é convocada para Sul-Americano; veja lista CNN Brasil",
+      "summary": "Seleção Sub-20 é convocada para Sul-Americano; veja lista CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "times-mais-odiados-do-brasil-pesquisa-revela-quem-lider-3ea16ffedb738b",
+      "category": "Esportes",
+      "title": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking - Folha Vitória",
+      "snippet": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
+      "source": "Folha Vitória",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmF6akFFbHJtVFd5NVR2T3FqZkNZb2RJRjlpamZWamhmZ3poOWdUVkx6cnpkLTR3UGRITlNEcjUtSlpWbnJhWlc5WDhNVlA1ajU1aXdSMGtZb0laclRpeW1aV2VFWVNMY0JNRm9HUDZUbjJmRVFGMXozZG1kakIxZXRHX25GM09rQkNkVDRMc0l6YU4tenEwamxhTnU4U0FrVE94ZE5MUEVGTWhXdnVwNHEzczZoeXM?oc=5",
+      "published": "2026-12-17T15:04:36+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
+      "summary": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "marcio-pochmann-defende-cria-o-de-big-tech-p-blica-bras-1c99bd93dbf03b",
       "category": "Brasil",
       "title": "Marcio Pochmann defende criação de big tech pública brasileira - Agência Brasil",
@@ -136,6 +206,20 @@
       "tone": "",
       "dek": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
       "summary": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "marina-silva-diz-ser-maior-3-via-do-brasil-mas-descarta-8f16b898d322e0",
+      "category": "Brasil",
+      "title": "Marina Silva diz ser 'maior 3ª via do Brasil', mas descarta Presidência - UOL Notícias",
+      "snippet": "Marina Silva diz ser 'maior 3ª via do Brasil', mas descarta Presidência UOL Notícias",
+      "source": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVVdBaldTNURmSk1FTU1mQmh1SFhJT2x4T3p6MnotUEJxUWVjZ1AwcjR4N0VITmZDaWpxZEMwLWdvZDNxTE02cWFBcG1CcElfWVR6LW56UjNySlQ5dGFXS2pLMGs3bDM1aFVkVTV5ZkJfd19jMzF0aEJ1dVlfNHhVRUVnRlpXUDZDbm1kN2E1b2cwd0dDcDZWT0dBVWc3Z05fRDZMTVBxekplQ1JKdk40VnhKNl9WY2hielFYM2lQa0RUZjZ1TVFVVWZscFNia2tFV2c?oc=5",
+      "published": "2026-12-17T07:00:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Marina Silva diz ser 'maior 3ª via do Brasil', mas descarta Presidência UOL Notícias",
+      "summary": "Marina Silva diz ser 'maior 3ª via do Brasil', mas descarta Presidência UOL Notícias",
       "summary_by": "descrição da fonte"
     },
     {
@@ -318,6 +402,20 @@
       "tone": "",
       "dek": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC ICL Notícias",
       "summary": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC ICL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "an-giang-implementa-tarefas-para-o-desenvolvimento-da-c-3d227df755e071",
+      "category": "Tecnologia",
+      "title": "An Giang implementa tarefas para o desenvolvimento da ciência, tecnologia, inovação e transformação digital até 2027. - Vietnam.vn",
+      "snippet": "An Giang implementa tarefas para o desenvolvimento da ciência, tecnologia, inovação e transformação digital até 2027. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNGZ2SnhOWjRMYldXaUJBbGlFUE9HbkJweTl6UVB3NWJ2QmhLekFmVkF3Q2pEQ1E3R2liNDYxeUc0MjlmTWZUcW5LUUh6TWRacFFpTFFYRlF1dlc0OEtqUEg2cEl6OTBEQlc1WGVTUEZ2R3NnQUgyMHphazlaRWlOT2RiczBhTmNZRnhYYko4Y050WHhPZlJpcmJjRDk2TG05WlZQRFRRTmZnV1lBRlhKd0xELTJJUWs2V3ZocXVQTnpmNl9tMUE?oc=5",
+      "published": "2026-12-16T13:43:41+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "An Giang implementa tarefas para o desenvolvimento da ciência, tecnologia, inovação e transformação digital até 2027. Vietnam.vn",
+      "summary": "An Giang implementa tarefas para o desenvolvimento da ciência, tecnologia, inovação e transformação digital até 2027. Vietnam.vn",
       "summary_by": "descrição da fonte"
     },
     {
@@ -738,104 +836,6 @@
       "tone": "purple",
       "dek": "Iggy Azalea confirma show no Brasil OFuxico",
       "summary": "Iggy Azalea confirma show no Brasil OFuxico",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "juventus-sofre-virada-em-dez-minutos-e-perde-para-o-mon-73e38033d24f7c",
-      "category": "Esportes",
-      "title": "Juventus sofre virada em dez minutos e perde para o Monza no Italiano - CNN Brasil",
-      "snippet": "Juventus sofre virada em dez minutos e perde para o Monza no Italiano CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMW5PeGZXLWhNSTlQX2hjaDh5MEN0cWNrUkV1V1dIa3BiX1Z0TnFCbmJldl9qMHpVTDRiazl2cUMxVUJsV0U4aXc2V2J2M3lWX3BjWXdJQlM2blZGSFZVeVNuRURvTXFDVzZrMzFtbHNyRWt3VmxqWXdPbXhKUDJWbzVCaEZ6UUYzWXVua2ZSb0Y3WmhkMExYOEtiRlp6UjJBNDhFdDJrR3JLb2J0dXB0VG8teWh6cl8zT0pjaTNYQ04zcFB5TDRaLUVVcXB2YmZxYlJVSHU4S3lUR3QzWGh4LWc2OFMtM0VqUTFZ?oc=5",
-      "published": "2026-12-14T22:40:42+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Juventus sofre virada em dez minutos e perde para o Monza no Italiano CNN Brasil",
-      "summary": "Juventus sofre virada em dez minutos e perde para o Monza no Italiano CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "novo-complexo-da-pol-cia-civil-ser-o-maior-e-melhor-do--5ce07074c45e42",
-      "category": "Polícia",
-      "title": "“Novo complexo da Polícia Civil será o maior e melhor do Brasil”, afirma Daniel Vilela - Goias.GOV",
-      "snippet": "“Novo complexo da Polícia Civil será o maior e melhor do Brasil”, afirma Daniel Vilela Goias.GOV",
-      "source": "Goias.GOV",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1p3U1NTbG5LZFNIQXR3QXFFcXAyUFVaaXVtckxpRGtCeDBYQk9fSG5JSTZvTUNmbDhvTl9lWXltdlk3OVItajBGNHVINkFOaDRoZXRYX0pGTkNiVzRVczFOUmJFRHU4X2dPRUZrQUFPOUtpd0c0M203aXVIby1MNGVweU4wOTFkTHg5R0IyeHhoSWpybENmUlZGOExFckhiWFlud1V1cWdWU0lPd0xQdWktaUMxUQ?oc=5",
-      "published": "2026-12-14T22:18:21+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "“Novo complexo da Polícia Civil será o maior e melhor do Brasil”, afirma Daniel Vilela Goias.GOV",
-      "summary": "“Novo complexo da Polícia Civil será o maior e melhor do Brasil”, afirma Daniel Vilela Goias.GOV",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "waack-brasil-insiste-no-multilateralismo-de-um-mundo-ex-1983b7472838a8",
-      "category": "Brasil",
-      "title": "Waack: Brasil insiste no multilateralismo de um mundo extinto - CNN Brasil",
-      "snippet": "Waack: Brasil insiste no multilateralismo de um mundo extinto CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVNGaUNkNGFRRHJNQ3JFRlFKTlVHYUc2bGxRSnlXeGZhc21heFRreGpsSnRNQVRXZWZFczRFUmpaZjdwZEpwaFlCb0FsYk95bkxvSmlkNEtFd1I3TFk1c2ZxdWVOUmlaTGp3U1kyR0JRc1ROVWdTMXdDWWxOeWdkWlJWZVZadFhfeUVETURSODRfckJ2SnZYVHg2a0Vfc3VwT09CcFBuUQ?oc=5",
-      "published": "2026-12-14T22:01:59+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Waack: Brasil insiste no multilateralismo de um mundo extinto CNN Brasil",
-      "summary": "Waack: Brasil insiste no multilateralismo de um mundo extinto CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "governo-federal-lan-a-instituto-nacional-de-intelig-nci-d418ba9d7fa8b4",
-      "category": "Tecnologia",
-      "title": "Governo Federal lança Instituto Nacional de Inteligência Artificial no Recife - Governo Federal",
-      "snippet": "Governo Federal lança Instituto Nacional de Inteligência Artificial no Recife Governo Federal",
-      "source": "Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeDJsMUtxRlQ0QmVUY1lnQ1NmTTA0M2NWMU91SXY5YlZaaWpMY3FCYnprZkpVLU93RFdQQmVZZ3M2Y3NlSzhva0RKUkd1elY1Tkc1T1NERnhlYlFhVkc4NDRfSC1sUW9FUU80WkUzRGgwVnpXWDg1dE93VzZHVERncW1KejVKNDJYMHRZYTJVU3Vob1RFRENVelJqOEJMQ0FGeUZMT2NubWVPaFdhVEMtdV91R1czcldDdzZobFBYYlBxZXlBVnJpUDZYZklKdzM5M2lteTBZOF8?oc=5",
-      "published": "2026-12-14T20:44:00+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Governo Federal lança Instituto Nacional de Inteligência Artificial no Recife www.gov.br",
-      "summary": "Governo Federal lança Instituto Nacional de Inteligência Artificial no Recife www.gov.br",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "atl-tico-mg-acerta-renova-o-com-gabriel-delfim-at-o-fim-b931a4974e9544",
-      "category": "Esportes",
-      "title": "Atlético-MG acerta renovação com Gabriel Delfim até o fim de 2030 - CNN Brasil",
-      "snippet": "Atlético-MG acerta renovação com Gabriel Delfim até o fim de 2030 CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVXIwczQ1MEVXQUtuMk5YWENLTGxjamxJTTFWaGZKQTJTcDA5b3ljMDZ2S25ibnI2X1BlSmQ4a0RJS3gxZDVVd21WTjcySk0xVlpraVNHVEI3Rnpsd25Eb0hPMW8xV2c1ZDJfcWdoSWlqaUVVQUtYWk9RT01EUjRTcEgxMnpMOTFUc1BmU2ZEZ0hYSXA0dVBvQ3hKNEFleXZiTDN6U2F4OW51UnlkQ3M0YVczVmtPNzIwUmtEc1kxRm84QlZzLWZTbg?oc=5",
-      "published": "2026-12-14T19:43:44+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Atlético-MG acerta renovação com Gabriel Delfim até o fim de 2030 CNN Brasil",
-      "summary": "Atlético-MG acerta renovação com Gabriel Delfim até o fim de 2030 CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "tom-hanks-defende-o-nepotismo-na-ind-stria-do-entreteni-25ff724b60397a",
-      "category": "Entretenimento",
-      "title": "Tom Hanks defende o nepotismo na indústria do entretenimento - OFuxico",
-      "snippet": "Tom Hanks defende o nepotismo na indústria do entretenimento OFuxico",
-      "source": "OFuxico",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ0YyMS1JYlZKWUR4ZXVzaWJqVGhKUWY5TmlhUlI4N2U2QVdSZ0tOUjNhZmNOZ2lsS184TTUzQnVDVFlpRHo0cDJSdkVTdllYRi05d002MExXajZPT2lqSnQ0d0pQcnJ5SnIzcENFcXJ0WC1tM2xoX1FLS1lEVjB2Wi04WUJTMzI0ZDRIcVFYeUhXZlZPX1ZNNUlBZC1JMDhPRVJDQVMyWEVHVEFiSnA4R3JaNEg?oc=5",
-      "published": "2026-12-14T19:12:02+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Tom Hanks defende o nepotismo na indústria do entretenimento OFuxico",
-      "summary": "Tom Hanks defende o nepotismo na indústria do entretenimento OFuxico",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-e-fran-a-treinam-opera-es-aeronavais-na-amaz-nia-b4ca3c4c652541",
-      "category": "Brasil",
-      "title": "Brasil e França treinam operações aeronavais na Amazônia - Agência Marinha de Notícias",
-      "snippet": "Brasil e França treinam operações aeronavais na Amazônia Agência Marinha de Notícias",
-      "source": "Agência Marinha de Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUh1OW1XUnZLbjNSNXhxRktCWTFIUFFEX2dOUk45YjN5Qlh4NXhrOEcyOGZkeC1YbnhVNjl2c0xZRGZPbGF5VFZOSVctcGZmYkpmM1pUNG5Lc0lkTGJGQ1lGMHdvaGVZMVdXdmdpSkRTNm44cXNJTnVGOGtuYUFSeGlnMGkxRUw1STk1LTNvUzZqeTAwWHNvbHNPNmJodlBQRTJ3TVJxOXk?oc=5",
-      "published": "2026-12-14T19:11:44+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil e França treinam operações aeronavais na Amazônia Agência Marinha de Notícias",
-      "summary": "Brasil e França treinam operações aeronavais na Amazônia Agência Marinha de Notícias",
       "summary_by": "descrição da fonte"
     }
   ],
