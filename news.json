@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:55:59.620919+00:00",
+  "updated_at": "2026-12-17T13:10:45.851043+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,34 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "marcio-pochmann-defende-cria-o-de-big-tech-p-blica-bras-1c99bd93dbf03b",
+      "category": "Brasil",
+      "title": "Marcio Pochmann defende criação de big tech pública brasileira - Agência Brasil",
+      "snippet": "Marcio Pochmann defende criação de big tech pública brasileira Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGNaN3lwM0hVMVBNNEhnVFBkb3U4d1NYaVpVVW5ibk1yWHVDemZaOV9ZNE82bHdnTWVYd2h1YUs0bDNHMHFvel85REEzdWsxVUw0ZVNXOFBBckpVUUFSRkRieHV5WHVZd09NQ2syTFVPM3lCQjBfTFJZSFNhOHZma09kMkdETEdGdkFDaUJkSEg1MTZwX0F6Z0diR1JmV1NlU0pNX0RMME5tSkVjNTJBRjU3UjhzSmRZZXJJcg?oc=5",
+      "published": "2026-12-17T11:02:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Marcio Pochmann defende criação de big tech pública brasileira Agência Brasil",
+      "summary": "Marcio Pochmann defende criação de big tech pública brasileira Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "katy-perry-no-rj-cantora-prepara-show-especial-ao-p-r-d-66e9fbffdd77f7",
+      "category": "Entretenimento",
+      "title": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol - OFuxico",
+      "snippet": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
+      "source": "OFuxico",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREVOZW5WWXdNUDdPUnM0Zk5JaEZhdmJMbDlJZXVaVXRpWXRPVlBRdU8tTGNVUGRGclVqNmhBMk1wV29OTWlwSGhZZWQ1NzRtQTg5S1RDQS1xUXBqY3JnU1BMM01xTHhmeEtFR3IyT3BkU3ZRUTJYZ0htRFpkSWYxRmJKWnBfYm4tUDNadkJMeERJdjFRM20yOHJmV3RiUzI4a2RoTHVBY2ZLb3lndTY3TkdMcEU?oc=5",
+      "published": "2026-12-17T10:45:00+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
+      "summary": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "escala-5x2-come-a-a-valer-no-brasil-g1-626ce5ebb39a16",
       "category": "Brasil",
@@ -38,6 +66,62 @@
       "tone": "",
       "dek": "Repórter Brasil de 16 de dezembro de 2026; assista na íntegra TV Brasil |",
       "summary": "Repórter Brasil de 16 de dezembro de 2026; assista na íntegra TV Brasil |",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "h-136-anos-no-mesmo-est-dio-time-ingl-s-anuncia-nova-ca-6a7c1fbb29d239",
+      "category": "Esportes",
+      "title": "Há 136 anos no mesmo estádio, time inglês anuncia nova casa de R$ 9,5 bi - CNN Brasil",
+      "snippet": "Há 136 anos no mesmo estádio, time inglês anuncia nova casa de R$ 9,5 bi CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMDJCYTFfRmRYWTNJa3FmeWFQVVo2M2NHenV6ZmpEeERIQVZhLWxHOGhsT0QzeEJhYm9DM01oVi1kWDJ0STJneFdLS09Ga25lLWhmMW9pZjR5dk9mZzliVFFWa2JTajBEWUM0WUdzOWRkVS1VcEZKRW14Q2lHb2p5MDlUZ04weDRFUVJZYlhHTkRQOGFLUUxmVnJ0Z2NJQzJmQVpzdkJ4YTlGYVA4SlNPWWkyOTFfSGxTR2Zxcmstb3VNVTdDeTRvY1cyQnpKMTY4REJBOFJDa3JYWGZIV2ZEVkh2bkFkMEZi?oc=5",
+      "published": "2026-12-16T20:57:11+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Há 136 anos no mesmo estádio, time inglês anuncia nova casa de R$ 9,5 bi CNN Brasil",
+      "summary": "Há 136 anos no mesmo estádio, time inglês anuncia nova casa de R$ 9,5 bi CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "lncc-abre-inscri-es-para-cursos-de-computa-o-cient-fica-b3e65dd93867bb",
+      "category": "Tecnologia",
+      "title": "LNCC abre inscrições para cursos de computação científica — Ministério da Ciência, Tecnologia e Inovação - Governo Federal",
+      "snippet": "LNCC abre inscrições para cursos de computação científica — Ministério da Ciência, Tecnologia e Inovação Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTdGd1pvZzhRc3otTDFQSVJlTG9iUDY2ZHptcVh4THNoemtOT2FINEFYMC1CTzVIY1dDSkZ0MElEYk1KaTVJQUVxNEZ5eXdjM2Q3OUxNbEEwN2NqWHR6Tm5QSzhoVVVFZVExb2dTMTEwWkhZSWhmZi16di1LZE1SdEZRQXQ2TE5WUWI2cXp5NWNXVkRfbU5ZemVIYXBCS05MMW1hRGU5dWRyem04NDJkWXdweXVnQ1RmSWpTd3VB?oc=5",
+      "published": "2026-12-16T20:32:33+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "LNCC abre inscrições para cursos de computação científica — Ministério da Ciência, Tecnologia e Inovação Governo Federal",
+      "summary": "LNCC abre inscrições para cursos de computação científica — Ministério da Ciência, Tecnologia e Inovação Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "lula-encerra-g20-com-rejei-o-declara-o-de-trump-e-refor-1bc660147c35a7",
+      "category": "Brasil",
+      "title": "Lula encerra G20 com rejeição à declaração de Trump e reforço ao protagonismo do Brasil - Partido dos Trabalhadores",
+      "snippet": "Lula encerra G20 com rejeição à declaração de Trump e reforço ao protagonismo do Brasil Partido dos Trabalhadores",
+      "source": "Partido dos Trabalhadores",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNENwYVBZcE9tekozRDQ3NmxVSVR4WjVjQ2t6blhtV2kwNzc3MDFPTTRXcVVsUGtaMWlYZnFoeWVlSW0wSEExUGJMbmdZNXQ4UWE3MW1GdDVQOENxUFdjaFRxTGFSY3Z0bVdwTmx3cEJZbU5vT0NWZDFxWHgwSlJCVGRPdTlMYVJTUnlwTnh1OWI4OEs50gGcAUFVX3lxTE1nSWVyNVRoUDJIcjRzaFpWQU5rQ3RDOXRlRC1KU2dhVnJJNm9aUzktWnV0ZGRKYWt0RHNfRFdJNnJiX1FvMEFsMlJFZW5iVjBuV1k5NzBsS1l0aU9nTjd1VzVZR1VqaVJwUFdOT3JhQ2tDMEdiTVAtdUd2cXBNaVVnbmZtUDJLdGVpMnJTZEZneTNmVGdPX3RjaU5IZg?oc=5",
+      "published": "2026-12-16T20:21:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Lula encerra G20 com rejeição à declaração de Trump e reforço ao protagonismo do Brasil Partido dos Trabalhadores",
+      "summary": "Lula encerra G20 com rejeição à declaração de Trump e reforço ao protagonismo do Brasil Partido dos Trabalhadores",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "psg-bicampe-o-mundial-veja-lista-completa-de-todos-os-c-b2fb77c0ff6b34",
+      "category": "Esportes",
+      "title": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões - CNN Brasil",
+      "snippet": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT3EweG9lam5UcWxadDJ1czJxQ2FlRGU3c09rUWlKSjNyaFFGa0tvbGY3TUM2c2g3dHZRWjVSbEIxSDhWQm1zWHprTnd1Q0phOUdGWlY4WXU4RTBLSEcxS2JOQ3BGTVZ6Q2xjSW52WU04aU12bUFHZE92SlNTaVNILXUxRHBtUkJiazVKallhb0hrWGJMMkRvdlR6Y0t2Tk13cEtfRWN2c0dfc1JuZVBDenRIOVppUVVQaE1BTHJXREg5enpVUzhLQXY3MEphODBzeTRvYXdIOA?oc=5",
+      "published": "2026-12-16T18:23:41+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões CNN Brasil",
+      "summary": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões CNN Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -108,6 +192,20 @@
       "tone": "",
       "dek": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC ICL Notícias",
       "summary": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC ICL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "dak-lak-organiza-um-encontro-tem-tico-com-eleitores-sob-ef00b9dafa837f",
+      "category": "Tecnologia",
+      "title": "Dak Lak organiza um encontro temático com eleitores sobre ciência, tecnologia, inovação e transformação digital. - Vietnam.vn",
+      "snippet": "Dak Lak organiza um encontro temático com eleitores sobre ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWm9fT1VQaEp4N1VSRXAxMnItMGxoREkzYkN4cmxRZjdWQ3dRNF9Rc1ZXZ05RQXZ6ZHdXTnNaNk40Y3BOOTZtZGtNZ1JreTJKelk1MGdDQ1ZyVXBndkcxWHloOWx3OW04c3h3R1p5Ry1mWng4Sm1URDZua3dWbVlacTBDYk56UHdvQ1otSXd1TGx0VFZzZWlDY2NOUm1fMURGMXR3d2VkWTZ6b3FSOTloQTdXX2p0UTZEN0g0MDlBeHFNZm9Ra3FUb0tzcjk?oc=5",
+      "published": "2026-12-16T13:13:46+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Dak Lak organiza um encontro temático com eleitores sobre ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary": "Dak Lak organiza um encontro temático com eleitores sobre ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
       "summary_by": "descrição da fonte"
     },
     {
@@ -192,6 +290,20 @@
       "tone": "",
       "dek": "Escala 5x2: veja o que muda a partir desta quarta-feira Agência Brasil",
       "summary": "Escala 5x2: veja o que muda a partir desta quarta-feira Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "a-qu-mica-acabou-como-g20-distanciou-ainda-mais-lula-e--eec6fc814eb5d5",
+      "category": "Brasil",
+      "title": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump - BBC",
+      "snippet": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mRkVWb254NVFyQUtRQlcwX0hKdGk2aGE1bjRLRDFXOVpLRGRFaWRiM2FTZVBWNHZjUWMxRHl1VnA4RmcydnZzNGl2NUcyYUtGMmN5NHFrVlR0X1RsQkt4OUF0MNIBaEFVX3lxTE43WFZoaHJBbExSS0JZZ3lFcXhZQThhZjRzb3ZpY0xqT0hMNEs4aUdhdERCMEI2SXd6VlhGdHAwRlpZRHg4WnE3Znp5NGdja01JS0R3Z3NoaG01WlVZeG9WLVVoNWZ0aVd4?oc=5",
+      "published": "2026-12-16T09:30:58+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump BBC",
+      "summary": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump BBC",
       "summary_by": "descrição da fonte"
     },
     {
@@ -433,20 +545,6 @@
       "summary_by": "descrição da fonte"
     },
     {
-      "id": "concursos-de-pol-cia-2027-atualizado-veja-as-oportunida-0fb3776ed755de",
-      "category": "Polícia",
-      "title": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades - Estratégia Concursos",
-      "snippet": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "source": "Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIblhnVDhKNzRXdk9UY0NIYlNldDh0Y2FvSlpCTTVRYTlxRUc5Q0JDSnFNNDVSQ3hpcmtfckpCYjFGVnZJNVJqWVlaeEhZNmNfcV96c0lSekNVY25sTE1IbnBfd283X2dOMHY4TUZB?oc=5",
-      "published": "2026-12-15T07:57:00+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "summary": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "summary_by": "descrição da fonte"
-    },
-    {
       "id": "concursos-de-pol-cia-2027-atualizado-veja-as-oportunida-b52a6d36c02738",
       "category": "Polícia",
       "title": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades - Estratégia Concursos",
@@ -458,6 +556,20 @@
       "tone": "red",
       "dek": "Concursos de Polícia 2026: Atualizado! Veja as oportunidades Estratégia Concursos",
       "summary": "Concursos de Polícia 2026: Atualizado! Veja as oportunidades Estratégia Concursos",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "concursos-de-pol-cia-2027-atualizado-veja-as-oportunida-0fb3776ed755de",
+      "category": "Polícia",
+      "title": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades - Estratégia Concursos",
+      "snippet": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
+      "source": "Estratégia Concursos",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIblhnVDhKNzRXdk9UY0NIYlNldDh0Y2FvSlpCTTVRYTlxRUc5Q0JDSnFNNDVSQ3hpcmtfckpCYjFGVnZJNVJqWVlaeEhZNmNfcV96c0lSekNVY25sTE1IbnBfd283X2dOMHY4TUZB?oc=5",
+      "published": "2026-12-15T07:57:00+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
+      "summary": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
       "summary_by": "descrição da fonte"
     },
     {
@@ -654,104 +766,6 @@
       "tone": "teal",
       "dek": "Secretário confirma Supercopa do Brasil 2027 em Brasília Esportes Brasília",
       "summary": "Secretário confirma Supercopa do Brasil 2027 em Brasília Esportes Brasília",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "alexandre-schneider-fonteles-e-as-contas-que-o-brasil-p-96fa47c22efec4",
-      "category": "Brasil",
-      "title": "Alexandre Schneider: Fonteles e as contas que o Brasil precisa pagar na educação - UOL Educação",
-      "snippet": "Alexandre Schneider: Fonteles e as contas que o Brasil precisa pagar na educação UOL Educação",
-      "source": "UOL Educação",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSnFmNjl1MGlVRWNZUVlTcW1pdWh4N3Q0WGpQTWhlX0pGNlBXTGFyNWpLZWpBa0VCajVGT0x4ZzVjQXVqbWYySjdGRmVzazdnSWFkb1VkbTY5MW9QSFpQcjd1bzRBQU1YREljcl9Ea3JyOXN5Q1BaQlRMdVVudENCWXZkZUZ4Y1l3dzZVN0lHUTBFNjlXcXNQY200YkFZazhiMUh0Y2pLT0Y3YnBMOENZY1hxVDhpTzlkSm1oUzVBRjhhek9nX25iS1Nn?oc=5",
-      "published": "2026-12-14T13:04:01+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Alexandre Schneider: Fonteles e as contas que o Brasil precisa pagar na educação UOL Educação",
-      "summary": "Alexandre Schneider: Fonteles e as contas que o Brasil precisa pagar na educação UOL Educação",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "implementar-um-programa-para-atualizar-conhecimentos-e--e946e2938260da",
-      "category": "Tecnologia",
-      "title": "Implementar um programa para atualizar conhecimentos e habilidades em ciência e tecnologia, inovação e transformação digital. - Vietnam.vn",
-      "snippet": "Implementar um programa para atualizar conhecimentos e habilidades em ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUNqYWFQby14UEhURndiYUtEdzlVTlhUai1DMUJ4d2lWQnp5cElKUlROYVp5YjlXOGNYeHVvbTd6aUdCSnFHWU9FU1pkb2RUMGFkN2FacV9PV0NFMUF5OGdqS01rMWRUUnpiNmY3aGc4dDQ0Y3dHajdjUlFUTl9MbFpJb1RFNUtydzNuTm5jT0NDeDlUT3pqbG0tYVViYVRxNlRRd25MWDJ5SlB5ZFl0Q2hIcFJVX3pXOUE?oc=5",
-      "published": "2026-12-14T11:47:22+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Implementar um programa para atualizar conhecimentos e habilidades em ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary": "Implementar um programa para atualizar conhecimentos e habilidades em ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "implementar-um-programa-para-atualizar-o-conhecimento-e-01654393d8eeb8",
-      "category": "Tecnologia",
-      "title": "Implementar um programa para atualizar o conhecimento em ciência e tecnologia, inovação e transformação digital. - Vietnam.vn",
-      "snippet": "Implementar um programa para atualizar o conhecimento em ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLWdjem5zZ1ZhLTdlajJlb3EydWV4cTB1R1RvNWFneHQ1ekVQR3RSX0I0Q2NmTzVJQzJSWnJjbzY2aGVnVHVwTFhvUE1zMW9kWnJCMmxXSjZITDdrTmhwNEljOHFERlo1R3JuOV9jWF81U1lhY1BUZnFKcUJUVEhsN09IZmVPZ2N3aTRtUno0TF9SVEZPald4X0lhQWlpQnpnYWVDajMwb3FreVpDOUQ1b1FOVUJWLUYzZjRRdzZ2c08ydw?oc=5",
-      "published": "2026-12-14T10:29:16+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Implementar um programa para atualizar o conhecimento em ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary": "Implementar um programa para atualizar o conhecimento em ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "acelerar-a-libera-o-de-verbas-para-ci-ncia-e-tecnologia-2ea22adf03e2a1",
-      "category": "Tecnologia",
-      "title": "Acelerar a liberação de verbas para ciência e tecnologia, inovação e transformação digital em 2026. - Vietnam.vn",
-      "snippet": "Acelerar a liberação de verbas para ciência e tecnologia, inovação e transformação digital em 2026. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcThzQjZfMzJ1SU84NzNyUjZPU3dZU2RDNHF2Y2w1Q1ZxQ3M1YzJSd05UTGNDWGpiVEhjcjFSdzFYV3NYQ3otMmFONmFiVzNWOE8yWkw4Rl9wVVRMSGFacG9Mb0JWalk5RW9iNXpkS0lIN0NXNW5LOGd0aWZ4em9lZlNxUEJLYUV4T3F2U0NkdTFqSWVQN3JfZkJ5YklDeHJiX2dTazZ4LUJDNnhWbUR6MWpTUDBkUnJKY3ZLSVNZaVVfUGtHSVNz?oc=5",
-      "published": "2026-12-14T10:07:11+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Acelerar a liberação de verbas para ciência e tecnologia, inovação e transformação digital em 2026. Vietnam.vn",
-      "summary": "Acelerar a liberação de verbas para ciência e tecnologia, inovação e transformação digital em 2026. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "lula-e-trump-as-feridas-abertas-entre-os-dois-president-933394ea25761f",
-      "category": "Brasil",
-      "title": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20 - BBC",
-      "snippet": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20 BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5yYURIV2xDQThBRWo5eGRHT1BLT182WTEteEhJbFNDYjJVcW9QNTc5bFhwa3c1TVpwT1ZkaEVUYWFSeFdJU2VDR2lvVlRHWHNjYlhKVkpRZzVMU0l5TXUzdnkzMNIBaEFVX3lxTE1WT21iY3pKMTRITWw3T3l4bWxTa29fMnFvYjF2Y0lLaFJxZFAzYmxsc1BTSnZjSFVIc3FYSjJpLWRZN3plazJmSF9xNHd6SFpqUU1jRXhjU1JPRVpRTjNIRS1fcnU0Sk1W?oc=5",
-      "published": "2026-12-14T09:38:23+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20 BBC",
-      "summary": "Lula e Trump: As feridas abertas entre os dois presidentes em encontro no G20 BBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "lao-cai-participa-da-confer-ncia-nacional-sobre-ci-ncia-3a0253e4014835",
-      "category": "Tecnologia",
-      "title": "Lao Cai participa da conferência nacional sobre ciência, tecnologia, inovação e transformação digital. - Vietnam.vn",
-      "snippet": "Lao Cai participa da conferência nacional sobre ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFBBM1VZSVBVc0FncmRWOGwzbFdXUWw2RTY5V3ZyTWJhN3RWREQyM0ZQeE55M3ZTRlo5OHlRcWhTMkwzaUhPVnN2bEtoc0ZYQmRuUGw0Mmk2U2FHRXRHTm50VlVWNUVZYkdXSGVocVhPT280dTZyaXdQcHJCUVpQcmUyUzQ1WUhiZjQ1N0VjN3dDTEpCZ2Z5SzRBNUpoY0FMN3FRRTZjV3otYjRGLU1TVGN2ZUc5OGc?oc=5",
-      "published": "2026-12-14T09:32:24+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Lao Cai participa da conferência nacional sobre ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary": "Lao Cai participa da conferência nacional sobre ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "ex-gal-ctico-busca-conselhos-de-roberto-carlos-para-ass-3095b614d5f27f",
-      "category": "Esportes",
-      "title": "Ex-Galáctico busca conselhos de Roberto Carlos para assumir SAF no Brasil - CNN Brasil",
-      "snippet": "Ex-Galáctico busca conselhos de Roberto Carlos para assumir SAF no Brasil CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOFhKWWhGWVFOb3JXQWZFTFNuWXVhUGNqbmZEZnRTNFdERERfR1AxNlJxUUVIblZpTGJxSnZfUnRZaHVxV1FaZ1FUdVZXU0VNbE1QVnhTcGdkdVVOVEVUTjJNWS04OE5VMUdiWWxVZmZKZlhqSkMzR1ZzRGVQZ3NXUnBsOS1wcWM2MDhJeFZ2cmwtampWOERibzlFMjNNM2ZGU19SVkFHM2d4MnpxOUFZcjdLRmFMV2VOMWxoSw?oc=5",
-      "published": "2026-12-14T07:00:06+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Ex-Galáctico busca conselhos de Roberto Carlos para assumir SAF no Brasil CNN Brasil",
-      "summary": "Ex-Galáctico busca conselhos de Roberto Carlos para assumir SAF no Brasil CNN Brasil",
       "summary_by": "descrição da fonte"
     }
   ],
