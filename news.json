@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:10:45.851043+00:00",
+  "updated_at": "2026-12-17T19:02:54.956566+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,76 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "durigan-elogia-decis-o-da-omc-sobre-tarifas-dos-eua-ao--6ee38fd8cee8c0",
+      "category": "Brasil",
+      "title": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil - Agência Brasil",
+      "snippet": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWFFR1dDWnpVdmE3TzFneHJldFpQbWU4a1BXRnVVd29tX0Q4R2tqZnEtc1p5V3dzQjIwdnR0U3pmaWFKTW84OThNbjBPeDNsWXdRMEdrcWpXNU5QN0dfTVM4eHNGUkJHQ1NWMFdtLU1GVjNzei1GdTd6RWk4RWEzTkhicXJMSGlLQWoxLTJNVzlkMHFEUVdMSFZJaXRqM0NWakYzSGREWUFULWE1VmR1YTlwS2kzOG9Tb1dn?oc=5",
+      "published": "2026-12-17T18:07:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil Agência Brasil",
+      "summary": "Durigan elogia decisão da OMC sobre tarifas dos EUA ao Brasil Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "alanis-morissette-anuncia-segundo-show-em-s-o-paulo-ap--922728f9c79fe9",
+      "category": "Entretenimento",
+      "title": "Alanis Morissette anuncia segundo show em São Paulo após ingressos esgotados - OFuxico",
+      "snippet": "Alanis Morissette anuncia segundo show em São Paulo após ingressos esgotados OFuxico",
+      "source": "OFuxico",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWDlZNGJUMGpXM1BxcExsMkcxMnB3enFxVWpRM2p6WklkN2ZHLS1VTEN1UGxPMTBuaDJtSGJSRW5zWWxOOTR6RHBIOUVmcXl3eEJXeFYxT0RhR205R2Y4clgwTWlzQUlqTEk1Nll3U0J3UEFRMjB6bEJVdTFhZEUzQkhfcDlKMm45ZnhNZHdYeHFkeW45d2ZxSW5zZWhxR3pPNFYzQWpRMTNYbThrdXdjSG5nSHhvRHg5Rjk2TmpwMFk0dzBEeEtNT0hR?oc=5",
+      "published": "2026-12-17T17:45:33+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Alanis Morissette anuncia segundo show em São Paulo após ingressos esgotados OFuxico",
+      "summary": "Alanis Morissette anuncia segundo show em São Paulo após ingressos esgotados OFuxico",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "alckmin-intensifica-contato-com-policiais-e-recebe-elog-1913e4b27655e5",
+      "category": "Polícia",
+      "title": "Alckmin intensifica contato com policiais e recebe elogios antes de assumir - CNN Brasil",
+      "snippet": "Alckmin intensifica contato com policiais e recebe elogios antes de assumir CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc2lOOHJ5cE91SUNYUzdtam9GYm9vbXhOTHI2NzBKc041SFBlSXkzVUdodTVLZUt3Vk1pMFJ3dXZIVjJGcDhueHZDbVBSd2lDanVCUWwtcElTNHk4X19pZkdwS1Z4ZGRqenZWQzhKSjFramVKWDBpZVlYc2VHYVFJNEstNUJYRmZRVE1sdzhEUnUweXJYVXdrVlU2S3RyNGxHa2JmMEFLd1A4NVVqNWxPb3M0aGg?oc=5",
+      "published": "2026-12-17T17:20:49+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Alckmin intensifica contato com policiais e recebe elogios antes de assumir CNN Brasil",
+      "summary": "Alckmin intensifica contato com policiais e recebe elogios antes de assumir CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "show-de-shakira-em-balne-rio-cambori-pode-ser-cancelado-8c11242ec8ed26",
+      "category": "Entretenimento",
+      "title": "Show de Shakira em Balneário Camboriú pode ser cancelado? Entenda a polêmica - OFuxico",
+      "snippet": "Show de Shakira em Balneário Camboriú pode ser cancelado? Entenda a polêmica OFuxico",
+      "source": "OFuxico",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNzc3WDRjUmRQZTAzMG1oX3lNY0tMTzZMMHRqa3JIRlNKWVJNSi1TX2VTeUprVW5FZE9sakQycVkyWEtWcTFZOERqdTFmMGFYWjhTRlpad05zN2RVSFFsN1owUkFMM05QbHVmX0VOSjlxZGkyTTh1OFg3cWJBcXIxdHhmWlY2SjFVOS1TMHdEMlJxcFY1RjlsLW96X2dpWnZDSm5fOU9tT1lhYjdlaDJ6VGZsUTlCNHlwU1Nrck9tcmxyZlJXel9nTQ?oc=5",
+      "published": "2026-12-17T17:09:32+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Show de Shakira em Balneário Camboriú pode ser cancelado? Entenda a polêmica OFuxico",
+      "summary": "Show de Shakira em Balneário Camboriú pode ser cancelado? Entenda a polêmica OFuxico",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "com-clubes-paraenses-cbf-divulga-tabela-detalhada-da-co-cb12ea7240dae3",
+      "category": "Esportes",
+      "title": "Com clubes paraenses, CBF divulga tabela detalhada da Copa do Brasil 2027 - O Liberal",
+      "snippet": "Com clubes paraenses, CBF divulga tabela detalhada da Copa do Brasil 2027 O Liberal",
+      "source": "O Liberal",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU2JVWFFKZTg3OThaYjFXMjZZU3l5cVlPNkIzYlVpbnhKb2I5SEt3QUpqMC1VZnVtZzRaOW5zNjdYNHN6NG00Tmc4QUdmQUVidFdIbHRLMjBPcnBhVnY0bVYzRGlJSmZtV094ZTA0M2VlQUdNM3VFb213VDNETkNCNlVpcW1SdUk5dmhQSl9lc25PenVUYk5uLXdORVZOT2FJcloxWnJfVVFGRjV6d0hwQ0dCeUwzWXd3eG1ab1doMzM0dw?oc=5",
+      "published": "2026-12-17T16:44:57+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Com clubes paraenses, CBF divulga tabela detalhada da Copa do Brasil 2027 O Liberal",
+      "summary": "Com clubes paraenses, CBF divulga tabela detalhada da Copa do Brasil 2027 O Liberal",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "marcio-pochmann-defende-cria-o-de-big-tech-p-blica-bras-1c99bd93dbf03b",
       "category": "Brasil",
@@ -27,6 +97,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "omc-autoriza-painel-para-analisar-tarifas-dos-eua-contr-bede802ab9c8ca",
+      "category": "Brasil",
+      "title": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil - G1",
+      "snippet": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil G1",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXZEa3pXZE9WVG83aHFSMFQ1VlpycE1zYzY4X1RhcFZHYXNpUkw5bWV3OHJGZ0dtNkNUdjdkUldtdFJKNHl2R04wTnFSWVViLXd6MFM3TEtaV214WEFxc3dIZEVOd0JVQU5ycUVnbGlfaS1OREQ3bWFMakRCUXc0T1h3TdIBkgFBVV95cUxPYWRwTjFaVXROV1FhWXEzbklhanE5cGtnU1p0UHZuMWhhZFkwNEQ2aFJBazJsdFJFNVVMcHVnY20wOEstZ1JOSzNGN2lFd2stSzFJeldMbHlXbEZDam9kdkRLakFlYUUwdnZaTGVuRFFPdDVsNHlSNnhvNk50VFJmbW9QVnBUa0tVRlE3aWVmUU5FQQ?oc=5",
+      "published": "2026-12-17T10:53:43+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil G1",
+      "summary": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "katy-perry-no-rj-cantora-prepara-show-especial-ao-p-r-d-66e9fbffdd77f7",
       "category": "Entretenimento",
       "title": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol - OFuxico",
@@ -38,6 +122,20 @@
       "tone": "purple",
       "dek": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
       "summary": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "brasil-abre-disputa-contra-trump-na-omc-e-tem-ades-o-de-5b1837af861198",
+      "category": "Brasil",
+      "title": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE - ICL Notícias",
+      "snippet": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
+      "source": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbW9OLW9aWmdDNS02WFJwVUpRaUh3RFhTaUVwaWlXQkpzY2RPVmNTa2ZsdlBMTG15NjFWUk5VcGdCWDJhdkYySHFWVmY0Wkk3ZEZubEFIb2lweW91M2d0dDFGY05uUFlpT3ZST1dqRy00MVZFSmF2cHZ6bUNpQnhaVjI0WlRIaUVMb2hwUzB6c1F4ejVydkNDbmNuS1dGdG9hdTRhVjhJZnF2Tmc?oc=5",
+      "published": "2026-12-17T09:10:59+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
+      "summary": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
       "summary_by": "descrição da fonte"
     },
     {
@@ -108,6 +206,34 @@
       "tone": "",
       "dek": "Lula encerra G20 com rejeição à declaração de Trump e reforço ao protagonismo do Brasil Partido dos Trabalhadores",
       "summary": "Lula encerra G20 com rejeição à declaração de Trump e reforço ao protagonismo do Brasil Partido dos Trabalhadores",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "f-brica-da-byd-na-bahia-trabalhadores-chineses-que-subi-217bb402a627c9",
+      "category": "Brasil",
+      "title": "Fábrica da BYD na Bahia: trabalhadores chineses que subiram em telhado em protesto foram encontrados em Sergipe - BBC",
+      "snippet": "Fábrica da BYD na Bahia: trabalhadores chineses que subiram em telhado em protesto foram encontrados em Sergipe BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwWDRqZ2NvMWVNOWtJUzUtOU91WWJSZ2lRRHozTjBFTlhmVlpDZ2hCZTR1Z2VweXp3dXpEYkxhZkVBNkIzdnhwaXZEWHl1aW5WdlU4QWQ3eXNkRWg4aFZUbmN1NNIBaEFVX3lxTFBnZU4ybjBMaDlsVXBNV0lIMDJqRGpRTzFnMlBNUklMRnlzYWY3dGc4dXE1ZUlHdWNfSUNCeGZzM05WcGhXdWhfZG5KeTFKZEJ6MzAtWTAxcFlGeHlKS1AzcG00QU1ZQ0dM?oc=5",
+      "published": "2026-12-16T19:03:27+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Fábrica da BYD na Bahia: trabalhadores chineses que subiram em telhado em protesto foram encontrados em Sergipe BBC",
+      "summary": "Fábrica da BYD na Bahia: trabalhadores chineses que subiram em telhado em protesto foram encontrados em Sergipe BBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "cbf-declara-apoio-reelei-o-de-gianni-infantino-como-pre-0a33f64ccadec4",
+      "category": "Esportes",
+      "title": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa - CNN Brasil",
+      "snippet": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2VEUGd0YUJ3N0lfbmszamFsZFFDWnV5RzRQMVFUamp0MVdFSGJ2RnhHZnM2MDk4SEUtck42Y0dsdnlLcEJVal9CYlRIQm5naHppaFdCQTl3OWlZcnRfV1AzcmRVLW5BbTR4YzN4YW1YRk8ycjg4YWRycllhVGE4V1EyREJGU1BaMmZkcjdUUmtoTkYyR3JfallYSlU3eHRPSWhoMm9LQWJWcXpUNHdNLUt5WUVGb3ducTFmSw?oc=5",
+      "published": "2026-12-16T18:52:17+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa CNN Brasil",
+      "summary": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa CNN Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -433,6 +559,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "especialistas-discutem-propostas-para-a-constru-o-do-pl-e45c92490c3c94",
+      "category": "Tecnologia",
+      "title": "Especialistas discutem propostas para a construção do Plano Nacional de Tecnologia Social - Governo Federal",
+      "snippet": "Especialistas discutem propostas para a construção do Plano Nacional de Tecnologia Social Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSmJEY3BzMGtYcnNLaFl2S2ttbTdXMGR4Ni1TdlJ4aS1QT1RHM1hxNFpYWTJtLWVqUWV5VW5IQ05Jdi02MG9KWmdrMHc3Z0ZBYm5lNmVNMjA0Yy12OWg4WnRVOFVJTEdoRkFjblFwUVphMDBmS3pON3VQaHNmdXJNcVk2dTQ5ZVA2Ymk1WWxJX1FEQnlZNkFiSEF0am9KUkRzN0JTbWw0MTIzZGhPNmxJaGpxYmVacGhfR0JZX09haWYxT0lOdzJCeHowOHVHaXR4czBMUllRQkoxVkt5WEMwa0d4ZlFnSzlh?oc=5",
+      "published": "2026-12-15T17:20:52+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Especialistas discutem propostas para a construção do Plano Nacional de Tecnologia Social Governo Federal",
+      "summary": "Especialistas discutem propostas para a construção do Plano Nacional de Tecnologia Social Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "como-lula-negocia-acordos-no-g20-com-m-xico-e-canad-par-276adc43ec805d",
       "category": "Brasil",
       "title": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' o tarifaço de Trump: 'Não estamos apenas chorando pelo que perdemos' - BBC",
@@ -696,76 +836,6 @@
       "tone": "",
       "dek": "Brasil e França treinam operações aeronavais na Amazônia Agência Marinha de Notícias",
       "summary": "Brasil e França treinam operações aeronavais na Amazônia Agência Marinha de Notícias",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "por-que-lula-decidiu-se-hospedar-fora-da-trumpl-ndia-du-34b8f9fbfd946e",
-      "category": "Brasil",
-      "title": "Por que Lula decidiu se hospedar fora da 'Trumplândia' durante o G20 - BBC",
-      "snippet": "Por que Lula decidiu se hospedar fora da 'Trumplândia' durante o G20 BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yQlZjYkJCNld6UURFcHJ1VVdySkpBWm1VT0dndVJCdWFSVWZuR0ZFQWh0d0JaSWlhdW50bENOYkQ2QVpPemRDUTNkVmZiUUhtVjBpdWtYeFVLaUEzMl9DRnl2SdIBaEFVX3lxTE5KUU84UERKeVpURjdMcThtd1NUVTJiYWJSaklUS2tiRUx5eE9idmROTEp5ZEVMeEJmbXlvM1BXSlY5RmE5V1N1dU1GTW9kQVRDQkFoM0R4Skg5dHZZRWJTLXo3U3oyTDVn?oc=5",
-      "published": "2026-12-14T18:33:06+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Por que Lula decidiu se hospedar fora da 'Trumplândia' durante o G20 BBC",
-      "summary": "Por que Lula decidiu se hospedar fora da 'Trumplândia' durante o G20 BBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "fifa-abre-pr-venda-para-a-copa-do-mundo-feminina-de-202-71627e13693df6",
-      "category": "Esportes",
-      "title": "Fifa abre pré-venda para a Copa do Mundo Feminina de 2027 no Brasil; veja detalhes - Jovem Pan",
-      "snippet": "Fifa abre pré-venda para a Copa do Mundo Feminina de 2027 no Brasil; veja detalhes Jovem Pan",
-      "source": "Jovem Pan",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPV1J1Um5CX25XaUtXUl8wclZWTTJXTjM0d3RlSDQ1Tk5VU19nOHFmMUQ4MF9IOUNJVl9zMnVPNjc5WDM5WmpYal9INVhiV19oRTYySUxyV3VGbFRSd3NiT3V5UWZzZkE1MTdaMFItOEdxU00ySXJBTEN3aU01SUQ0RXBYODRSZW9lRUxEUDNUTVpWTnJFcm05YUVna2otcl9JYkhVRXVEeXBhcmF5TEFubHJpbGdMVm5yT2hpb3RyYm85d3QwTmtqRGNvTi1kanpRcTR4YV9BY3YxczkwSXc?oc=5",
-      "published": "2026-12-14T17:05:59+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Fifa abre pré-venda para a Copa do Mundo Feminina de 2027 no Brasil; veja detalhes Jovem Pan",
-      "summary": "Fifa abre pré-venda para a Copa do Mundo Feminina de 2027 no Brasil; veja detalhes Jovem Pan",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "phoebe-bridgers-cancela-show-no-lollapalooza-brasil-arg-2540f8c9f9ff7c",
-      "category": "Entretenimento",
-      "title": "Phoebe Bridgers cancela show no Lollapalooza Brasil, Argentina e Chile - OFuxico",
-      "snippet": "Phoebe Bridgers cancela show no Lollapalooza Brasil, Argentina e Chile OFuxico",
-      "source": "OFuxico",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnpmdFEzeUFHVUNSY1VrRFJFV1Nhc014U3ZYMHV1blRBXzNQSEpESmVsU2JLZ2M3MGo3bzZjS2k0aTNvWEx2TjZZNkh4Zkw5UERBQXYzTWNNQndOMUlMZnp4Wm5NNy1rN2FGR3NxVmV3cHhVV1VqODF4VmU5OFpBVGFCMmdmN0xKRDVXUUp5MDVjYkFSWjdQc0k5NWhGYzBuZWpWcnVLU1d5S3hFbnFRd09TMjItWWZORlpKTFgxdWM?oc=5",
-      "published": "2026-12-14T16:54:39+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Phoebe Bridgers cancela show no Lollapalooza Brasil, Argentina e Chile OFuxico",
-      "summary": "Phoebe Bridgers cancela show no Lollapalooza Brasil, Argentina e Chile OFuxico",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "novo-governo-de-israel-anuncia-que-quer-retomar-di-logo-3ac45185355fcf",
-      "category": "Brasil",
-      "title": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’ - ICL Notícias",
-      "snippet": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’ ICL Notícias",
-      "source": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1feFRjRnBsZE1fUjdMbUx2WTFnQm1mSUxWNmgtbkM2LUl1Wm9BVkNsaXZVcEJDOXJYVklSc0RxczFPYXdLRjFJYWpEMzVva3pRYjNMNnh6OHFHaEh0cElSTW4wS01EaXFjbjB2elhtWGFmY2c?oc=5",
-      "published": "2026-12-14T15:53:56+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’ ICL Notícias",
-      "summary": "Novo governo de Israel anuncia que quer retomar diálogo com Brasil: ‘Novo capítulo’ ICL Notícias",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "secret-rio-confirma-supercopa-do-brasil-2027-em-bras-li-d015c1d63184f5",
-      "category": "Esportes",
-      "title": "Secretário confirma Supercopa do Brasil 2027 em Brasília - Esportes Brasília",
-      "snippet": "Secretário confirma Supercopa do Brasil 2027 em Brasília Esportes Brasília",
-      "source": "Esportes Brasília",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ2ZXY3RsUldMSGxYN3R3X28zQVhjWGEwaUhEc1FjSThJamNJRkI4VmNGdWFTeElhdzZubHJfVWFISjJmLVlsTkRYYTJBU0ppcXhYMm9EUWxPaVhXQzFxaEtvMmhITVQ5NmxPNlc4eW10RGttTHhVU0lwTWY5Y25tRG5kdFM2dFpXVkZoVzFWZGpuejNUcm1weUk1WWdOR3FsQWc?oc=5",
-      "published": "2026-12-14T15:43:40+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Secretário confirma Supercopa do Brasil 2027 em Brasília Esportes Brasília",
-      "summary": "Secretário confirma Supercopa do Brasil 2027 em Brasília Esportes Brasília",
       "summary_by": "descrição da fonte"
     }
   ],
