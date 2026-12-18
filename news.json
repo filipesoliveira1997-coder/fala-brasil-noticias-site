@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:39:33.604404+00:00",
+  "updated_at": "2026-12-18T05:28:39.260534+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,34 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "c-mara-de-sp-aprova-volta-da-cerveja-nos-est-dios-por-3-1317bc9191fcba",
+      "category": "Esportes",
+      "title": "Câmara de SP aprova volta da cerveja nos estádios por 32 a 12 - TV Sim Brasil",
+      "snippet": "Câmara de SP aprova volta da cerveja nos estádios por 32 a 12 TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVDJNbll2bjFPX0w3eHRYODhLSUt5ZHY3V2dtNGRtTEpfQ2RLc3QtNy1OcjNsWUF1X05qQnZzR0RzeDhUcXlaM09iOTFMemlCX0dXd1FYNHZQRjl3SVZBdXJXbkJxa0tUV292M2E2RjdSYnFQdjBlMmZzSW8zaE41eFdKTGV0c0pZYl93NXBUMUZMbFZmYlJ2OEx4elBGNWs5dUJuMWR5MkxzVDA?oc=5",
+      "published": "2026-12-18T00:10:00+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Câmara de SP aprova volta da cerveja nos estádios por 32 a 12 TV Sim Brasil",
+      "summary": "Câmara de SP aprova volta da cerveja nos estádios por 32 a 12 TV Sim Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "para-tantos-desafios-que-o-brasil-enfrenta-seriam-neces-3051e99fb1b140",
+      "category": "Brasil",
+      "title": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada - Estadão",
+      "snippet": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada Estadão",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVJDNTk0clFzX3BnaDFpMEc3QnV3YmpzMXJsb3JUNEVISXBEejJ1SlRQRTVxRklZb2xyc1RVZG9DbGF0ZHRyTDk3T29lRlBDTGFIVy1nR2RVVV8xMlFwTEJrUkx2N2ZFbFdCUGo4Z2ktMGVlcWxyV3hQOXRQZjZWVUJiTldFejdvdHJlV2VEQkI3d1FNcjFsdmUyTHpHU3QxWmtLZXJMNHZrSkF0ZzJpTGFEZTgzMUlhQVd3UGZvMEJqaTFZQkh0YjZOWUpBaHBpZENEbjd5c9IB3AFBVV95cUxQdTU1Z041LTJWZVpYV002cXc3cW9lTWpBRk9xNkp0TDNwejlhcWQ4NndtemxUZjlUSUcxNDlJbUpfdUY3S1JzNWE2RUYwSHZRS3ZLUUFfSkN5bmVBVEZ5R3V6MzJNZEo0eVRjYzF3Sl9QY1J6d0R0aWRiS2Y5cF9MYS1OYktmelVRYmVULXlZNmotdXNreXdsT1ZSZFlWazRkX2V1OVB1T291SVB3cDFRYW42alJaNHFfcW56WUhJUWMzUTh4U1hsMmNxU1ZpUjdOYkZmbDl0d1FaNm8y?oc=5",
+      "published": "2026-12-17T23:00:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada Estadão",
+      "summary": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada Estadão",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "lula-destaca-papel-das-for-as-armadas-na-defesa-da-demo-b527a992c8f3d3",
       "category": "Brasil",
@@ -38,6 +66,20 @@
       "tone": "red",
       "dek": "Em licitação inédita no Brasil, Justiça e Segurança Pública incorporam tecnologia de proteção balística para forças policiais Governo Federal",
       "summary": "Em licitação inédita no Brasil, Justiça e Segurança Pública incorporam tecnologia de proteção balística para forças policiais Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "sa-de-distribuir-25-mil-doses-da-vacina-contra-mpox-a-p-93dfc0c46aaa16",
+      "category": "Brasil",
+      "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta - Agência Brasil",
+      "snippet": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcndZVnZrRktYR1NVUm1mREFTdkNrWldFRU04MkdBWmhNWHdOUDF2ME9DUU1ic285R2FsUTNGdXR6VUhYZ3dMMkh4c25oeU52Q3M5UkhjXzJuZ0Q0SF9qeVU0eDR0MnJra1VIOVU3OG4tTEdiczRXUDdwV3JsaDJteVQxOUMwOVlUX2NtMkRUeFd6Rlg1dnAwQThrQmUyNGtpWEk3OTlYWnVzSmswNi1pbDVQd0dlYWVmeF9yZ3JmUlA?oc=5",
+      "published": "2026-12-17T19:30:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta Agência Brasil",
+      "summary": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta Agência Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -94,6 +136,20 @@
       "tone": "purple",
       "dek": "Show de Shakira em Balneário Camboriú pode ser cancelado? Entenda a polêmica OFuxico",
       "summary": "Show de Shakira em Balneário Camboriú pode ser cancelado? Entenda a polêmica OFuxico",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "ministros-do-governo-lula-4-quem-s-o-os-nomes-confirmad-2532772d68f1b8",
+      "category": "Brasil",
+      "title": "Ministros do governo Lula 4: quem são os nomes confirmados para novo mandato do presidente - BBC",
+      "snippet": "Ministros do governo Lula 4: quem são os nomes confirmados para novo mandato do presidente BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE94VUNQNHRPbHRBTmlRNWNnQUpxSEdEeU96bXpPRjZCenA3QlBrajRXaVEwLXlXNnlTekpCMXdqeUdmNkRVY21zVzd6MXZWWDRpVUN5M1JGeXF0MG5DcVJISm5pa9IBaEFVX3lxTE5ESHVsZURRZEFRTWc2NmhMYVlvLW1RWUVNTnVzamx2TGJRdEt2VTJEek1ieHd3X2R5eF9NSmVmT2RsbGt0R1RKNjRCcTBvWk5ja0VXckNyYjBvdVh1QU1YM3JBRVJQX09X?oc=5",
+      "published": "2026-12-17T16:51:27+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Ministros do governo Lula 4: quem são os nomes confirmados para novo mandato do presidente BBC",
+      "summary": "Ministros do governo Lula 4: quem são os nomes confirmados para novo mandato do presidente BBC",
       "summary_by": "descrição da fonte"
     },
     {
@@ -234,6 +290,20 @@
       "tone": "",
       "dek": "Escala 5x2 começa a valer no Brasil G1",
       "summary": "Escala 5x2 começa a valer no Brasil G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "mulheres-vencem-as-tr-s-categorias-do-pr-mio-jovem-cien-d9b60882caf0f7",
+      "category": "Tecnologia",
+      "title": "Mulheres vencem as três categorias do Prêmio Jovem Cientista 2026 com pesquisas em inteligência artificial - Governo Federal",
+      "snippet": "Mulheres vencem as três categorias do Prêmio Jovem Cientista 2026 com pesquisas em inteligência artificial Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVzR3WTRMemVzYlluQ1NKZzJMRU9GNnhXMVV6a0NHaEZNdmJFUjlZcHhIQmNvSlJaMmxPWnJkSDUwajJYTDZiLVVOWlBtanY1bVBWZHdvM0dmZlVkd3VRcnQzQk14ZUIzdUYzcWdVZ0ZybjlkQ3U2UlQxWEdwNHE2dHdWNXA4bGtqd1czS0xRSVlacUdiLW41MnBfRElkRVVibE0tZUVqVl9zbGdFV2FGcDlHZUNPcnZkeExBWmg2VWt5XzhIMFYzYWNMT1dsWHBjUXp5eWs3bW1qaXlRbzRscG96bC0tellabUdhRTJtUVVldmJGMTlvVk0yRElINzA?oc=5",
+      "published": "2026-12-16T22:36:36+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Mulheres vencem as três categorias do Prêmio Jovem Cientista 2026 com pesquisas em inteligência artificial Governo Federal",
+      "summary": "Mulheres vencem as três categorias do Prêmio Jovem Cientista 2026 com pesquisas em inteligência artificial Governo Federal",
       "summary_by": "descrição da fonte"
     },
     {
@@ -657,6 +727,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "fibra-de-planta-pode-ajudar-a-remover-petr-leo-do-mar-e-b8491b2b86710c",
+      "category": "Tecnologia",
+      "title": "Fibra de planta pode ajudar a remover petróleo do mar e gerar biocombustível - Governo Federal",
+      "snippet": "Fibra de planta pode ajudar a remover petróleo do mar e gerar biocombustível Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd3RxbF9SbmJnWUVnajVIaWhkTkxXVW5VQjlTbGFwSkZsWERCUEpsYmQxallabjJHb2dQN0xYdkRzR1M1eFZHcUxvT3BSdW53NVRHRWtGbnNKMDg4dzF1X3hiYjVfWGJxeEY1ZERKZk1xQ3B3UE01NDh6T2dIbTJoRUFFaFZ3b2hIMkhrZGt0WXRndERiZjUtZlBPV0pJRzVmNTFESEoyTmZSOVBsbWM2U3d2a3BaYWZNajRCSmpqVGRhZ3F3Rklwd1B4ZlNZRXBCRmsw?oc=5",
+      "published": "2026-12-15T17:37:32+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Fibra de planta pode ajudar a remover petróleo do mar e gerar biocombustível Governo Federal",
+      "summary": "Fibra de planta pode ajudar a remover petróleo do mar e gerar biocombustível Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "especialistas-discutem-propostas-para-a-constru-o-do-pl-e45c92490c3c94",
       "category": "Tecnologia",
       "title": "Especialistas discutem propostas para a construção do Plano Nacional de Tecnologia Social - Governo Federal",
@@ -766,76 +850,6 @@
       "tone": "purple",
       "dek": "Desembolsar agressivamente fundos para ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
       "summary": "Desembolsar agressivamente fundos para ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "mercado-livre-mira-migra-o-em-massa-mas-pode-frustrar-e-074e98c083dbc3",
-      "category": "Economia",
-      "title": "Mercado livre mira migração em massa, mas pode frustrar economia na conta - CNN Brasil",
-      "snippet": "Mercado livre mira migração em massa, mas pode frustrar economia na conta CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYWM4RFNKczZOS0NHSjhzcHJjSUdGUEN0UXB3YXB3eGpOY3UxQm5wdS1aa2c2RmdQbFp2WTgxZTJDaHB4SjdyWjl5YTF6THdRZ2lWYVJicWxjZVIwLTI2Z252SmFtRnhLOVVRcTlrV0pFNl9GRHU4cW1zMVB6eDh6eEhZTF91STlaanN3TG4zVzEtczVRMzVwZVYtbWpVUlQ5a2NJMGZQZlYxVEg1?oc=5",
-      "published": "2026-12-15T09:00:31+00:00",
-      "image": "",
-      "tone": "gold",
-      "dek": "Mercado livre mira migração em massa, mas pode frustrar economia na conta CNN Brasil",
-      "summary": "Mercado livre mira migração em massa, mas pode frustrar economia na conta CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "concursos-de-pol-cia-2027-atualizado-veja-as-oportunida-b52a6d36c02738",
-      "category": "Polícia",
-      "title": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades - Estratégia Concursos",
-      "snippet": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "source": "Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIblhnVDhKNzRXdk9UY0NIYlNldDh0Y2FvSlpCTTVRYTlxRUc5Q0JDSnFNNDVSQ3hpcmtfckpCYjFGVnZJNVJqWVlaeEhZNmNfcV96c0lSekNVY25sTE1IbnBfd283X2dOMHY4TUZB0gFzQVVfeXFMUEs5YzloQThuQ2drWHJSczJvZWM4QXBnRWVpTkJTNE95bkZTZ0V0cEEycl81TjY0Y181Vm9TTkVkU2JSZ3RZUzBoWEVkel9nU0FlM29MZnVOQ2ZfZDJocEFDM2VqVzR2cThrS0Voa2dWa2tYRQ?oc=5",
-      "published": "2026-12-15T07:57:00+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "Concursos de Polícia 2026: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "summary": "Concursos de Polícia 2026: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "concursos-de-pol-cia-2027-atualizado-veja-as-oportunida-0fb3776ed755de",
-      "category": "Polícia",
-      "title": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades - Estratégia Concursos",
-      "snippet": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "source": "Estratégia Concursos",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBIblhnVDhKNzRXdk9UY0NIYlNldDh0Y2FvSlpCTTVRYTlxRUc5Q0JDSnFNNDVSQ3hpcmtfckpCYjFGVnZJNVJqWVlaeEhZNmNfcV96c0lSekNVY25sTE1IbnBfd283X2dOMHY4TUZB?oc=5",
-      "published": "2026-12-15T07:57:00+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "summary": "Concursos de Polícia 2027: Atualizado! Veja as oportunidades Estratégia Concursos",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "information-society-vem-ao-brasil-para-show-da-turn-de--b53694d2bd81e6",
-      "category": "Entretenimento",
-      "title": "Information Society vem ao Brasil para show da turnê de despedida - OFuxico",
-      "snippet": "Information Society vem ao Brasil para show da turnê de despedida OFuxico",
-      "source": "OFuxico",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdG44UFNfa1draUpfMmRMU0pELVZKSmNfbWRjR29pVjFxVVR1MmVQcnh3RVpYblMxcjF2cElBOVVqVjdxMk5xeW90X0N5bGxtcG1JWVUtdUdJSzJOZDhvSE51X2g5cDBNREk4cDZSSDdMNGo3Njl6NHBEbkFLVlpQQlJaLUUtTGZiVWFiUUdIcUcxbUl6dENmYkthM3N1WUpJM3hlb1QxMXlWZWhuTjZQZmM1bnJyVUNUc2JV?oc=5",
-      "published": "2026-12-15T05:20:16+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Information Society vem ao Brasil para show da turnê de despedida OFuxico",
-      "summary": "Information Society vem ao Brasil para show da turnê de despedida OFuxico",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "iggy-azalea-confirma-show-no-brasil-ofuxico-4ad1fafff51d03",
-      "category": "Entretenimento",
-      "title": "Iggy Azalea confirma show no Brasil - OFuxico",
-      "snippet": "Iggy Azalea confirma show no Brasil OFuxico",
-      "source": "OFuxico",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTVFyTmxmVUtaeU91U3VEeW9vb29ndjdXWHRCaFZFajZGZnhMc1VyZHZoa3lvNWNIV0kyTzlXZll6OVRBMkhPTjU0RkprY2FHWGdKUEhSWmxMRDE4R21QaWYwdmJ6RVg2dkV5YUtQQTZFajVoSC1MS1NNUGlzQU5LdVZEQVNPYndxSWItVzNWbnpvODg?oc=5",
-      "published": "2026-12-15T02:27:25+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Iggy Azalea confirma show no Brasil OFuxico",
-      "summary": "Iggy Azalea confirma show no Brasil OFuxico",
       "summary_by": "descrição da fonte"
     }
   ],
