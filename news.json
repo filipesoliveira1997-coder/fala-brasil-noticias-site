@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:44:22.565463+00:00",
+  "updated_at": "2026-12-19T05:17:09.602052+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,48 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "aprimorar-a-efici-ncia-na-aloca-o-e-distribui-o-de-recu-7752089f1b2c51",
+      "category": "Tecnologia",
+      "title": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. - Vietnam.vn",
+      "snippet": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3plV3h6cDNEQnhkRzZDbXc4Qm9JQnZfWWpuNUVNRHZXTEF5WTJseVdzZnNBWlZtUWdaTVZGV2pZMU9QaWh5UGNhTFFUbUtyVHppYVRldG1UZ1VJYjE4b25SM1RUcXdRNmozMFN6dmJXRklQOGRJV0ZNM0NmRG9yTTdrZnF5elZ1WVUzbmd3OVE4TGZPckZJWG91ODlST0R3R0NZaGxBZUU0dzVMWG9VVU9lVUV6UQ?oc=5",
+      "published": "2026-12-19T02:42:50+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "estudo-in-dito-mostra-que-brasil-tem-500-data-centers-a-fae98b7855c7c1",
+      "category": "Brasil",
+      "title": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste - G1",
+      "snippet": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste G1",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY3llM2QxTXhKdEJMWTFmZWhNY01VMWdCUUQ2bTJkY1MyeG1tbmtBUnFpR3ZFdm13cF9HeG1IR1M0R05hTEMtcl8tWFJ2TVVPWks3MHZWN0xRWG0wbC1kdnVSc2hiWTFzMF9ZNUkyc2ZMZm5MV2ZGUllpUDhicUhZX3RsYnZQSzVWWG9Fc1JkeTdtNGxJcEFQbms0bVJxV3pNU2tFdzJBS2pzR3RLY2FZb1VnR0hSYXBEUnpfMDY4WDFnaEc5cHpYT1ExeFoyX0R1ZFB0U05ub0Y4V0R0UWpUbNIB7wFBVV95cUxQcEdOTzUyUTdMM3loZzBrNGpGbHM3ek5tVnZ3Y3FSTW0xTmxNYlBsVy11ZjRSZVBicV9BSU83LTdnQkx0RDJEeHliTk1IRU5zcVlfSlBQSEVqaDV4VHpEdEN5YVVnZ2FIQjN2WXROeldXblNMQkc2T0dJalFpUVY1bjQ4TFRmQkZnY0xaMnBQWGROR3ZBRGxpRjhmaVdoSHBXbHJtVUNYdTZKTi1vR1U4SnZlSGEwUlUwbXB5RWJGOVlXWWwtVkpSMFBkclEzcF9XSFZ5WnZTVUpfTFlYUGJpUkp6bmxYRGg1LW5oaHRnMA?oc=5",
+      "published": "2026-12-19T01:16:36+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste G1",
+      "summary": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "casos-de-covid-19-est-o-em-alta-em-todo-o-brasil-alerta-61a9e7c03fcaad",
+      "category": "Brasil",
+      "title": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz - CartaCapital",
+      "snippet": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz CartaCapital",
+      "source": "CartaCapital",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSWsxLWtOMHRQeEF5Xy0wZjlnUGFZWmpqOHhoQm5vbTVZelJYWGVvcGVQUlBNS3lkcVFWNzVaTWw1UWtGc2xCaWJyd3NTaWF2NHlHbFk2aXdKRFl2UTZ2UzUxMjhWeVpuY2k4WGFhX0NjYVk5SHhRaE5xMWJ5VWRNTmlDOXhldzVVNFhaUjVDbkxLVUpRU3pXWWdjRVRTckhuRG16Qw?oc=5",
+      "published": "2026-12-18T22:57:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz CartaCapital",
+      "summary": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz CartaCapital",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "d-lar-cai-0-31-e-fecha-a-semana-cotado-a-r-5-65-ag-ncia-ce629e71eebb3f",
       "category": "Brasil",
@@ -83,6 +125,34 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "s-o-paulo-tem-interesse-e-negocia-contrata-o-de-zagueir-2940d693fd59ed",
+      "category": "Esportes",
+      "title": "São Paulo tem interesse e negocia contratação de zagueiro de clube paulista - CNN Brasil",
+      "snippet": "São Paulo tem interesse e negocia contratação de zagueiro de clube paulista CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUFZJMkt6U093d282dUtmWG1LU3hwb20yaTYta0t3TXpqX1hkS3BlWGFsaE80a1ZFenJpdUdoVmd0dGR6LUlQdEZKQnhCU1lidVNTZkxnXzFRcU5VN1UtMmtGTmUwdnNvNGlhU2J0WmZyR3dnaGpvbDFSdW1HRlYxdjhFa1RySGtDcXhzYVZDLWlEeXdsSWJxSnlkNmVmbzJ3Sk9OdHZTYm1vTWlOQVY1MENKSjRDMGU3NDBFVElmR2xXYUhxOV9NWGRCbEs?oc=5",
+      "published": "2026-12-18T20:04:35+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "São Paulo tem interesse e negocia contratação de zagueiro de clube paulista CNN Brasil",
+      "summary": "São Paulo tem interesse e negocia contratação de zagueiro de clube paulista CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "como-d-vida-recorde-do-m-xico-se-compara-do-brasil-e-ou-534bf4b3b1106e",
+      "category": "Brasil",
+      "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina - BBC",
+      "snippet": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBweVhkSWo1UDBXSVdkUHprclAwbDVHYUxQRWRKd3AwaWFRZmQ0cW05OG0zOGc3bEJNLVAxRlJRZ3BqR1c1bHJOWXIyejBCZHVQdE9waUxOWXVnS3ZXWWlZZkx6QdIBaEFVX3lxTFBhcHZyQUU0aFktX3R6Zy1ob3NOYzU3U0NZS1pGZG1UNkJIS0d4QmZTUVk0RlNPTlQ3RlFMc3QwbzV0LTZkUFgzUUw3TDBmN1U4aExIM1FMdlRBbU5YTjdHMmhwNWVvblk0?oc=5",
+      "published": "2026-12-18T19:58:34+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina BBC",
+      "summary": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina BBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "t-cnico-do-tottenham-abre-o-jogo-sobre-futuro-de-richar-464495f2248795",
       "category": "Esportes",
       "title": "Técnico do Tottenham abre o jogo sobre futuro de Richarlison: \"Nada mudou\" - CNN Brasil",
@@ -136,6 +206,20 @@
       "tone": "purple",
       "dek": "MCTI entrega ao CCT Plano de Ação em Ciência, Tecnologia e Inovação construído por governo e sociedade Governo Federal",
       "summary": "MCTI entrega ao CCT Plano de Ação em Ciência, Tecnologia e Inovação construído por governo e sociedade Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "sal-rio-m-nimo-deve-chegar-a-r-1-743-em-2027-ag-ncia-br-8061cd62708201",
+      "category": "Brasil",
+      "title": "Salário mínimo deve chegar a R$ 1.743 em 2027 - Agência Brasil",
+      "snippet": "Salário mínimo deve chegar a R$ 1.743 em 2027 Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNemVpQTNkT3FWWldwSnc2SjA1RDlwakVqMngzNTljRHVhMjU2WVpmNU51NGJnMVVNazZfeC1pZTAwN2hyQmFnVGhhTlBaQXFKZG9SMkFhUU5HOGZiZkNoWHVVS3B1Y3U5c3NDa21yQ0JPSDRPOHN5RDBaMkYxRXdQakRuNWRkMjR2M3RyNlJLRlJXUmNRaG9RT0t4WlBUOXlp?oc=5",
+      "published": "2026-12-18T15:43:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Salário mínimo deve chegar a R$ 1.743 em 2027 Agência Brasil",
+      "summary": "Salário mínimo deve chegar a R$ 1.743 em 2027 Agência Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -766,90 +850,6 @@
       "tone": "teal",
       "dek": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa CNN Brasil",
       "summary": "CBF declara apoio à reeleição de Gianni Infantino como presidente da Fifa CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "psg-bicampe-o-mundial-veja-lista-completa-de-todos-os-c-b2fb77c0ff6b34",
-      "category": "Esportes",
-      "title": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões - CNN Brasil",
-      "snippet": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT3EweG9lam5UcWxadDJ1czJxQ2FlRGU3c09rUWlKSjNyaFFGa0tvbGY3TUM2c2g3dHZRWjVSbEIxSDhWQm1zWHprTnd1Q0phOUdGWlY4WXU4RTBLSEcxS2JOQ3BGTVZ6Q2xjSW52WU04aU12bUFHZE92SlNTaVNILXUxRHBtUkJiazVKallhb0hrWGJMMkRvdlR6Y0t2Tk13cEtfRWN2c0dfc1JuZVBDenRIOVppUVVQaE1BTHJXREg5enpVUzhLQXY3MEphODBzeTRvYXdIOA?oc=5",
-      "published": "2026-12-16T18:23:41+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões CNN Brasil",
-      "summary": "PSG é bicampeão mundial: veja lista completa de todos os clubes campeões CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "psg-bate-mamelodi-carrasco-do-palmeiras-e-bicampe-o-do--218c646e4f5365",
-      "category": "Esportes",
-      "title": "PSG bate Mamelodi, carrasco do Palmeiras, e é bicampeão do Intercontinental - CNN Brasil",
-      "snippet": "PSG bate Mamelodi, carrasco do Palmeiras, e é bicampeão do Intercontinental CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVjNXN0VheTk4alF5T1l2aEVNTTlBM2ViQjJwRXdVY2lTT0lhLThCaXNJa2RjTzNuVHctRHpDZUh2QWlQTXc4SGZTRmw3U01WTF9kRlV6VGZPRmNOa1RxaWozbEx6TDJsTkcwWGh2R29iSDluV0d0THFlbmMyRTBYZUU2T2VXalNZZkFZbUdyZlNhakF6VGZremNKd2tmSHFtbzc2TGVtbzZlM3V6cWJkOF9HLXFURFdBemR6b2syZjVUMUxINDJBWGZnSVkydXNqaWw5SW5PMmZyUQ?oc=5",
-      "published": "2026-12-16T17:56:07+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "PSG bate Mamelodi, carrasco do Palmeiras, e é bicampeão do Intercontinental CNN Brasil",
-      "summary": "PSG bate Mamelodi, carrasco do Palmeiras, e é bicampeão do Intercontinental CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "escala-5x2-entra-em-vigor-hoje-em-todo-o-brasil-e-oab-j-4e47fbd0bf960e",
-      "category": "Brasil",
-      "title": "Escala 5x2 entra em vigor hoje em todo o Brasil e OAB Jundiaí tira dúvidas - G1",
-      "snippet": "Escala 5x2 entra em vigor hoje em todo o Brasil e OAB Jundiaí tira dúvidas G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTHA3RXBQQjNNOXN0X3F4NHZ5YjU0dWpqbzhkM1hHNnJERmkyVTFkRGF6VHhGWWw3cDk0cmUyd3AyaV9IOFNlZzZzVi1rZ3N5cm9iOWdaU2YzeFFZY1JyOGk4QXh6ZmNQMVhTMFhKaHRuYURjRFRtUG9DdmZ1S0drNThDcEp6RGZHZVdGaWt6QW13N2gtX1JzWHpGdG9WUW9jdmhZTEMzTFBELUZVVTZ2dTRmWjhsWm5MbjBwYXdSOUR6WlYwakJ1ampudlJfTlNWOVl5TmozN3IyRUtyeXBJaVBtcFhYQnF3aWZYdC0tUE9CN25VTTgwR9IBhwJBVV95cUxQc0tScVFVYnpaOUhtWlNkT0plcnRHYWxfejY1Y3hpOG94VmswaWFWRFFtV3ZreFVQSHlmZkNudnpNdDVrNTF2alF5cHNXZHJ6Ym9rR0NVZjYyNEhPb1dNZHVrOTRrSTg4ZWNXS21LRTlfUUNWRXJDd29aaXlEWjU2ZXlRSkZ1WDZUQi1lU1JCTGRMUndSWTUtRVlwTU80MDBfWjR1RHcxWEQxUTlwMVpMR2F2RUhlMGd5OEg3eUhLUXFxTnVmeHFLVVlkQkMtREVURFNxZ2ZtdlNJc1FnUUlJRW03YV81QWhjYk4xaFFVeFRDQ3pLdTNzOTFUcU5pMGhWV29oUkNrQQ?oc=5",
-      "published": "2026-12-16T16:07:54+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Escala 5x2 entra em vigor hoje em todo o Brasil e OAB Jundiaí tira dúvidas G1",
-      "summary": "Escala 5x2 entra em vigor hoje em todo o Brasil e OAB Jundiaí tira dúvidas G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "escala-5x2-entra-em-vigor-em-todo-o-brasil-e-muda-rotin-253c0ba40658b3",
-      "category": "Brasil",
-      "title": "Escala 5x2 entra em vigor em todo o Brasil e muda rotina no comércio - G1",
-      "snippet": "Escala 5x2 entra em vigor em todo o Brasil e muda rotina no comércio G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWEZ5dVpRaG9yRk8xYURoTXZMXzBEUkp5TGFoWWIySlZINUJWbEpJRURmQy1neDlzNjRQUnJoajFhV3VjUWZKN1VqMEtrWVI3RHlyeGR6UFY1VTZzTGdmYXV0dFQ1MlFiOE1TclpLVkpVNlBvVGtWTEZMalVlSnVXSXlIcjNYdTNVVnVCY1p0bTdTNDhJRnR6bFM1SXlUQklVMzB4cFlPcUdjLVNMMzFYN3dRSnFXYnJ6QTBqTTY4czZWeVk0dGFZNU9GcjA4MEFienJIY3hzZFFwcnBNMlFzUGVGNXBhMDRvekxlYkJ0NHTSAf8BQVVfeXFMTXVMYXVnX0hJNlUzdEhCUDQxbFZVdDMxb1U3NmgtdFZIczZTZndvVVVqWjA4d1BZR1ZsUjRxOW11cU43bnVCMzR0OVFCeU8zaGZOU0lISjdXemVaNTJJSVE3Wl9uU2JxX3BTRkd1bVlYZUdkUXVHWS1TUEE2VjhQbTU2WXc1Qk5vZHNVMm5VeW5RT0FIN0ZQb0FBcWdCYzg3MDZJd0x5N1N2RGtQTDMwQlp0RHM0VmtvRkhNUjdvYmVZblVrNVpxdU5JVHNyakZQMUN3dlpZWlBGcUVnYUs5TkVST0RiQnlmYkY0aHNjSzNOY1BsVnltTlk0aXdBNDZn?oc=5",
-      "published": "2026-12-16T16:07:37+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Escala 5x2 entra em vigor em todo o Brasil e muda rotina no comércio G1",
-      "summary": "Escala 5x2 entra em vigor em todo o Brasil e muda rotina no comércio G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-avalia-retalia-o-aos-eua-com-big-techs-e-minerai-171f0678176e18",
-      "category": "Brasil",
-      "title": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal - Folha de S.Paulo",
-      "snippet": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal Folha de S.Paulo",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT3hGUkM3bUJOSzFBT3hQVjRSd2xKcTBucUNnTFRUX0F6Y2RHSFp0M3owZmVPTFVoMVhRXzZrVmpTUDRjMFR2b3A1VTBRR3JmaW1DRFJLeDhaRlRMWjgyX2dFbmlKMjMxTldDeXNSZFJUblh4cV9oM2QxcVFkWXV6ZFR2cFBzR24xVks5aFE5WjQ3OHpfdWFCeTB3bTkyVHNrVzJyMkQ2VGFCelpsXzdNNkVOSk4yV2tIZDdidW9XR0RrX1NvYkpTRA?oc=5",
-      "published": "2026-12-16T15:20:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal Folha de S.Paulo",
-      "summary": "Brasil avalia retaliação aos EUA com big techs e minerais críticos, diz jornal Folha de S.Paulo",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-sobe-tom-e-denuncia-chantagem-comercial-de-trump-58fa0853573d3d",
-      "category": "Brasil",
-      "title": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC - ICL Notícias",
-      "snippet": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC ICL Notícias",
-      "source": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqb2J1c25vZlM3VHVQcjN2RGVJY2tjZ1QtSVNuYmh6YXBJbTk1QllmZVp6ZHVfamtnTG84b2xkc2lFN1c3b0w5VTI4YmtGdWtMT1J3QUlkaU00WVZYWVlVV2lwTzBkaE5YXzFNc0RYT19pODZpSU1zal9R?oc=5",
-      "published": "2026-12-16T14:29:12+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC ICL Notícias",
-      "summary": "Brasil sobe tom e denuncia chantagem comercial de Trump na OMC ICL Notícias",
       "summary_by": "descrição da fonte"
     }
   ],
