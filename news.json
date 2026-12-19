@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:11:34.087407+00:00",
+  "updated_at": "2026-12-19T21:22:36.011989+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,48 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "brasil-deve-registrar-menor-n-mero-de-casos-de-mal-ria--8b80d0e39faf9f",
+      "category": "Brasil",
+      "title": "Brasil deve registrar menor número de casos de malária em 48 anos - Agência Brasil",
+      "snippet": "Brasil deve registrar menor número de casos de malária em 48 anos Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYXZJUl9HY0NXTkNIc3UtbDlVTDU2dmRiWVhyUEFDcDJXbENCSnZuNUJDaWdFVEtVQ2R0UWpMcnlXNDRYWGtNUk5jXy1FQU9lT2RsZXdIU3dwUjBlWmZVRS1jaXltaUltSEVReWxWRkxIYkZhNzE1XzJwWTJDdVJSZ3NwdVpNS1hyanpZRVpzYVF2UGxieENMNlB5OTBab1UyQ0FHcFRtdGN5WW1laGxzRFpBTU9wcUp0UjNSeA?oc=5",
+      "published": "2026-12-19T19:51:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil deve registrar menor número de casos de malária em 48 anos Agência Brasil",
+      "summary": "Brasil deve registrar menor número de casos de malária em 48 anos Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "chapada-dos-guimar-es-inaugura-cinema-de-rua-gratuito-e-49ba7bec4a9911",
+      "category": "Entretenimento",
+      "title": "Chapada dos Guimarães inaugura cinema de rua gratuito e abre espaço para cultura e entretenimento; veja vídeo - Perrengue Mato Grosso",
+      "snippet": "Chapada dos Guimarães inaugura cinema de rua gratuito e abre espaço para cultura e entretenimento; veja vídeo Perrengue Mato Grosso",
+      "source": "Perrengue Mato Grosso",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVDJkVnlEYzIwZVVEZHA0aTlrQWw0X2pOLWFpbGc5WHZONjREaFZ5SFVnc21IZ1BBdnhfempmanZSam00ZVNqRENOWHFkZlNsZGlfLWZ4NWxQeFdCX01KblZidUZnT3BBU1dVVXpvMVp2eEdNeFVPcUhKS1FVLW5XandWWlFDUjVTWEhRSVBhX0VhNnBFUmFybl8xOS1ESmhIU3JTUFk0T1JHSkpVbFFFaWtiYnAxanJWTVJRTXdCNGdwc0xXUlU0TGFEbEE5UjlLLTVhdUlPMlZuT2pyYkRmdFh3NXJXU2RGeWc?oc=5",
+      "published": "2026-12-19T17:20:00+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Chapada dos Guimarães inaugura cinema de rua gratuito e abre espaço para cultura e entretenimento; veja vídeo Perrengue Mato Grosso",
+      "summary": "Chapada dos Guimarães inaugura cinema de rua gratuito e abre espaço para cultura e entretenimento; veja vídeo Perrengue Mato Grosso",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "internacional-acerta-empr-stimo-de-pedro-raul-do-corint-296ef7d53eeeed",
+      "category": "Esportes",
+      "title": "Internacional acerta empréstimo de Pedro Raul, do Corinthians; saiba detalhes - CNN Brasil",
+      "snippet": "Internacional acerta empréstimo de Pedro Raul, do Corinthians; saiba detalhes CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWHNUYnh5RVdRSE1ZbjZJcmRXVTJOM1ZSUjQzZ1lNcmVmYWxGOWxPdGtUck1HX1pKX0J6eE92bmR2RnlCY1dONGV4bERTRXo4OExzeWd5cUcwekt4bm1MSU9ZYzVWQlVBdWJMX3lmZnVZY0d3NnlHYmx4ZjN0WGh4anMzLTZkVFFUQzJpYjE0aEl0bTI4T3NYQnViWkpNcVM2bzBmR3gxRUo3Vlo0UXVuN0xRY2lUbk1BMlZVR0lNaHRTNXdPakNXYTJMUUN4d2M?oc=5",
+      "published": "2026-12-19T16:09:21+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Internacional acerta empréstimo de Pedro Raul, do Corinthians; saiba detalhes CNN Brasil",
+      "summary": "Internacional acerta empréstimo de Pedro Raul, do Corinthians; saiba detalhes CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "show-de-shakira-em-balne-rio-cambori-est-oficialmente-c-af246b8d05d35d",
       "category": "Entretenimento",
@@ -164,6 +206,20 @@
       "tone": "",
       "dek": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz CartaCapital",
       "summary": "Casos de Covid-19 estão em alta em todo o Brasil, alerta Fiocruz CartaCapital",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "mcti-lan-a-observat-rio-de-fomento-inova-o-para-monitor-00cb890a6a7cd4",
+      "category": "Tecnologia",
+      "title": "MCTI lança Observatório de Fomento à Inovação para monitorar e avaliar investimentos no setor - www.gov.br",
+      "snippet": "MCTI lança Observatório de Fomento à Inovação para monitorar e avaliar investimentos no setor www.gov.br",
+      "source": "www.gov.br",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxObnFSZnNkYVBNMHNXTmFQOVJFMVUtM0h4dTktanFYekpqQVpTWFI5REppUTdLX3R3RzZaRmx0dVowTWpUMDBNUEhTMFk4TWJMc3BlbnJ5akkyWXJrVDlNeXdjSUljU3pKc1FaZS1wVXg1TUJrRjB2dmNNRERiNnRvYk5kZ1djTzZxdFNPcHBpVktIdmsyRjBsZmJZM0tGOU5EZGxDR0VUdG01V2Z3emI0RktGVGR2R0hKZGF4V2xSaXVkdlU1T0tMVUllTHFjZWlzbW1LWnB4UlFoMHJWMXNOS181RThiRVA3M0NtaUxB?oc=5",
+      "published": "2026-12-18T22:32:00+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "MCTI lança Observatório de Fomento à Inovação para monitorar e avaliar investimentos no setor www.gov.br",
+      "summary": "MCTI lança Observatório de Fomento à Inovação para monitorar e avaliar investimentos no setor www.gov.br",
       "summary_by": "descrição da fonte"
     },
     {
@@ -794,62 +850,6 @@
       "tone": "teal",
       "dek": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
       "summary": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "marcio-pochmann-defende-cria-o-de-big-tech-p-blica-bras-1c99bd93dbf03b",
-      "category": "Brasil",
-      "title": "Marcio Pochmann defende criação de big tech pública brasileira - Agência Brasil",
-      "snippet": "Marcio Pochmann defende criação de big tech pública brasileira Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMGNaN3lwM0hVMVBNNEhnVFBkb3U4d1NYaVpVVW5ibk1yWHVDemZaOV9ZNE82bHdnTWVYd2h1YUs0bDNHMHFvel85REEzdWsxVUw0ZVNXOFBBckpVUUFSRkRieHV5WHVZd09NQ2syTFVPM3lCQjBfTFJZSFNhOHZma09kMkdETEdGdkFDaUJkSEg1MTZwX0F6Z0diR1JmV1NlU0pNX0RMME5tSkVjNTJBRjU3UjhzSmRZZXJJcg?oc=5",
-      "published": "2026-12-17T11:02:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Marcio Pochmann defende criação de big tech pública brasileira Agência Brasil",
-      "summary": "Marcio Pochmann defende criação de big tech pública brasileira Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "omc-autoriza-painel-para-analisar-tarifas-dos-eua-contr-bede802ab9c8ca",
-      "category": "Brasil",
-      "title": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil - G1",
-      "snippet": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVXZEa3pXZE9WVG83aHFSMFQ1VlpycE1zYzY4X1RhcFZHYXNpUkw5bWV3OHJGZ0dtNkNUdjdkUldtdFJKNHl2R04wTnFSWVViLXd6MFM3TEtaV214WEFxc3dIZEVOd0JVQU5ycUVnbGlfaS1OREQ3bWFMakRCUXc0T1h3TdIBkgFBVV95cUxPYWRwTjFaVXROV1FhWXEzbklhanE5cGtnU1p0UHZuMWhhZFkwNEQ2aFJBazJsdFJFNVVMcHVnY20wOEstZ1JOSzNGN2lFd2stSzFJeldMbHlXbEZDam9kdkRLakFlYUUwdnZaTGVuRFFPdDVsNHlSNnhvNk50VFJmbW9QVnBUa0tVRlE3aWVmUU5FQQ?oc=5",
-      "published": "2026-12-17T10:53:43+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil G1",
-      "summary": "OMC autoriza painel para analisar tarifas dos EUA contra o Brasil G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "katy-perry-no-rj-cantora-prepara-show-especial-ao-p-r-d-66e9fbffdd77f7",
-      "category": "Entretenimento",
-      "title": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol - OFuxico",
-      "snippet": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
-      "source": "OFuxico",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREVOZW5WWXdNUDdPUnM0Zk5JaEZhdmJMbDlJZXVaVXRpWXRPVlBRdU8tTGNVUGRGclVqNmhBMk1wV29OTWlwSGhZZWQ1NzRtQTg5S1RDQS1xUXBqY3JnU1BMM01xTHhmeEtFR3IyT3BkU3ZRUTJYZ0htRFpkSWYxRmJKWnBfYm4tUDNadkJMeERJdjFRM20yOHJmV3RiUzI4a2RoTHVBY2ZLb3lndTY3TkdMcEU?oc=5",
-      "published": "2026-12-17T10:45:00+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
-      "summary": "Katy Perry no RJ: Cantora prepara show especial ao pôr do sol OFuxico",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-abre-disputa-contra-trump-na-omc-e-tem-ades-o-de-5b1837af861198",
-      "category": "Brasil",
-      "title": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE - ICL Notícias",
-      "snippet": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
-      "source": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbW9OLW9aWmdDNS02WFJwVUpRaUh3RFhTaUVwaWlXQkpzY2RPVmNTa2ZsdlBMTG15NjFWUk5VcGdCWDJhdkYySHFWVmY0Wkk3ZEZubEFIb2lweW91M2d0dDFGY05uUFlpT3ZST1dqRy00MVZFSmF2cHZ6bUNpQnhaVjI0WlRIaUVMb2hwUzB6c1F4ejVydkNDbmNuS1dGdG9hdTRhVjhJZnF2Tmc?oc=5",
-      "published": "2026-12-17T09:10:59+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
-      "summary": "Brasil abre disputa contra Trump na OMC e tem adesão de China, Índia, Rússia e UE ICL Notícias",
       "summary_by": "descrição da fonte"
     }
   ],
