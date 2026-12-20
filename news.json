@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:22:36.011989+00:00",
+  "updated_at": "2026-12-20T01:00:33.587386+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,34 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "setor-produtivo-elogia-adiamento-da-reforma-tribut-ria--77f6e915a00bc7",
+      "category": "Brasil",
+      "title": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo - Agência Brasil",
+      "snippet": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcXJ1WFIxRXV1UEE0cmVwQXFxbkJoSGRuRlZHbC1PSGhCa2ZabHlRWU1JdjRPdldpa2plRXRUa2JVSFRQT0VBT3plZEwycnJ3cDgxZDBhUFJOamM5REJEWGlvcUtYdUFEdUtTZHBmbTBhZk5mOTBIRWhJRTh1N3AwaUVBcDFlME9lMHN3OHVaUV9ZbVplb0NyZWpPTEdTRW9KYkRrT1lMUlBRZWN3M1IwaWcwQWFtRnNNeDZuMVE0SXRWdnc?oc=5",
+      "published": "2026-12-19T21:20:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo Agência Brasil",
+      "summary": "Setor produtivo elogia adiamento da Reforma Tributária pelo governo Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "governo-aceita-aumentar-per-odo-de-testes-da-reforma-tr-7e9111fcb50f0c",
+      "category": "Brasil",
+      "title": "Governo aceita aumentar período de testes da Reforma Tributária - Agência Brasil",
+      "snippet": "Governo aceita aumentar período de testes da Reforma Tributária Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSy1KTXUwZFl5S2wySC1WYjBETlNINW9WeUZERGV5NUtPY2VOS29iVWswVWIxWDMxUEt0QVVzeUJNcWVqRkJ3YkIwb3N6OVZxc0gyejlGSXlNbXozNXRpT01nUkVqbkpIQ1N1SjA3b2N0bnNYT3pUbWRhNHh0VFFNSkpxLUw3VWd2UWh5V19ZLWZZdlNlU0Zsa1Q2cEt0SWY5UTgyeWNpR29nV1pmQWEwSXk2UFBZRDdDeS1WN2VB?oc=5",
+      "published": "2026-12-19T20:26:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Governo aceita aumentar período de testes da Reforma Tributária Agência Brasil",
+      "summary": "Governo aceita aumentar período de testes da Reforma Tributária Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "brasil-deve-registrar-menor-n-mero-de-casos-de-mal-ria--8b80d0e39faf9f",
       "category": "Brasil",
@@ -388,6 +416,20 @@
       "tone": "purple",
       "dek": "MCTI entrega ao CCT Plano de Ação em Ciência, Tecnologia e Inovação construído por governo e sociedade Governo Federal",
       "summary": "MCTI entrega ao CCT Plano de Ação em Ciência, Tecnologia e Inovação construído por governo e sociedade Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "em-reuni-o-de-encerramento-do-ciclo-de-gest-o-cct-proje-eb9a66ecb75629",
+      "category": "Tecnologia",
+      "title": "Em reunião de encerramento do ciclo de gestão, CCT projeta os próximos cinco anos da ciência brasileira - Governo Federal",
+      "snippet": "Em reunião de encerramento do ciclo de gestão, CCT projeta os próximos cinco anos da ciência brasileira Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNnJNZmx6WEpFV2lyYzJ2ajAyVzZ4ak1NQjB4bmFhWXZ2c254OVk0bTkwVzFhVGViclRYRGdFUV95VTBLQ3NmSVUzNkFuQktYWl9QQi13WlZ0Y21XUFR4QXRKbDA1dE1GOTA4UktDOEE1YUpMX2gtbWQwX0JSUTdWY05uQTQxUTdmc21QY09EbUoyaWxDdEVWUFA4VVhDTWlxWW42ZUV2MzFhTk80RjNVZjE0bHdRMGlFakZPU19BeTlDWVI3OEZrcTJBZnNLbHdFQ2ZWN2VuS1hkaWs4RlhydnhUYmNKNVZoT0dQelRNcVU3SVk1R3g0WmF3?oc=5",
+      "published": "2026-12-18T15:46:00+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Em reunião de encerramento do ciclo de gestão, CCT projeta os próximos cinco anos da ciência brasileira Governo Federal",
+      "summary": "Em reunião de encerramento do ciclo de gestão, CCT projeta os próximos cinco anos da ciência brasileira Governo Federal",
       "summary_by": "descrição da fonte"
     },
     {
@@ -808,48 +850,6 @@
       "tone": "teal",
       "dek": "Com clubes paraenses, CBF divulga tabela detalhada da Copa do Brasil 2027 O Liberal",
       "summary": "Com clubes paraenses, CBF divulga tabela detalhada da Copa do Brasil 2027 O Liberal",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "quando-a-vit-ria-africana-revela-o-racismo-que-o-brasil-6fa35ae27c83c7",
-      "category": "Esportes",
-      "title": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol - CNN Brasil",
-      "snippet": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNVdfazE1UV91QTBMUWpiNjNiX3VreFU2c1QyU3JzdFJJQnJWTXU1RUtJMUVVOWVnekZ1MXF5M0RUNkt0Mm5UQzlqQnFpOEZyWmhScmUzNUtvSTlmQnVJc1o1RWVHeWUyendsczl6VjlmYUpXcll3S2VkVVBuYWZnT1I0ZFdZSEc0SEhBWGlMTU05TklWLTd2bmk1aVMxVE1IQ2hvUlQ0RmE2dEJmRHJoTWZpdllsOE50Tk85OE1EaFJnc2VoLWYwakhWOTEwVk5JN0lPS1Uta2NXUm8tSmh3?oc=5",
-      "published": "2026-12-17T16:33:15+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol CNN Brasil",
-      "summary": "Quando a vitória africana revela o racismo que o Brasil esconde no futebol CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "sele-o-sub-20-convocada-para-sul-americano-veja-lista-c-fbaa3a76899443",
-      "category": "Esportes",
-      "title": "Seleção Sub-20 é convocada para Sul-Americano; veja lista - CNN Brasil",
-      "snippet": "Seleção Sub-20 é convocada para Sul-Americano; veja lista CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOckdDbG9qM3F6bWQteUMySFdTVTJSZHJIaE5iWDc1V0Y0NWF5emJteDc5QjZqYlFaMmFGZG9ZSnBzWWR4SFVkbHB0NUhsTThfVkxMelZ5ajFNSXV3ZkJqc3B0YzNqSlI5UXNYRUdJOGJaOExFcjF1aFRFYWVWTFJZZndNWXpLX1plUlliWGVxcUt1RjBDbUtYdk1hVXFFSmdYWXBEVm9tUi1yRUhyWWY2dERTN01aWHpVaWJOTVpXVQ?oc=5",
-      "published": "2026-12-17T16:25:21+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Seleção Sub-20 é convocada para Sul-Americano; veja lista CNN Brasil",
-      "summary": "Seleção Sub-20 é convocada para Sul-Americano; veja lista CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "times-mais-odiados-do-brasil-pesquisa-revela-quem-lider-3ea16ffedb738b",
-      "category": "Esportes",
-      "title": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking - Folha Vitória",
-      "snippet": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
-      "source": "Folha Vitória",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmF6akFFbHJtVFd5NVR2T3FqZkNZb2RJRjlpamZWamhmZ3poOWdUVkx6cnpkLTR3UGRITlNEcjUtSlpWbnJhWlc5WDhNVlA1ajU1aXdSMGtZb0laclRpeW1aV2VFWVNMY0JNRm9HUDZUbjJmRVFGMXozZG1kakIxZXRHX25GM09rQkNkVDRMc0l6YU4tenEwamxhTnU4U0FrVE94ZE5MUEVGTWhXdnVwNHEzczZoeXM?oc=5",
-      "published": "2026-12-17T15:04:36+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
-      "summary": "Times mais odiados do Brasil: pesquisa revela quem lidera o ranking Folha Vitória",
       "summary_by": "descrição da fonte"
     }
   ],
