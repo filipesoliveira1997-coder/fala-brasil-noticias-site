@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T20:07:13.024248+00:00",
+  "updated_at": "2026-12-20T23:36:41.910974+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -94,6 +94,20 @@
       "tone": "teal",
       "dek": "Brasil estreia contra a Nova Zelândia na Copa Feminina de 2027 TV Sim Brasil",
       "summary": "Brasil estreia contra a Nova Zelândia na Copa Feminina de 2027 TV Sim Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "palmeiras-x-ferrovi-ria-decidem-paulist-o-feminino-no-d-ac91e9b1fd4951",
+      "category": "Esportes",
+      "title": "Palmeiras x Ferroviária decidem Paulistão Feminino no domingo - TV Sim Brasil",
+      "snippet": "Palmeiras x Ferroviária decidem Paulistão Feminino no domingo TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcUl2ZkhQN1VwaEZkVTNjQ2t2SzVxYVVMNnJxeUd4RktpOWVzc2NseU9XMzlzeUUtMFRpQndFaTFLM2FvZHhhdHpUc3ZmRlI1OC11RThoaEZVb0FVYmg2OHpWVTRzTWZXTldNejc0M3c2M3JDT0tGazNiQ2l2Yk51cGFGTEY2cF8xdV9wU29sUW5GTnljRVJJaVZYbWFrZ2tnX18zWV9UajBZaFVZN3M4dWJKNFhfYW5DVy1IZ0U3VF81Y2s?oc=5",
+      "published": "2026-12-20T07:42:17+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Palmeiras x Ferroviária decidem Paulistão Feminino no domingo TV Sim Brasil",
+      "summary": "Palmeiras x Ferroviária decidem Paulistão Feminino no domingo TV Sim Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -794,62 +808,6 @@
       "tone": "",
       "dek": "Infraestrutura concentra recursos da Nova Indústria Brasil Agência de Notícias da Indústria",
       "summary": "Infraestrutura concentra recursos da Nova Indústria Brasil Agência de Notícias da Indústria",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "congresso-derruba-18-vetos-e-restabelece-reajustes-de-s-67aff61cdd4540",
-      "category": "Brasil",
-      "title": "Congresso derruba 18 vetos e restabelece reajustes de servidores - Agência Brasil",
-      "snippet": "Congresso derruba 18 vetos e restabelece reajustes de servidores Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUW9QN3JkQVpLamVLSjdJMEZRcXR5Ym1QMmx6MHlpV25MT1ZfY050UEZJT3ZPQ0ZfUTg5TDAwRmJtZXlMQzVvMTVWVUc2NTEwVVVteVpaSmxPaS1QbkQ1Vmw2U3FfZzJwOFV5UTJwdlBDSW9RZ2JJU3JON29XbUxzcTE3SFdpeWFQZjNUdDB4TmNjaUFfejhzUTRtbHJLZUN5ZnlvT0RncldLLTFTYWV2dk1sQ2NQRFFpUzN2Y2tTbw?oc=5",
-      "published": "2026-12-17T23:31:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Congresso derruba 18 vetos e restabelece reajustes de servidores Agência Brasil",
-      "summary": "Congresso derruba 18 vetos e restabelece reajustes de servidores Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "para-tantos-desafios-que-o-brasil-enfrenta-seriam-neces-3051e99fb1b140",
-      "category": "Brasil",
-      "title": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada - Estadão",
-      "snippet": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada Estadão",
-      "source": "Estadão",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVJDNTk0clFzX3BnaDFpMEc3QnV3YmpzMXJsb3JUNEVISXBEejJ1SlRQRTVxRklZb2xyc1RVZG9DbGF0ZHRyTDk3T29lRlBDTGFIVy1nR2RVVV8xMlFwTEJrUkx2N2ZFbFdCUGo4Z2ktMGVlcWxyV3hQOXRQZjZWVUJiTldFejdvdHJlV2VEQkI3d1FNcjFsdmUyTHpHU3QxWmtLZXJMNHZrSkF0ZzJpTGFEZTgzMUlhQVd3UGZvMEJqaTFZQkh0YjZOWUpBaHBpZENEbjd5c9IB3AFBVV95cUxQdTU1Z041LTJWZVpYV002cXc3cW9lTWpBRk9xNkp0TDNwejlhcWQ4NndtemxUZjlUSUcxNDlJbUpfdUY3S1JzNWE2RUYwSHZRS3ZLUUFfSkN5bmVBVEZ5R3V6MzJNZEo0eVRjYzF3Sl9QY1J6d0R0aWRiS2Y5cF9MYS1OYktmelVRYmVULXlZNmotdXNreXdsT1ZSZFlWazRkX2V1OVB1T291SVB3cDFRYW42alJaNHFfcW56WUhJUWMzUTh4U1hsMmNxU1ZpUjdOYkZmbDl0d1FaNm8y?oc=5",
-      "published": "2026-12-17T23:00:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada Estadão",
-      "summary": "Para tantos desafios que o Brasil enfrenta, seriam necessários vários Trabucos na Esplanada Estadão",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "lula-destaca-papel-das-for-as-armadas-na-defesa-da-demo-b527a992c8f3d3",
-      "category": "Brasil",
-      "title": "Lula destaca papel das Forças Armadas na defesa da democracia - Agência Brasil",
-      "snippet": "Lula destaca papel das Forças Armadas na defesa da democracia Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRjVuOU1aX2QxRHdnYjhzMFFkTnRXZHJYMTZBVFByTjZCZjAyV0dYd21POXJVUmVqUEJQVFZfbTEwRWNNLTltdEJvZDl2ZkE5cm03SkRRMlduTHc3cUZxb2hVT05qS3k4VEFCMVh0NE5BRFRJQVB3cGxtV1lhTWRNdWxzS1QwZV9MZE92bHd6V05iNzdRQzJCdW9HYVV6a2FsRTI3ZzNaVEVtSFp6VHlqZ1JzN1o1c09vQWpz?oc=5",
-      "published": "2026-12-17T22:53:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Lula destaca papel das Forças Armadas na defesa da democracia Agência Brasil",
-      "summary": "Lula destaca papel das Forças Armadas na defesa da democracia Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "libertadores-ter-mudan-a-de-regra-no-mata-mata-em-2027--b400ffb4493b1c",
-      "category": "Esportes",
-      "title": "Libertadores terá mudança de regra no mata-mata em 2027; entenda - CNN Brasil",
-      "snippet": "Libertadores terá mudança de regra no mata-mata em 2027; entenda CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUEZhUDhBQ1M3S2tyVFRHbU5KU3BjRXNSd3NoR1dwOVBJYTJNSnp0aS1LTDYyWkRpTURNY29saXd0TWY3SzVwWFVPeVBsLVZJMTRNbjItNHlSUlFkLUlqU3ZITElaZmp1cVNKeWM2SHRLbGhNWjdnX2R4a1BldG1IdnJYZVRldlgzWDBzcDRSMW9scnNTLVV4Q3VRb1pxRE82LVRiTDc4dFNlRWVTNmxDNzgxZ29xRW1BYU10SXVHVmNUajhQSnl2Ums0WWtuOTNKeF8xOFlJdWhncm1GNkZGQ2pOTm1oOS1PZ0poYQ?oc=5",
-      "published": "2026-12-17T22:25:19+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Libertadores terá mudança de regra no mata-mata em 2027; entenda CNN Brasil",
-      "summary": "Libertadores terá mudança de regra no mata-mata em 2027; entenda CNN Brasil",
       "summary_by": "descrição da fonte"
     }
   ],
