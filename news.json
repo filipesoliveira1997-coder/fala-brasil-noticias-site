@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:37:27.051087+00:00",
+  "updated_at": "2026-12-20T20:07:13.024248+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,34 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "lula-reprova-submiss-o-a-l-deres-estrangeiros-e-prop-e--3ea09e0caf86be",
+      "category": "Brasil",
+      "title": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional - Agência Brasil",
+      "snippet": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUstdzZYakdsRlVtNktVXzlyMWRmQXlYcThlSkhvc3liZU9OWHJ4U2RDNmlsVUdPQVNVTmR4RHFmR195SUFmVkY5NDlYY1ZGcFFSLVZaRDFiam1IWW8tTHc1UVVXbmNxWmRKNXdYaGxNOEJoVGltM0FCeUdWS1k4aU1RQmJOVWJsS3RqbUNQdFN0dTRkT09qNEo2Tm1hYS0xSVJqcTBFejRMRDFXLXRTMlNXbWZ5RlFzbWduaDZSYTZ1WFk?oc=5",
+      "published": "2026-12-20T18:12:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional Agência Brasil",
+      "summary": "Lula reprova submissão a líderes estrangeiros e propõe bloco regional Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "coordena-o-da-posse-presidencial-2027-anuncia-novos-art-6bc112391d46a0",
+      "category": "Brasil",
+      "title": "Coordenação da Posse Presidencial 2027 anuncia novos artistas para o Festival do Brasil — Planalto - Governo Federal",
+      "snippet": "Coordenação da Posse Presidencial 2027 anuncia novos artistas para o Festival do Brasil — Planalto Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNXzh1bm03RmgwMTJkV3RuLWpIZjVLWGtJbmc0NGxmSmRTb0djT0V1cU54eFdXVkxWZTBwbjdKdTk0dk1TV2lWNWFqZDNnNjhWc0hRQ2NRM0M4YjNycHlYRTBWUDhqNTNXRUg4YnNvU0RaWVJONUsyNHZzUjgyd185S0hNOW95ZnFQS19hRkkzWTlkd1JEalJvUHdraEdQcW1UTGo1eG1VY2xTd2dPV1lwOHRkU0VtdmFvSTlIM0EwVGRiUlk4LWVVWmUwX2l5YUpmUWQ5bDZXZzNVSkhYYTBiTXM3VkJxS2JwLWt2OGg5VU8?oc=5",
+      "published": "2026-12-20T15:42:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Coordenação da Posse Presidencial 2027 anuncia novos artistas para o Festival do Brasil — Planalto Governo Federal",
+      "summary": "Coordenação da Posse Presidencial 2027 anuncia novos artistas para o Festival do Brasil — Planalto Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "vale-night-na-gravidez-bruna-biancardi-curte-show-de-lu-b24ecfb8e6198e",
       "category": "Entretenimento",
@@ -47,7 +75,7 @@
       "snippet": "Como o Brasil quer fazer as big techs pagarem por notícias com IA Poder360",
       "source": "Poder360",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN29VR2RONVJQQmg0MGotdEdmY2JnQU1JOU9md3F3RTB2Q2pfcFQ4Nk13R3FvTTFDUGd4Snh5dkZjMWpjNGJ1a202VTdxOHFHelo4YkpjVDM0RDFTeHBaVFhyeE9GZFNyNm0zQ1pfbU5vYkZzRFN3SlRpTk0tZGRyUmpRc0VtQW1lang1ek84d0ltNkMybkNiNTVqdEk0LVVFU2M0OXlnQldkUQ?oc=5",
-      "published": "2026-12-20T11:23:57+00:00",
+      "published": "2026-12-20T11:26:15+00:00",
       "image": "",
       "tone": "",
       "dek": "Como o Brasil quer fazer as big techs pagarem por notícias com IA Poder360",
@@ -822,34 +850,6 @@
       "tone": "teal",
       "dek": "Libertadores terá mudança de regra no mata-mata em 2027; entenda CNN Brasil",
       "summary": "Libertadores terá mudança de regra no mata-mata em 2027; entenda CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "h-2-meses-achei-que-ia-morrer-jogador-mira-duelo-com-ps-60d213df00834a",
-      "category": "Esportes",
-      "title": "\"Há 2 meses, achei que ia morrer\": jogador mira duelo com PSG após câncer - CNN Brasil",
-      "snippet": "\"Há 2 meses, achei que ia morrer\": jogador mira duelo com PSG após câncer CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMDJnaG9CZTA2UGV6T1BKcjlkc2NoQWdKaGJwLWlnZktxc0hkVFFWNEFMWEJmNV9scEo3cUQ4TDcwSzR4aDk3RnByNktBbU1Qbmp3SlRtMkJwTGVfQjYwNm9kNURQV1lZVXR2U0hGZmRvdkhTaXZmVkMwRDJLS01QcU9vT29fS3Jvck1QU0xyM1dhNnhuRmZBbkV6MG93djJISFFrOUpCU2E4WWFQT2VCVHlHbFRyQmFfVnBLZ3p2N0NNMVRnOFRPLWctY0VrVzdxLTlEUA?oc=5",
-      "published": "2026-12-17T21:34:15+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "\"Há 2 meses, achei que ia morrer\": jogador mira duelo com PSG após câncer CNN Brasil",
-      "summary": "\"Há 2 meses, achei que ia morrer\": jogador mira duelo com PSG após câncer CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "redu-o-dos-casos-de-mal-ria-aproxima-brasil-da-meta-de--aef9822156a8e6",
-      "category": "Brasil",
-      "title": "Redução dos casos de malária aproxima Brasil da meta de eliminação — Ministério da Saúde - Governo Federal",
-      "snippet": "Redução dos casos de malária aproxima Brasil da meta de eliminação — Ministério da Saúde Governo Federal",
-      "source": "Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTJoR2FqRTEtRXRSLVMtZGI5QUtsQm43cWY2RkpLQXUtaTVKcExPWUpZd1E1cDUwNlBWQnZWa2xSdmVDRndzYjdNbVg4OF80clpCQ2tfNFFGRnpLMEpZUGx5Vmk4QzRzYm9Rd2h4ejB4MGhXQ25pbDhIVXBmVmNtdFZkS3dmT2hXeVFfS2VQcW0yaVIyTDdBcTVLYlA2ZThZV0dPTVJKVlZiczlxOXlSQUFncWk0aTRLSjNWYVdEX0tjdHkwTXNHbA?oc=5",
-      "published": "2026-12-17T21:31:32+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Redução dos casos de malária aproxima Brasil da meta de eliminação — Ministério da Saúde Governo Federal",
-      "summary": "Redução dos casos de malária aproxima Brasil da meta de eliminação — Ministério da Saúde Governo Federal",
       "summary_by": "descrição da fonte"
     }
   ],
