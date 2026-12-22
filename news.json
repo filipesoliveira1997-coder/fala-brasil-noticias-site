@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:03:36.233684+00:00",
+  "updated_at": "2026-12-22T06:46:53.127446+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,34 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "palmeiras-coloca-4-jogadoras-na-sele-o-do-paulist-o-fem-38cf1add9c3254",
+      "category": "Esportes",
+      "title": "Palmeiras coloca 4 jogadoras na seleção do Paulistão Feminino - TV Sim Brasil",
+      "snippet": "Palmeiras coloca 4 jogadoras na seleção do Paulistão Feminino TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX1VrbFdKckV6YzhsSDFUcHo5ZDlWS1k0eEtVOUlreDhjQ2J6WTg0N0dKenhVZXFlVURQdl9IM0E4cDE0aDdQZ00tZC10Y1RuWTNxXzlEelhkaHpEM3pkN01BS1hWa1FUVHVCajRob2tacE1VYzJSZnJ3bDVpQXhkc29adDFPMnBZTHdudnBLNmdsYkFCRGhsZVU2ZXdTTDJ6Y0lvaVVSd0hWQm9YeFFmdjg4Z1lGQndjdmtUVU1WNkg?oc=5",
+      "published": "2026-12-22T02:11:00+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Palmeiras coloca 4 jogadoras na seleção do Paulistão Feminino TV Sim Brasil",
+      "summary": "Palmeiras coloca 4 jogadoras na seleção do Paulistão Feminino TV Sim Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "um-levantamento-do-instituto-sou-da-paz-com-dados-da-se-1eb07349bb3a7c",
+      "category": "Polícia",
+      "title": "Um levantamento do Instituto Sou da Paz, com dados da Secretaria da Segurança Pública (SSP), mostra que dez bairros reuniram 34,09% dos furtos de celulares registrados na capital paulista entre janeiro e outubro de 2026. Ao todo, foram 27.374 ocorrênci - Instagram",
+      "snippet": "Um levantamento do Instituto Sou da Paz, com dados da Secretaria da Segurança Pública (SSP), mostra que dez bairros reuniram 34,09% dos furtos de celulares registrados na capital paulista entre janeiro e outubro de 2026. Ao todo, foram 27.374 ocorrênci Instagram",
+      "source": "Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15clJpTHFneVIxUzM2c3hKbV9wZ0JSd19ObW5RSUQ3S2VMbGtSSk5RV3JnMHctY0l1dE9qNWFINVVlOVJvLXljUXdQSTk3X1E0bEE?oc=5",
+      "published": "2026-12-21T23:52:09+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Um levantamento do Instituto Sou da Paz, com dados da Secretaria da Segurança Pública (SSP), mostra que dez bairros reuniram 34,09% dos furtos de celulares registrados na capi",
+      "summary": "Um levantamento do Instituto Sou da Paz, com dados da Secretaria da Segurança Pública (SSP), mostra que dez bairros reuniram 34,09% dos furtos de celulares registrados na capital paulista entre janeiro e outubro de 2026. Ao todo, foram 27.374 ocorrênci Instagram",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "governo-aponta-redu-o-de-leo-no-litoral-de-tr-s-estados-ef36b79e75c97a",
       "category": "Brasil",
@@ -38,6 +66,48 @@
       "tone": "purple",
       "dek": "Marlene Mattos pediu ingressos para o show da Xuxa? Entenda essa história! OFuxico",
       "summary": "Marlene Mattos pediu ingressos para o show da Xuxa? Entenda essa história! OFuxico",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "libertadores-hbo-max-transmitir-jogos-a-partir-de-2027--9fb310d43ac87d",
+      "category": "Esportes",
+      "title": "Libertadores: HBO Max transmitirá jogos a partir de 2027 - CNN Brasil",
+      "snippet": "Libertadores: HBO Max transmitirá jogos a partir de 2027 CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPS2swUlVRM0REOGdzbmJIcDhvVFNUQ0ZfSGVjQkJVTjVPemd3N1ExY0d5cEZnZVFrQzRDdFRwWGVXUnNfVDdONC03Ym1wOUtFZW5nM1diTURsR0dhNjdkdUpCMFF1eW0yLVhxU2R1dmp4XzF1SEM0TmhBR00wSkdkZXRJSXBBV0xLblFOZjhnVlFURTJpT3JNZFZpRk9NZnFGd0ZzSlVaTURDUHFjRk1GRHVtYkhrQUg1RW54YkZsTks2amE5RmFRd2tYMWh4NGZZRVlOSnBTOEtlX0szNEM5d0FB?oc=5",
+      "published": "2026-12-21T19:10:10+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Libertadores: HBO Max transmitirá jogos a partir de 2027 CNN Brasil",
+      "summary": "Libertadores: HBO Max transmitirá jogos a partir de 2027 CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "santos-registra-d-vida-bilion-ria-e-d-ficit-preocupante-362304285283f5",
+      "category": "Esportes",
+      "title": "Santos registra dívida bilionária e déficit preocupante - CNN Brasil",
+      "snippet": "Santos registra dívida bilionária e déficit preocupante CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdGJLYXZnNEM5MzBGX0FHUzgyeGl1V05UWENWUG1zTDRIMDlnWThDbGttc1JEY0dFS1dlTml4TFdBRVFtbFh0UE1TMF90RDBSTUxZZlE3N1QzbmRSTkg4YXZfUnUzckRfVEZLVEdQYjhKUTQtUnpvRy1kT2R1Uk95TzBoanNERV9rYkptZnRPbHpHT0ZzOGVsNG5SSVFNdmQ1S0xEdHR4MENGZ1MxWXc?oc=5",
+      "published": "2026-12-21T17:48:30+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Santos registra dívida bilionária e déficit preocupante CNN Brasil",
+      "summary": "Santos registra dívida bilionária e déficit preocupante CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "toffoli-homologa-acordo-que-adia-reforma-tribut-ria-em--32b7adf6d7e2b2",
+      "category": "Brasil",
+      "title": "Toffoli homologa acordo que adia reforma tributária em dois meses - Agência Brasil",
+      "snippet": "Toffoli homologa acordo que adia reforma tributária em dois meses Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNG1sUG1JUklONWpnYXBkaFdrTkZreXQ2YTFpNDYwcUNNOXZURTU1RUJwLWQxTFlyczFPRWZJWnRsYUxVU0l2R3kxcm1DWE4wT0FtM2Z2dkFWc3d3dDVkVi1MRGZUaUxKU1BBSUNQUVFwRHdOTmhZQnJveXoycUhvRkQxWWcwNGMwUENVRDMzQTVQSEd1eVREVXFIbUZHSHI1TjZGc3BOMlhGTUllSjdWbXhTZFJGcTlWRm94M21nT3E?oc=5",
+      "published": "2026-12-21T17:46:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Toffoli homologa acordo que adia reforma tributária em dois meses Agência Brasil",
+      "summary": "Toffoli homologa acordo que adia reforma tributária em dois meses Agência Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -307,6 +377,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "lula-defende-palmeiras-e-cobra-cbf-brasil-n-o-precisa-s-0c20ed14e5d0fe",
+      "category": "Esportes",
+      "title": "Lula defende Palmeiras e cobra CBF: \"Brasil não precisa se humilhar\"; veja - Band",
+      "snippet": "Lula defende Palmeiras e cobra CBF: \"Brasil não precisa se humilhar\"; veja Band",
+      "source": "Band",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2JEZ0haZlZtbldaZlZwTzJZSF9VV0FqM2x6OVl4NzNzVjNDVWNORkRtbGplaGdQTGZRUFFvTDd0OWIzNmFValJqZThqanA2SXhuXzBUMEJMMGt2c0xiREVKN3Y4VnZDNFRUa0VERVBYdVpQc1RlbjhpWjNCU2F5RVpjUzhqVjU2X2dBVEF3SW5OV3VreGN2RGYtX0ZyWG9xenFLODF2QW5IY0g3dFZVU3k0UUQwSW5OZDRNOFBfejhGSFVJdXc?oc=5",
+      "published": "2026-12-20T14:47:23+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Lula defende Palmeiras e cobra CBF: \"Brasil não precisa se humilhar\"; veja Band",
+      "summary": "Lula defende Palmeiras e cobra CBF: \"Brasil não precisa se humilhar\"; veja Band",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "vale-night-na-gravidez-bruna-biancardi-curte-show-de-lu-b24ecfb8e6198e",
       "category": "Entretenimento",
       "title": "‘Vale-night’ na gravidez! Bruna Biancardi curte show de Luan Santana - OFuxico",
@@ -402,6 +486,20 @@
       "tone": "",
       "dek": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico Folha de S.Paulo",
       "summary": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico Folha de S.Paulo",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "aprimorar-a-efic-cia-do-investimento-em-ci-ncia-e-tecno-c096f06a75d87c",
+      "category": "Tecnologia",
+      "title": "Aprimorar a eficácia do investimento em ciência e tecnologia. - Vietnam.vn",
+      "snippet": "Aprimorar a eficácia do investimento em ciência e tecnologia. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kWmZnY3hEN3dvM2hjSEdSazVOWGRLRUdReXpIc0c2bEVfT3R0WDkyUWFVMklUSlpqYkpEeFhOclBYSUkyaUNFUW1xQk8yS3pSemI0d0UwX3M0TXhXbmp3c3FKNmdnbGhySGQwT2Y1SEh1TXc5dVN6RTdtYXRnZw?oc=5",
+      "published": "2026-12-20T01:52:44+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Aprimorar a eficácia do investimento em ciência e tecnologia. Vietnam.vn",
+      "summary": "Aprimorar a eficácia do investimento em ciência e tecnologia. Vietnam.vn",
       "summary_by": "descrição da fonte"
     },
     {
@@ -584,62 +682,6 @@
       "tone": "teal",
       "dek": "Salário de Hulk no Fluminense é diluído para ajudar o clube TV Sim Brasil",
       "summary": "Salário de Hulk no Fluminense é diluído para ajudar o clube TV Sim Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "jogos-hoje-19-12-26-ao-vivo-de-futebol-onde-assistir-e--4b1209b41efee0",
-      "category": "Esportes",
-      "title": "Jogos hoje (19/12/26) ao vivo de futebol: onde assistir e horário - O POVO",
-      "snippet": "Jogos hoje (19/12/26) ao vivo de futebol: onde assistir e horário O POVO",
-      "source": "O POVO",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjNRT0VSZlBhSmRiSXo4TjhFS2Vwdmt3UEl0UGg4cHE5SjYwZXAyVkpqQ1RUQWFFU1ZnUlFiZ3VJa1RBNWJiV0NnblhURFhHZ1JrTGFSR2Uzck5IeWlnbzREc0ItMVBEQ3VSSGNFWGpQUTZUMGJSLXU2QllzbURkRW14RXJLZTQ3aHp4MGFPWE5LNmFpbHdJemM4RnVoYklJWS1LeDFIU3FIVXBINXJlZ19lR3hwd3lXclVuNXpwM1Z1c21pYm5odzhvcE1CRVE?oc=5",
-      "published": "2026-12-19T03:10:00+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Jogos hoje (19/12/26) ao vivo de futebol: onde assistir e horário O POVO",
-      "summary": "Jogos hoje (19/12/26) ao vivo de futebol: onde assistir e horário O POVO",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "aprimorar-a-efici-ncia-na-aloca-o-e-distribui-o-de-recu-7752089f1b2c51",
-      "category": "Tecnologia",
-      "title": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. - Vietnam.vn",
-      "snippet": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR3plV3h6cDNEQnhkRzZDbXc4Qm9JQnZfWWpuNUVNRHZXTEF5WTJseVdzZnNBWlZtUWdaTVZGV2pZMU9QaWh5UGNhTFFUbUtyVHppYVRldG1UZ1VJYjE4b25SM1RUcXdRNmozMFN6dmJXRklQOGRJV0ZNM0NmRG9yTTdrZnF5elZ1WVUzbmd3OVE4TGZPckZJWG91ODlST0R3R0NZaGxBZUU0dzVMWG9VVU9lVUV6UQ?oc=5",
-      "published": "2026-12-19T02:42:50+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary": "Aprimorar a eficiência na alocação e distribuição de recursos para ciência e tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "estudo-in-dito-mostra-que-brasil-tem-500-data-centers-a-fae98b7855c7c1",
-      "category": "Brasil",
-      "title": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste - G1",
-      "snippet": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY3llM2QxTXhKdEJMWTFmZWhNY01VMWdCUUQ2bTJkY1MyeG1tbmtBUnFpR3ZFdm13cF9HeG1IR1M0R05hTEMtcl8tWFJ2TVVPWks3MHZWN0xRWG0wbC1kdnVSc2hiWTFzMF9ZNUkyc2ZMZm5MV2ZGUllpUDhicUhZX3RsYnZQSzVWWG9Fc1JkeTdtNGxJcEFQbms0bVJxV3pNU2tFdzJBS2pzR3RLY2FZb1VnR0hSYXBEUnpfMDY4WDFnaEc5cHpYT1ExeFoyX0R1ZFB0U05ub0Y4V0R0UWpUbNIB7wFBVV95cUxQcEdOTzUyUTdMM3loZzBrNGpGbHM3ek5tVnZ3Y3FSTW0xTmxNYlBsVy11ZjRSZVBicV9BSU83LTdnQkx0RDJEeHliTk1IRU5zcVlfSlBQSEVqaDV4VHpEdEN5YVVnZ2FIQjN2WXROeldXblNMQkc2T0dJalFpUVY1bjQ4TFRmQkZnY0xaMnBQWGROR3ZBRGxpRjhmaVdoSHBXbHJtVUNYdTZKTi1vR1U4SnZlSGEwUlUwbXB5RWJGOVlXWWwtVkpSMFBkclEzcF9XSFZ5WnZTVUpfTFlYUGJpUkp6bmxYRGg1LW5oaHRnMA?oc=5",
-      "published": "2026-12-19T01:16:36+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste G1",
-      "summary": "Estudo inédito mostra que Brasil tem 500 data centers, a maior parte na Região Sudeste G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "pelo-quarto-ano-seguido-brasil-bate-recorde-de-exporta--a5a53138e15b72",
-      "category": "Brasil",
-      "title": "Pelo quarto ano seguido, Brasil bate recorde de exportações de frutas - G1",
-      "snippet": "Pelo quarto ano seguido, Brasil bate recorde de exportações de frutas G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZWt3LUpaOEI2cFB5dVBPNjE3QVBEUnQtcjF6T3FTSUhXd3ZHV2VmN1FKaExaaEVyZjY2S0ZaUm5uMm56X25NYVJGLXFac0ktektVUjEtaW5wYm1IVl9TNU5Jc1dlMS01T2h5SEh5am00UU9NeTJ4UFNuRV84NHF4Tlc0d2oyNk41VXRCRXRCX2RZN2dMZlVMLVQzbTJIUEFqalNWelN2by14eTU5SnVtbkpoNVRzZ2wzamVlbmdObGZxRlE2T1dRUUV30gHYAUFVX3lxTE95RDJrbXlJTmRPMlJfUUxzaF81b19PSkFZaG1aVEpzOGRUNGprVjM1eVpZSGFlNjZWMHdleVVfU3B3Y01QMHRsalJfUF84cWNsNFFhOXRqaTNNdXdLZWVnNjhzcXZLU0hROUpBSWtTcnFFYXhsMmI0X21TRGF3eGg0aU1wX1ZaREJlZFJXLXVkU0g0a1pCMUZfMHVmVXg2TXlNS1lFV0g3VWJ1WDI4Z1NWdkZ1UlQySDctLVMtWDA4TlZTYm1Ea1RqbW5MZ3Nmb05UdTlfT21JNw?oc=5",
-      "published": "2026-12-19T00:39:06+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Pelo quarto ano seguido, Brasil bate recorde de exportações de frutas G1",
-      "summary": "Pelo quarto ano seguido, Brasil bate recorde de exportações de frutas G1",
       "summary_by": "descrição da fonte"
     }
   ],
