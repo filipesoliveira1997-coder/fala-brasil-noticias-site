@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:25:27.445975+00:00",
+  "updated_at": "2026-12-24T08:55:07.183114+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -13,6 +13,34 @@
   ],
   "articles": [
     {
+      "id": "brasil-repudia-declara-es-dos-eua-contra-cuba-ap-s-amea-ca35142bd62ed2",
+      "category": "Brasil",
+      "title": "Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio - UOL Notícias",
+      "snippet": "Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio UOL Notícias",
+      "source": "UOL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRnhZVGtvS2lWMTZOUDlMTFdmNzRpVVAzVktOclZkQUhFOENrZ2pGYmcxbXREalpGbVh2RXMydXB0WHV1RDhXa0NFVzh1eWNOLUh1aTAxai03clhXa1BTdm44MzhVc0l3WUtkMF9Qa3VBdUd2eXZJWmE3VmZWaDROQ3ZqVW9tcnREeXBlelFEZ0RTUl9iaXpPNEhIWGNhS1JQdy1nQm5FTjBpN0dBT25Qd3RaNjBsaVJWMUY3YVJJUWk1ZVJzY1FV?oc=5",
+      "published": "2026-12-23T23:28:46+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio UOL Notícias",
+      "summary": "Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio UOL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "est-tica-e-hist-ria-por-que-tatuagens-se-tornaram-parte-988994bf7e0f8b",
+      "category": "Esportes",
+      "title": "Estética e história: por que tatuagens se tornaram parte da identidade de jogadores de futebol - CNN Brasil",
+      "snippet": "Estética e história: por que tatuagens se tornaram parte da identidade de jogadores de futebol CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSGc3NUdVd19TcGFUY3FzeU15QVJCTTFxVDJpQ1hfRkJBc2p1RzBMUHVFQ0FzclJHTGZZSzRCMEVFVTExVVBPTDhqeHNwUHVsYkFWVjdxS05XN2NnaUlkSDFrV3FxWm1pdWNEZndadUlrSU1rMHlVSTBaT25OdlBoVUEtVU1yUDVlR2t4Z2IyMDJpNHZpYWZRT1BxZ28wWlRLOWZHYzhoY200VFlQWnhTM2o5MHF2U1k5Mjh1SFQ4dlNDejlCYk9zVFdPNjVTXzBOX1gyUWJfZw?oc=5",
+      "published": "2026-12-23T22:46:15+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Estética e história: por que tatuagens se tornaram parte da identidade de jogadores de futebol CNN Brasil",
+      "summary": "Estética e história: por que tatuagens se tornaram parte da identidade de jogadores de futebol CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "guilherme-dias-ingressa-na-lista-dos-melhores-delegados-2948ae0bea1666",
       "category": "Polícia",
       "title": "Guilherme Dias ingressa na Lista dos Melhores Delegados de Polícia do Brasil – Censo 2026 - Portal Nacional dos Delegados",
@@ -24,6 +52,20 @@
       "tone": "red",
       "dek": "Guilherme Dias ingressa na Lista dos Melhores Delegados de Polícia do Brasil – Censo 2026 Portal Nacional dos Delegados",
       "summary": "Guilherme Dias ingressa na Lista dos Melhores Delegados de Polícia do Brasil – Censo 2026 Portal Nacional dos Delegados",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "quem-camilo-santana-um-dos-l-deres-da-virada-de-lula-qu-9d528a2ae8cd94",
+      "category": "Brasil",
+      "title": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo - BBC",
+      "snippet": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5FeHhHYnhibzg5RG1GTVdHcUlsbXprblVCOVFSajhFS19jU2dRaWpmd3FFZGE2ZXVKWFQyUTZ1X3FxU3JXTTc1S2puTUFJdDdwV0pQS01ESzRPZzVBRE1xb1lQUQ?oc=5",
+      "published": "2026-12-23T20:15:25+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo BBC",
+      "summary": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo BBC",
       "summary_by": "descrição da fonte"
     },
     {
@@ -150,6 +192,20 @@
       "tone": "purple",
       "dek": "Cerimônia de Encerramento da Exposição de Ciência, Tecnologia, Inovação e Transformação Digital da Cidade de Can Tho 2026 Vietnam.vn",
       "summary": "Cerimônia de Encerramento da Exposição de Ciência, Tecnologia, Inovação e Transformação Digital da Cidade de Can Tho 2026 Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "opera-o-busca-15-suspeitos-de-planejar-ataques-em-bras--93d60875c67542",
+      "category": "Brasil",
+      "title": "Operação busca 15 suspeitos de planejar ataques em Brasília - Agência Brasil",
+      "snippet": "Operação busca 15 suspeitos de planejar ataques em Brasília Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMk5PX1lqbFdYd29Kd1NTMk1KbHVRRV9vV2VlMmNuLXNFanY2OTZrRlV0bG1tNEQxY01vaHVhalpyQmgtbjRHT2dvdGdtVy02TjZHR2FXX0s0VXBYWHY0c21OOGFJQjRpY1lTMjFvN0R6Qk9DS2xHRGxUS3dNbEJWeHZPd1JwOXctOU96SDl5MUJQQ0paMVdQMmlpTmNwdm1qU29ReDdUMlp5WDNsNlVPSVNsZDg?oc=5",
+      "published": "2026-12-23T12:31:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Operação busca 15 suspeitos de planejar ataques em Brasília Agência Brasil",
+      "summary": "Operação busca 15 suspeitos de planejar ataques em Brasília Agência Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -794,62 +850,6 @@
       "tone": "red",
       "dek": "Cinco crimes que a inteligência artificial ajudou a polícia a desvendar no Brasil em 2026 Blog do Elimar Cortes",
       "summary": "Cinco crimes que a inteligência artificial ajudou a polícia a desvendar no Brasil em 2026 Blog do Elimar Cortes",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "mercado-do-min-rio-de-ferro-dispara-7-35-no-brasil-apon-20e41ef82bddea",
-      "category": "Economia",
-      "title": "Mercado do minério de ferro dispara 7,35% no Brasil, aponta FGV - Cidades e Minerais",
-      "snippet": "Mercado do minério de ferro dispara 7,35% no Brasil, aponta FGV Cidades e Minerais",
-      "source": "Cidades e Minerais",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHFoSjNNMTRSc05tc0Nub2VEVjBvTVktUDJtVWk0TkVrcXRqa1hFcjUyM25sdEZFdjZyZWNVZEQxcGVITUQ5VlVyMEw2ck52ZXZqVDlpcWl5Y2g1VV9ITkZXSVJKZEhSaHN5ejhKaElVSFBjNURoS1NxVWVlTlNFWVltSHFQcEU0R3VKbUljR2diOVQtc2xPMw?oc=5",
-      "published": "2026-12-21T09:06:00+00:00",
-      "image": "",
-      "tone": "gold",
-      "dek": "Mercado do minério de ferro dispara 7,35% no Brasil, aponta FGV Cidades e Minerais",
-      "summary": "Mercado do minério de ferro dispara 7,35% no Brasil, aponta FGV Cidades e Minerais",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "fim-das-bets-j-custou-mais-de-r-1-bi-ao-futebol-brasile-1683d6036a2209",
-      "category": "Esportes",
-      "title": "Fim das bets já custou mais de R$ 1 bi ao futebol brasileiro - TV Sim Brasil",
-      "snippet": "Fim das bets já custou mais de R$ 1 bi ao futebol brasileiro TV Sim Brasil",
-      "source": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEpVUGYzd254OFBPSm5ySFg2dUVVMVl3TjR6SWlibXNjY2N5RkM3aW5YaE1aaWdXZ0NUVjQzNjFLeVBqc0FFeHI0UGZLQzNBOFNBaWJzalV2WWNNN3FwbktzdUk0OVdtZ2N1UGxMZ1g0OWo0QUtZYmZBbWMwRDRlMF85U2JVRHpIZklTNXk4VkdCNXdZakRnbngwdTJxdDNaelpvcThyQmFXdw?oc=5",
-      "published": "2026-12-21T07:46:25+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Fim das bets já custou mais de R$ 1 bi ao futebol brasileiro TV Sim Brasil",
-      "summary": "Fim das bets já custou mais de R$ 1 bi ao futebol brasileiro TV Sim Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "jogo-na-frica-interrompido-por-enxame-de-abelhas-e-joga-9b9a32ad0cb8fd",
-      "category": "Esportes",
-      "title": "Jogo na África é interrompido por enxame de abelhas e jogadores deitam no gramado; assista - CNN Brasil",
-      "snippet": "Jogo na África é interrompido por enxame de abelhas e jogadores deitam no gramado; assista CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTVhCNFd5UHhyTjA2cjMyMGR6YzFtbjhGWGV5TnlqYXhEWGhqclNpNXdYeWxEclFnR3E0VTFfcTlVaEdJNHRnQm8taTc0MkxucHNXUHdIMWNBeVA5Rnh0RVdXR1VtMmtpQ3QyYWFGTnhiYnNTbEd4U1BiN2Zab1FZVFpJV2paa2tWVDM1M3lRVXM0aVhpNjZ5UFFyN0FwN1JoNjlveVB2RS1KdzQ2MmpubS1vNHJvaXgxT0FhOC16dHJoZEUtX2ZiWENLY2N2WUY5S3cybzgwWVRtR2dWUFVYTjRfUWYxOFJLYmptREpzQQ?oc=5",
-      "published": "2026-12-21T07:02:10+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Jogo na África é interrompido por enxame de abelhas e jogadores deitam no gramado; assista CNN Brasil",
-      "summary": "Jogo na África é interrompido por enxame de abelhas e jogadores deitam no gramado; assista CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "tevez-marca-4-gols-e-se-despede-do-futebol-ao-lado-de-m-48de3a45f09228",
-      "category": "Esportes",
-      "title": "Tevez marca 4 gols e se despede do futebol ao lado de Messi - TV Sim Brasil",
-      "snippet": "Tevez marca 4 gols e se despede do futebol ao lado de Messi TV Sim Brasil",
-      "source": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSW8yUDFDSnBhTHN1SWYwX013M2pZYU9sZC1kbDdESnN1VmhHS3UzYlNPM2o0UkUzSVUzWHVpY09XN2huZzR3ZTlMbzNPdWx5MFBRZUtxLVpvSHlkNFZIdFJqOE13dUN2S2VoXzVDcXBiZE1KNk5xUmFxcGo4ME9yRHJiTFc1SXpoWmhMWEw5elFqMlo2R2dGOEVVSlRWT2pGM3Uwcw?oc=5",
-      "published": "2026-12-21T03:31:28+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Tevez marca 4 gols e se despede do futebol ao lado de Messi TV Sim Brasil",
-      "summary": "Tevez marca 4 gols e se despede do futebol ao lado de Messi TV Sim Brasil",
       "summary_by": "descrição da fonte"
     }
   ],
