@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T06:06:30.216044+00:00",
+  "updated_at": "2026-12-25T13:52:42.631810+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -13,6 +13,48 @@
   ],
   "articles": [
     {
+      "id": "al-m-do-futebol-relembre-como-foi-o-ano-de-2026-para-o--7f5e9842129424",
+      "category": "Esportes",
+      "title": "Além do futebol: relembre como foi o ano de 2026 para o esporte brasileiro - CNN Brasil",
+      "snippet": "Além do futebol: relembre como foi o ano de 2026 para o esporte brasileiro CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONnRkS3BoMXprVFo4elhXNWs3SVZUcGZwbmlZTzY4VDQ3MUMwRDdJVXd1Sk93SWl5U0tPbmNKQldYeUEtdU1BVUhUMzE0U0FXTE15V0xFY1puX1IwVlRpaW43c3VsMGxuU1NKXzFyM0lJMllybHpHVHlzOVFwZVlMWjF4VUpWMF95ZjkxQk1FTm5XVExVWGdheHJ1YWUyMVBzV2p5LXU0WWZGS2N3UVJMUmxn?oc=5",
+      "published": "2026-12-25T07:00:10+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Além do futebol: relembre como foi o ano de 2026 para o esporte brasileiro CNN Brasil",
+      "summary": "Além do futebol: relembre como foi o ano de 2026 para o esporte brasileiro CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das--0c2296fc1ae48a",
+      "category": "Brasil",
+      "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets - Agência Brasil",
+      "snippet": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5",
+      "published": "2026-12-25T00:25:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
+      "summary": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "ondas-de-calor-s-o-desastres-silenciosos-alerta-pesquis-4d3bbc2ac02b1c",
+      "category": "Brasil",
+      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora - Agência Brasil",
+      "snippet": "Ondas de calor são desastres silenciosos, alerta pesquisadora Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlN6T3RhTVkwLW95TUFmVWhpZy1WQUR4SDlHcHhzQ2xBOVhEZU1pUjZqQTJKVVF0bXJhRFpHVUxULThtNHg5X2oxTXBrRG4xVW5QanhBZGFvRGNYQnJVb0s4QTRLYjg5NTJpNWhmdUNKVFZzaUxIdGxVUk5OZFJqRHZ2YlZ3VzRScURIdjFCaWg5dXNhOUpZQTA4ZDBEX21OWC1pYy1fZUlTbG9uS2JNNHk4cVF5TUxkdXl1SGZCVkk?oc=5",
+      "published": "2026-12-24T19:16:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Ondas de calor são desastres silenciosos, alerta pesquisadora Agência Brasil",
+      "summary": "Ondas de calor são desastres silenciosos, alerta pesquisadora Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "nova-variante-da-covid-19-se-espalha-por-todo-o-brasil--7343dd33134179",
       "category": "Brasil",
       "title": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz - G1",
@@ -24,6 +66,20 @@
       "tone": "",
       "dek": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz G1",
       "summary": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "supercomputadores-ampliam-capacidade-do-brasil-de-trans-cc259b762bf01b",
+      "category": "Tecnologia",
+      "title": "Supercomputadores ampliam capacidade do Brasil de transformar dados em soluções - Governo Federal",
+      "snippet": "Supercomputadores ampliam capacidade do Brasil de transformar dados em soluções Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPakt6SE5wa0JyaERoNnNZR1dXdTlCN2RZUFU4YUpURm51WGt3amFiVnBJbW81cm15M0d0UGdublhnS1czTjQ5aWZ3RW1kUV8xZG4tclM0QVIwRmMxcTYyODNnNE55blgxQ3VDOGZWTnZXblJxekxYazdqQ043dkxKWktmTTZTQTdkNlVQUThTcHEtbXhQRndISjM1NENsZUpZelJwTTZwX0ZSSktZMDh3NmlXa09NV09Fbko3WWs3d2ZQam1hSElSd1ZVajB0QUV0ZmVmS2RLV3hhMDA?oc=5",
+      "published": "2026-12-24T17:49:51+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Supercomputadores ampliam capacidade do Brasil de transformar dados em soluções Governo Federal",
+      "summary": "Supercomputadores ampliam capacidade do Brasil de transformar dados em soluções Governo Federal",
       "summary_by": "descrição da fonte"
     },
     {
@@ -167,6 +223,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "onda-de-calor-marca-natal-no-brasil-e-temperaturas-pode-94b2eccaadf3da",
+      "category": "Brasil",
+      "title": "Onda de calor marca Natal no Brasil, e temperaturas podem chegar a 40°C no Rio - ICL Notícias",
+      "snippet": "Onda de calor marca Natal no Brasil, e temperaturas podem chegar a 40°C no Rio ICL Notícias",
+      "source": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRYXY5Zm55ZE1QeVhYcmVTdTk1VDc4NllWbm5NN1hYNkFXOW9VQnVZdGJuME1NQ2ZxY1ItdjR4elNfSTZlY1UzRTFKczBNY29JLTUyNXNYQ2M3b1ZUdzI4ajJ1d0MtMk9BV1ZhTjhWVHA?oc=5",
+      "published": "2026-12-24T12:39:22+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Onda de calor marca Natal no Brasil, e temperaturas podem chegar a 40°C no Rio ICL Notícias",
+      "summary": "Onda de calor marca Natal no Brasil, e temperaturas podem chegar a 40°C no Rio ICL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "brasil-repudia-declara-es-dos-eua-contra-cuba-ap-s-amea-ca35142bd62ed2",
       "category": "Brasil",
       "title": "Brasil repudia declarações dos EUA contra Cuba após ameaças de Trump e Rubio - UOL Notícias",
@@ -304,6 +374,20 @@
       "tone": "teal",
       "dek": "Santos é condenado por fair-play e tem 10 dias para pagar dívidas CNN Brasil",
       "summary": "Santos é condenado por fair-play e tem 10 dias para pagar dívidas CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "calor-o-que-brasil-pode-aprender-com-t-cnica-chinesa-an-986de3b32c82f9",
+      "category": "Brasil",
+      "title": "Calor: o que Brasil pode aprender com técnica chinesa ancestral que substitui o ar-condicionado - BBC",
+      "snippet": "Calor: o que Brasil pode aprender com técnica chinesa ancestral que substitui o ar-condicionado BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1TX0NoZVV6TmNXZjJ4REN0b0xsb2w1X2x3RE5FWTlTMW43RVBNamFCSVFzbGNWUUtKM0U4aGVrLTlCRTRKakFwMEpSbHhKTWZLcnplUm96cnJ3bmppWTV6VUY1VdIBaEFVX3lxTFBvbllHQzBNcS1lbDN6UVdyNTVGbEhTYzYtWlF6TUZuaGRWaHp2WmJ6MEJtbUptVU83c1ExS19qZTV4OTF6VHRteGRkZWhDSWJPM1RWdFhWTmxRWWlScUxEa19sLUgzQkhG?oc=5",
+      "published": "2026-12-23T18:57:54+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Calor: o que Brasil pode aprender com técnica chinesa ancestral que substitui o ar-condicionado BBC",
+      "summary": "Calor: o que Brasil pode aprender com técnica chinesa ancestral que substitui o ar-condicionado BBC",
       "summary_by": "descrição da fonte"
     },
     {
@@ -752,104 +836,6 @@
       "tone": "purple",
       "dek": "Pbia: Inteligência artificial verde-amarela para um Brasil soberano — Ministério da Ciência, Tecnologia e Inovação www.gov.br",
       "summary": "Pbia: Inteligência artificial verde-amarela para um Brasil soberano — Ministério da Ciência, Tecnologia e Inovação www.gov.br",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "leapmotor-b05-tudo-o-que-sabemos-sobre-o-hatch-el-trico-cc1c11cb79fee3",
-      "category": "Brasil",
-      "title": "Leapmotor B05: tudo o que sabemos sobre o hatch elétrico que pode chegar ao Brasil em 2027 - InsideEVs Brasil",
-      "snippet": "Leapmotor B05: tudo o que sabemos sobre o hatch elétrico que pode chegar ao Brasil em 2027 InsideEVs Brasil",
-      "source": "InsideEVs Brasil",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aR1lfZ2xTemtMVVNKRTAtV2JOc0tSeUkzT3JWb1d4REUwS3h1aUNrMHE5RDlNbTdzVV9TdGhMS2VsSVFKSFpuN29IT0k2UDluTDFmRmxoZlkzcjAyT3A5MFJieDE4cUN4X0dVRTd6YllGMnhnRnByUUE3aGpxUQ?oc=5",
-      "published": "2026-12-22T12:55:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Leapmotor B05: tudo o que sabemos sobre o hatch elétrico que pode chegar ao Brasil em 2027 InsideEVs Brasil",
-      "summary": "Leapmotor B05: tudo o que sabemos sobre o hatch elétrico que pode chegar ao Brasil em 2027 InsideEVs Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "ranking-revela-top-10-camisas-de-futebol-mais-vendidas--2e8fd28a4f9d35",
-      "category": "Esportes",
-      "title": "Ranking revela top 10 camisas de futebol mais vendidas em 2026; veja modelos - CNN Brasil",
-      "snippet": "Ranking revela top 10 camisas de futebol mais vendidas em 2026; veja modelos CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXBROVRUUzJmVG9zVXotbmgzOF9HUjVzejF3ZjVqTVUwQ0NDbl9ha2VDM296NWZQN0d2STJ4ODV3OUNkOEhLdTNVVmZETW9NdWU5SXRnRHpfTWF2MHNGZWt1TUo3ZVRPdXpaNGlwbWdrZTRGaXA2RTY1WHRIY1oxT2tfSW8tRGplZmFWR3V1NWllcTk5cm5fdmtrZ19xSFNHa1JtMllXb1RVTmxPRkpqck1BYnNseDJHWkdtTU5Scw?oc=5",
-      "published": "2026-12-22T12:44:13+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Ranking revela top 10 camisas de futebol mais vendidas em 2026; veja modelos CNN Brasil",
-      "summary": "Ranking revela top 10 camisas de futebol mais vendidas em 2026; veja modelos CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "lazio-x-inter-de-mil-o-hor-rio-e-onde-assistir-supercop-36d93978841d68",
-      "category": "Esportes",
-      "title": "Lazio x Inter de Milão: horário e onde assistir à Supercopa da Itália - CNN Brasil",
-      "snippet": "Lazio x Inter de Milão: horário e onde assistir à Supercopa da Itália CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNS2JhZjF3UktSX1Z4N2p4N2VvSFRyUW00RHptRnJrUDdGM1htMVRMdUFsS08yVjhSUW81OTdrcTlybl8wTktJV25jMUNWREVQU25vNDdVWDNvMkpTWERKWGU2SG5jX1IwTWF5amJFOUlxVmJGX1F0cngwYVpueFJ6MFEyM1ViYXIzZ3JDS2ctcDJpNVB5S3k4NnJTcGw0Q3JwWUJOZnB3ekdWUXUyVzA2QXJETi0wYWVFSFJvaDdraWpjYkVYX2JSVFZvX3F3UU5pSWo5YzdUMkxMUWY3b0d2bnZiNVo0OUY5eWc?oc=5",
-      "published": "2026-12-22T12:08:53+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Lazio x Inter de Milão: horário e onde assistir à Supercopa da Itália CNN Brasil",
-      "summary": "Lazio x Inter de Milão: horário e onde assistir à Supercopa da Itália CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "vinh-long-fortalecimento-da-coordena-o-intersetorial-no-1d2a29886ed6a6",
-      "category": "Tecnologia",
-      "title": "Vinh Long: Fortalecimento da coordenação intersetorial no desenvolvimento da ciência, tecnologia, inovação e transformação digital. - Vietnam.vn",
-      "snippet": "Vinh Long: Fortalecimento da coordenação intersetorial no desenvolvimento da ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQS1BoTWRUckl1aXdRNk1xZHhkWjM4SEtNLUZWT090YWVzVmx1RDM4Z0diT0U4b2N4Z3N3Q3JITTM0azBMWnlSUXl1ZWJnUHBoNmM1eW44M2lqeVdwNnNYTGJHcUtXcDNOdWV1OS1qMkR6SWM3TVYtMzRVYkRnOWtCblJxOENCbHA1aUhiRmV0bksxUm93T05LdjhlNDRNN1Y0dGFmZVNsTjhzWjBHYkV2cmxNRmdMSFBBZ1A2YVFSRFhsSFJCa1J1WFh0S0pRQ3FsVlE?oc=5",
-      "published": "2026-12-22T11:52:11+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Vinh Long: Fortalecimento da coordenação intersetorial no desenvolvimento da ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary": "Vinh Long: Fortalecimento da coordenação intersetorial no desenvolvimento da ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "tecnologia-em-a-o-desvendando-o-futuro-conectando-ci-nc-066dd6f9397fee",
-      "category": "Tecnologia",
-      "title": "\"Tecnologia em ação - Desvendando o futuro\": Conectando ciência e tecnologia, inovação da sala de aula ao mercado. - Vietnam.vn",
-      "snippet": "\"Tecnologia em ação - Desvendando o futuro\": Conectando ciência e tecnologia, inovação da sala de aula ao mercado. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNm40eDVCX0ZIMl80Y1h5VW5sRTRyNlVWdjRjUlN6MGdNYnBGdFExV0NETlZnLXlEU3k1RFpZWDVqaC1IWVN6R2tELVR0NXpESG5PNHZscGxHUVNHR0k5b2k2Z2g0OFhidlZnYnlrc0JaSU0ydVM5S2xMbEJ2aV8zT0VZYVlSUDhXMWVqT0Q3anJiMjFDV3dhYjNHVUF4MGc5Y1ltRGUzczJCeG1EUWRaYlpFNFo0TDMwNUFjbnVhZzQ2WkgtSVE?oc=5",
-      "published": "2026-12-22T11:12:32+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "\"Tecnologia em ação - Desvendando o futuro\": Conectando ciência e tecnologia, inovação da sala de aula ao mercado. Vietnam.vn",
-      "summary": "\"Tecnologia em ação - Desvendando o futuro\": Conectando ciência e tecnologia, inovação da sala de aula ao mercado. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "a-cidade-de-can-tho-organiza-a-semana-da-ci-ncia-tecnol-5f5c84c129118d",
-      "category": "Tecnologia",
-      "title": "A cidade de Can Tho organiza a Semana da Ciência, Tecnologia, Inovação e Transformação Digital de 2026. - Vietnam.vn",
-      "snippet": "A cidade de Can Tho organiza a Semana da Ciência, Tecnologia, Inovação e Transformação Digital de 2026. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQjBNNEowaE5RSkxZeEI4MlluSFpHa1FRd2dVdkRXLXlDb0xWemdOdVBETTJ1a3o4cWpSdGgtblhqWm9OS29DUXVOSmpSTzFCanJWR1k5RUlMQUJhY1NEc1dwRWZ6TVdYZTROOVdPbTZtellsemt3bEFLazJUcEJYOW1fb3BvdGVLMDZ4QzNWZW5RUjlRcG9JbldkcVFvUF9MeTNuZ2tCRTJqM0tDQjBDRUd2RDI?oc=5",
-      "published": "2026-12-22T08:47:05+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "A cidade de Can Tho organiza a Semana da Ciência, Tecnologia, Inovação e Transformação Digital de 2026. Vietnam.vn",
-      "summary": "A cidade de Can Tho organiza a Semana da Ciência, Tecnologia, Inovação e Transformação Digital de 2026. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "por-que-brasil-entrou-na-mira-dos-eua-por-importa-o-de--3dacb2eb4526cd",
-      "category": "Brasil",
-      "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia - BBC",
-      "snippet": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKb1JHVFpQN3JacFZpUGF2Q19WZEZTcGp2MWRfVkMwSlRBR21felF6UHQtd2dKc3ZyYXVySTNnUkxsSlhUQk1XR1dxc2NGZjFaZHJhU3czX3Y0bGVZcEIyc1Rpd9IBaEFVX3lxTE5mMncwa0RxM0xTN1VsXzlqT0VtX3M2QnU2MTJLZ1g4dUhnUTRSSURWaTE4aHkxVXVtWWtIOVQ1Rm04U2xsdzVYMGF3SHdGT3FWc2FaWEZWWTEzR2VuSXBmZHU0dTZqMW50?oc=5",
-      "published": "2026-12-22T08:16:25+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia BBC",
-      "summary": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia BBC",
       "summary_by": "descrição da fonte"
     }
   ],
