@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:57:21.654789+00:00",
+  "updated_at": "2026-12-26T13:10:40.615368+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,20 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "flamengo-o-clube-mais-valioso-do-brasil-mostra-ranking--26c28acb77be6b",
+      "category": "Esportes",
+      "title": "Flamengo é o clube mais valioso do Brasil, mostra ranking - TV Sim Brasil",
+      "snippet": "Flamengo é o clube mais valioso do Brasil, mostra ranking TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmVsZzllbDFVd0tEdXYzQ3BfY0I1YmNqbElKejM5Y21HZmNhdEpWWUEzSmM3ZGliRHVMS3NJdl96dVc0dE1Cclc4bUg3alRBYTRPRHJzM1VmSVgteXhRQjQwX3paQVRSVDhVZTg4cUVKTm1vS0tkTU1KVk11WEpaWV9HZHFIeVFnSVpUUFJOQ3FXWEM3X08wUnB5TnA0cGRXUnA3eDF5Zw?oc=5",
+      "published": "2026-12-26T09:04:43+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Flamengo é o clube mais valioso do Brasil, mostra ranking TV Sim Brasil",
+      "summary": "Flamengo é o clube mais valioso do Brasil, mostra ranking TV Sim Brasil",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "dak-lak-fazendo-da-ci-ncia-da-tecnologia-e-da-transform-9d02076518385d",
       "category": "Tecnologia",
@@ -125,6 +139,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "fiocruz-variante-da-covid-se-espalha-e-j-predomina-no-b-d194945580d92c",
+      "category": "Brasil",
+      "title": "Fiocruz: variante da Covid se espalha e já predomina no Brasil - Notícias ao Minuto Brasil",
+      "snippet": "Fiocruz: variante da Covid se espalha e já predomina no Brasil Notícias ao Minuto Brasil",
+      "source": "Notícias ao Minuto Brasil",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUlfc2FSaUtuVlM5SGZ2TldmbDYwWFF5ZFcxMEJZQTZ1N2tuUFYyYUc4bEd3OGtlaUY1dVNDeW41MXZmR0Nta3c5OGo1VkpRRHBqLUlaXzdCSUt3dEtfQW42Y2Nuc0RROWNnVjFuOWNQVDdOSHRIcnEtbVhBQ21oVlNvVTFORklkeGYwYU12RmIwbnNHNWJSLTVFSjZCVUdjODI1Zjl4VUl1RkExQWJzdVBB?oc=5",
+      "published": "2026-12-25T10:10:04+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Fiocruz: variante da Covid se espalha e já predomina no Brasil Notícias ao Minuto Brasil",
+      "summary": "Fiocruz: variante da Covid se espalha e já predomina no Brasil Notícias ao Minuto Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "palmeiras-vai-na-contram-o-de-rivais-brasileiros-e-inve-60d86de9af4579",
       "category": "Esportes",
       "title": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações - CNN Brasil",
@@ -164,6 +192,20 @@
       "tone": "",
       "dek": "Feriado terá onda de calor em todo o Brasil, com 16 estados em alerta vermelho R7",
       "summary": "Feriado terá onda de calor em todo o Brasil, com 16 estados em alerta vermelho R7",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "ciclo-de-melhora-da-renda-e-queda-da-pobreza-d-sinais-d-b72057a5b9c83b",
+      "category": "Brasil",
+      "title": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 - Folha de S.Paulo",
+      "snippet": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 Folha de S.Paulo",
+      "source": "Folha de S.Paulo",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN3dQRmZ0bXVfTFVhb09qR0duUDBDX0FpUUlZREdQVEY5ZzM2amI3MFZZeC1iWm5ldG9qOVBxM3luNU9qVEY2TjMzOVFPUU9sUWFOcGE3eldCU1JXRzVDUkFuTzdrYm5FV0RWd0otcjhSTVFTaW5PZ3p5V1FkNHB1TWlqd1p2MFFsOWQxZVp3VzJudHF5T2VESmd6N3poWmNBYXQwNjhuMVk3Y0FmcHduWW11TUFCbFBzUEU2V25GYzBJMy1nSDJUVldOMVJJVTd6UjU5b29CQ0UxVjV1Y3c?oc=5",
+      "published": "2026-12-25T02:00:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 Folha de S.Paulo",
+      "summary": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 Folha de S.Paulo",
       "summary_by": "descrição da fonte"
     },
     {
@@ -545,6 +587,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "pesquisadora-do-instituto-mamirau-recebe-pr-mio-latino--2fbc0177d726b8",
+      "category": "Tecnologia",
+      "title": "Pesquisadora do Instituto Mamirauá recebe prêmio latino-americano de primatologia - Governo Federal",
+      "snippet": "Pesquisadora do Instituto Mamirauá recebe prêmio latino-americano de primatologia Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOTNjSHVPSVhSRDhEb2hiM053VkZ2MGFSNkJiQUVBaEQ4UktKSkd1SXRONmZjMENYLTgtSk5VSjlHVkVDWU11ZmxQZnRnNVhiSWFCd1FGZnVVM194QVM5clFqbnNtX01Ycno1ZUlIUGhkMUJTMWczcGxtTlFXdWpTU1oyanVOTWx4YVF5ajJNcS1qUkw5SHppQjhsLUtaaTZ3b3BPb1EtUkJ0eVRSVUtDZGZfc3ZEdlJZbXJ0bHdMZ1dCUlRVQ0lxZ1VuUC16cWRNX3J6LWUwdzQ3UFAzMHc?oc=5",
+      "published": "2026-12-23T17:10:38+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Pesquisadora do Instituto Mamirauá recebe prêmio latino-americano de primatologia Governo Federal",
+      "summary": "Pesquisadora do Instituto Mamirauá recebe prêmio latino-americano de primatologia Governo Federal",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "nota-imprensa-planalto-www-gov-br-a821f57ceece6f",
       "category": "Brasil",
       "title": "Nota à Imprensa — Planalto - www.gov.br",
@@ -641,119 +697,9 @@
       "dek": "Cerimônia de Encerramento da Exposição de Ciência, Tecnologia, Inovação e Transformação Digital da Cidade de Can Tho 2026 Vietnam.vn",
       "summary": "Cerimônia de Encerramento da Exposição de Ciência, Tecnologia, Inovação e Transformação Digital da Cidade de Can Tho 2026 Vietnam.vn",
       "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "opera-o-busca-15-suspeitos-de-planejar-ataques-em-bras--93d60875c67542",
-      "category": "Brasil",
-      "title": "Operação busca 15 suspeitos de planejar ataques em Brasília - Agência Brasil",
-      "snippet": "Operação busca 15 suspeitos de planejar ataques em Brasília Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMk5PX1lqbFdYd29Kd1NTMk1KbHVRRV9vV2VlMmNuLXNFanY2OTZrRlV0bG1tNEQxY01vaHVhalpyQmgtbjRHT2dvdGdtVy02TjZHR2FXX0s0VXBYWHY0c21OOGFJQjRpY1lTMjFvN0R6Qk9DS2xHRGxUS3dNbEJWeHZPd1JwOXctOU96SDl5MUJQQ0paMVdQMmlpTmNwdm1qU29ReDdUMlp5WDNsNlVPSVNsZDg?oc=5",
-      "published": "2026-12-23T12:31:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Operação busca 15 suspeitos de planejar ataques em Brasília Agência Brasil",
-      "summary": "Operação busca 15 suspeitos de planejar ataques em Brasília Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-aceita-embaixador-de-trump-e-eua-retiram-san-es--5864ec76b71c98",
-      "category": "Brasil",
-      "title": "Brasil aceita embaixador de Trump e EUA retiram sanções - ICL Notícias",
-      "snippet": "Brasil aceita embaixador de Trump e EUA retiram sanções ICL Notícias",
-      "source": "ICL Notícias",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBcU9Xd3ZRbVFLRHpQaF81cExWS19BLTJFcUtackJGNTRLcVRpVE1fRS1uamtUaGlmZGp1TjVHNFIya2tvQWJCN1ItdFBzU21ONWt2by1UbUtyelh1R1cwa2JBYi1WbmF3NGx3NEZQRQ?oc=5",
-      "published": "2026-12-23T12:25:22+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil aceita embaixador de Trump e EUA retiram sanções ICL Notícias",
-      "summary": "Brasil aceita embaixador de Trump e EUA retiram sanções ICL Notícias",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "pol-cia-encontra-explosivos-com-investigado-por-atos-ex-34a1ec3a3adbd6",
-      "category": "Polícia",
-      "title": "Polícia encontra explosivos com investigado por atos extremistas antes da posse de Lula | Blogs - CNN Brasil",
-      "snippet": "Polícia encontra explosivos com investigado por atos extremistas antes da posse de Lula | Blogs CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEtwME1NMWxHd3A4YjhUWnB6by1wSUUwTkFwOXlNLUhXLVBwdlNJVEppTUx3bVQ4REpycERtZGNOTlExOGQtWlNBam1PeUxCdmg3MUhfeHZfeTZuREdtdC1TOXZoaFBfMk1mVDUyZGU0YTk4cVJJUEhobnRGbVlPeFZGY2Z6SWQ1Yktqam9RSzVuLVVCRjA2QTZWcDZJbmJfVEt3dUdkRUZqWjZZbld0TkhJOW11T2xoU2M3VDZnWi1BRXh1VnJFRVZJTmt5a0FPSjVMUG9sbFlULWNlVFE?oc=5",
-      "published": "2026-12-23T11:24:28+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "Polícia encontra explosivos com investigado por atos extremistas antes da posse de Lula | Blogs CNN Brasil",
-      "summary": "Polícia encontra explosivos com investigado por atos extremistas antes da posse de Lula | Blogs CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-supera-3-milh-es-de-ve-culos-emplacados-pela-1-v-434e951361c4c9",
-      "category": "Brasil",
-      "title": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa - G1",
-      "snippet": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONkpZRjBZWUd1Rk5yV3M5N2VRS0h4dl9Md29UVDktLTlUN1l4U29yUC1ud3VXQ2dDbDJibXRncU51R0ZqMjF3Z1AzSHVodXc5M0ktU29OWlM3TXNWRS1LY2pQQXBZa2pNYVhwNncyaG5EWEZPbDZORWtFN3FUc1paWEhNdFE0NFI2aEpCMzVBYmx3d251ZHNZbVl3MU83NkRURHZ6WUlWbGp1T2tJ0gG7AUFVX3lxTE4zdVU3Mll0OTNkZExYM1drVFhTcmUtX3pzNnF1SGJuTENVT1hlbnhhR3Rwbnhhb3M2YTJRdXhiR21pVTlsLVJrVm53MGo2UDVfUl9wN3BPV0djVWFmek45azBTMjBjdFcyZ1QzV1NDUngwc1Z6dVY3VGs0NUFoQ1BoSnhhb3Q5bUNJNGtaUFIyMTR6ZDhIejJWbmptbFpEYU1qMC1EUjRqUV9QVFZJa2dEMG5aMFEzaXYtN3M?oc=5",
-      "published": "2026-12-23T10:56:46+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa G1",
-      "summary": "Brasil supera 3 milhões de veículos emplacados pela 1ª vez em 12 anos; diz pesquisa G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-vai-aumentar-licen-a-paternidade-mas-segue-longe-de77947b986b2a",
-      "category": "Brasil",
-      "title": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres - BBC",
-      "snippet": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tdkZHRXM3cDJUejBjcmdxZjY3ZXlic1pkWk9CamVFS0kySl92bUp3NHEzc0ZyM1N4M0VuVk53MWNPNkwzeTUtTmFOMUZjMjVVSHNHbFNDOVJwYUpWVHRnXzBCRdIBaEFVX3lxTFBsdWlveExCY0FxYVdLTVJnUEdHNVBnMmR2MlZQR29mMUhINTQwZGhBUGd6M0tpUEJnclNkVTJQaGdkakhDd2wxT1V0V3VIUTFIVE50MmJDVm1Zb2cweVdYMmFyRU9EY0JZ?oc=5",
-      "published": "2026-12-23T08:35:16+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres BBC",
-      "summary": "Brasil vai aumentar licença-paternidade, mas segue longe de países com igualdade entre homens e mulheres BBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "com-richarlison-na-mira-futebol-turco-mant-m-apetite-mi-c8fbbb894b39d2",
-      "category": "Esportes",
-      "title": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica - CNN Brasil",
-      "snippet": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNR09faWFBeE5rVG91bW5HT0Nhb01aaXRBdzRtREtqd250M09lSTBPSmlwMjlqa3BUX1ppUzFZQlBUVDBMVDVQcERyTGV0ZFhvOWRWY2tCdkxsamlrU0h3alJZaENOWHduTEo2UDk3WXBaYktqUlpkSGxwZVJNN0RqbjNaOE1rY1JLX2RpRXQyQTFicHk2RlpWM2NUaTlZa05jOU11OW1CU1NKQVZYcUJSYWhvaElFb2VjazlqVTd6cm1kRHRzWG40Q2l3OHdkb3VoTEI5N2NSUHY0RTdFREtuenoyekFPbTI1S2c?oc=5",
-      "published": "2026-12-23T07:00:25+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica CNN Brasil",
-      "summary": "Com Richarlison na mira, futebol turco mantém apetite milionário após janela histórica CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "eliminar-os-entraves-e-promover-o-desenvolvimento-da-ci-7dd30a76b034a7",
-      "category": "Tecnologia",
-      "title": "Eliminar os entraves e promover o desenvolvimento da ciência, tecnologia, inovação e transformação digital em Dak Lak. - Vietnam.vn",
-      "snippet": "Eliminar os entraves e promover o desenvolvimento da ciência, tecnologia, inovação e transformação digital em Dak Lak. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzNJLXVRSEY3TDdOR0Y1MXpZX2RNdllkYmVKbmNBVkc5T0xSemZ5UENmWngteW1fdjkyaTRTZF9idndPVFVOanJCN3Q3QlRQWXBsT0d6M002NVRGYTNaV21fNEtScWxCRC12TlRvc0p4UHBBVmV4ZTRPNURZNV9zMXA1ZHV5QTFjeld4c212Y2RkY0lzcFFLR1NxWG9ldDZLREtzd29UZFlMaEJ0M0c3MmIzcGRVOUZfRWZvS1pwWjVHZlExdjJRREVCVEItUQ?oc=5",
-      "published": "2026-12-23T06:54:17+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Eliminar os entraves e promover o desenvolvimento da ciência, tecnologia, inovação e transformação digital em Dak Lak. Vietnam.vn",
-      "summary": "Eliminar os entraves e promover o desenvolvimento da ciência, tecnologia, inovação e transformação digital em Dak Lak. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "com-olho-em-richarlison-futebol-turco-bate-recorde-de-g-e568a388d8624a",
-      "category": "Esportes",
-      "title": "Com olho em Richarlison, futebol turco bate recorde de gastos - TV Sim Brasil",
-      "snippet": "Com olho em Richarlison, futebol turco bate recorde de gastos TV Sim Brasil",
-      "source": "TV Sim Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOemdsZ1hiTVItYXRLRUh0MmxiaWkwdkV2WFVBb3Z4bUl2TU54eHpRd0Vsb3JfVHROQXpQc2Z5aGNuWERxN256c0tiY3NTcWMybnQzZHVwNkw5eFdLb2YyUFdmWUJ6YjBkTW1WT0dSLW1XVXZxbEZlV01EVU1rcWxTZU5NcnlTSnpLRnBjS1J5eHVpbFFwMjVNRXg0SXBvY2lTVzVPYk9QOHM1WUE?oc=5",
-      "published": "2026-12-23T06:15:33+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Com olho em Richarlison, futebol turco bate recorde de gastos TV Sim Brasil",
-      "summary": "Com olho em Richarlison, futebol turco bate recorde de gastos TV Sim Brasil",
-      "summary_by": "descrição da fonte"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Economia: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=economia+Brasil+neg%C3%B3cios+mercado&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+  ]
 }
