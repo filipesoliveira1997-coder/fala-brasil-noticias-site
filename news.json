@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T19:52:06.748621+00:00",
+  "updated_at": "2026-12-26T00:02:21.210877+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -24,6 +24,20 @@
       "tone": "",
       "dek": "Síndrome Respiratória Aguda Grave mantém aumento no país Agência Brasil",
       "summary": "Síndrome Respiratória Aguda Grave mantém aumento no país Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "atl-tico-pi-vira-saf-e-felipe-machado-assume-o-futebol--78c383f9a8f88a",
+      "category": "Esportes",
+      "title": "Atlético-PI vira SAF e Felipe Machado assume o futebol do clube - TV Sim Brasil",
+      "snippet": "Atlético-PI vira SAF e Felipe Machado assume o futebol do clube TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeDctYjdtSGRzd1ZFbmhhOVBGaVNjckVfZnVORFNLZ01CQk8ybU4zcXNZby1fNGd6aHRWYTJqSjJpQTItSHY1LVRHLWszalptVUN6aGhWT0pST1MzNHRieW5NUlBSUDc0Wnc2Y3QxLUJMcUVBVjduU3dIelV6dTZkY1pnTFhLZXVTTlplMEh4VkpXc296cnlDXy1FMTZqOXZfVkZYYWxHU2FqSzFuY01JTzZITDdOd192?oc=5",
+      "published": "2026-12-25T14:13:46+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Atlético-PI vira SAF e Felipe Machado assume o futebol do clube TV Sim Brasil",
+      "summary": "Atlético-PI vira SAF e Felipe Machado assume o futebol do clube TV Sim Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -711,21 +725,10 @@
       "dek": "Brasil e EUA anunciam acordo para resolver impasse diplomático em torno dos embaixadores dos dois países G1",
       "summary": "Brasil e EUA anunciam acordo para resolver impasse diplomático em torno dos embaixadores dos dois países G1",
       "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "estudo-identifica-desafios-e-oportunidades-para-a-ind-s-48b3fe1e9b8875",
-      "category": "Tecnologia",
-      "title": "Estudo identifica desafios e oportunidades para a indústria nacional da saúde - www.gov.br",
-      "snippet": "Estudo identifica desafios e oportunidades para a indústria nacional da saúde www.gov.br",
-      "source": "www.gov.br",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUEJKME9IX1ZwNlNhenp3R01UU3dOSVlPd0dxbndhTkh1eENaNU1ha2FhRW94MWFHc1BUUnd2aUh2SDNnWkZMRmUwaDdWRGNRdHBDRUxucllXZU1VS00wUVBHUFFYeUxXeEtEUGFZYWJLRlB6aDlCMUtDdktrcEVGTzhSSTBWYXNHajNZb1hjNlRBcXVsWENyQTdET3pDVXZsZFhjSnFRVWFIT1NqUUFhbFNqQnFETG1CY2tIXzZMaVUwYWdmSTdIRmZvQ21idkRpYzEyM3lNTVc?oc=5",
-      "published": "2026-12-22T19:57:00+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Estudo identifica desafios e oportunidades para a indústria nacional da saúde www.gov.br",
-      "summary": "Estudo identifica desafios e oportunidades para a indústria nacional da saúde www.gov.br",
-      "summary_by": "descrição da fonte"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Brasil: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Brasil+not%C3%ADcias&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+    "Entretenimento: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=entretenimento+cultura+m%C3%BAsica+cinema+Brasil&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+  ]
 }
