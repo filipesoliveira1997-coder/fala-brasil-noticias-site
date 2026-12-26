@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:02:21.210877+00:00",
+  "updated_at": "2026-12-26T05:57:21.654789+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -13,6 +13,48 @@
   ],
   "articles": [
     {
+      "id": "dak-lak-fazendo-da-ci-ncia-da-tecnologia-e-da-transform-9d02076518385d",
+      "category": "Tecnologia",
+      "title": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. - Vietnam.vn",
+      "snippet": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOb0swZWlyZG5fVGVUR0FXSlBGZ0owVVBQOWlLMk9kMzBUTXNNTDdsQUtvTmpZQVZKZm9WdzZfQWcxazVoSk5KN0doWGZpQXNiTEJZOXlhMFBqWlh0ZTRXOHZ6UnNaekJBaHgwSFh1UTYwRGZpOXJQbmVfTFQxX3JHMG1JdjZYZHFVQXhEa1lWaTh0RUVUb3dKZmhUOU1EMlFRYzltS1drbw?oc=5",
+      "published": "2026-12-26T04:01:43+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. Vietnam.vn",
+      "summary": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "flamengo-o-clube-mais-valioso-do-brasil-em-2026-veja-ra-327ca5bdc7de88",
+      "category": "Esportes",
+      "title": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking - Jovem Pan",
+      "snippet": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking Jovem Pan",
+      "source": "Jovem Pan",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZDckRpMGtfd3A5clJKZGMtT3p5Q3I2X2xlaWdBRVdha2ppLWtBX3dtR3ctZllQZjNNNV9Cczd3MjdmeW5TRkpNV3piUHdOeE9kajl5YkM0bG9ydTU0N0w1OTJDV3JJdlFiZ1hoclNlRUFabDV2bEQxUE16b0Z3Z3lNbXk1VEgtajFWQU9Dd3RtNVVpMHQ2N2xpcFAxaTQzaEVTa2s0SQ?oc=5",
+      "published": "2026-12-25T22:06:36+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking Jovem Pan",
+      "summary": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking Jovem Pan",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "nova-cepa-da-covid-avan-a-em-mt-e-acende-alerta-ap-s-cr-07ffc134f249d8",
+      "category": "Brasil",
+      "title": "Nova cepa da Covid avança em MT e acende alerta após crescimento de casos no Brasil - VG Notícias",
+      "snippet": "Nova cepa da Covid avança em MT e acende alerta após crescimento de casos no Brasil VG Notícias",
+      "source": "VG Notícias",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWXlvVUhHNG9JaXlLMGlfdk5zMkFXMm54Qml1VG85SWdmUmU0V1hKR1hqYWdld0ZHNXA3M1pCdjN0UU5kWWhJMW9UZE1WX1pvTWg2RE9MeXZqZDhiMnYyNktpYmdzX3p2MEF1bTQ3WjRhLWxJUHRzUkJBSzdMRzdkX3pxR3NyRXRNN0JLNGo3VjlCWFpUeUFpeXZzWDA4TEdBbXkwSmhXNnFYZ202SHBJU280a0pqOGpqUkhaZ3B5WFVwdXJscmlB?oc=5",
+      "published": "2026-12-25T18:10:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Nova cepa da Covid avança em MT e acende alerta após crescimento de casos no Brasil VG Notícias",
+      "summary": "Nova cepa da Covid avança em MT e acende alerta após crescimento de casos no Brasil VG Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "s-ndrome-respirat-ria-aguda-grave-mant-m-aumento-no-pa--be8157a70d992d",
       "category": "Brasil",
       "title": "Síndrome Respiratória Aguda Grave mantém aumento no país - Agência Brasil",
@@ -24,6 +66,34 @@
       "tone": "",
       "dek": "Síndrome Respiratória Aguda Grave mantém aumento no país Agência Brasil",
       "summary": "Síndrome Respiratória Aguda Grave mantém aumento no país Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "covid-19-nova-variante-j-se-espalhou-para-todas-as-regi-f36cc17384d8a1",
+      "category": "Brasil",
+      "title": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil - Agência Brasil",
+      "snippet": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFR4OVVQUmU1anEwSjdVaWRCZFRUdDhUNTlFc3UxZmc3d1F2dWVYQnoyb3F3MW1ac3ZxcmdnYWxSN1c2d3lLZXJOYllSTExKdzJoSkdBalVlWG5LbTNPNV9sVHdXR241QVBrZHBlYTU0TnR5YW1xeEZKM1Uyd1pFT1NZT3EyYXZxZUl6QXhFYkF0NnFqem1GZ21yWnc0VEFsc2dwdDdQenRXYkdEUlpiLWN0RjdET1dYeFVSTHh3?oc=5",
+      "published": "2026-12-25T15:18:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil Agência Brasil",
+      "summary": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "onda-de-calor-p-e-mais-de-100-milh-es-de-pessoas-sob-al-20118df9c2a1b9",
+      "category": "Brasil",
+      "title": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país - G1",
+      "snippet": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país G1",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRjFJNGY1ZW9PRk9EMVNZUHZvbVA3Z1BiSURsa1lVY1h1VUVxX1JhdUctS2lzNnJsZkJUTk9VNjAtRW5OeUVGSEU2ZWw0Ui1rNnJBOWk3N21BUkROazJqclpVZGlUYUx1SWJaN0k2UnBmQWNlV2xOVlhjOEswQWQyc3BoYjRWbUZOaWlrbExUS0pzTEMtM1NsWUk2aDZ1M0tfX3N5Q3BNR3U1Wmsxa3k0ZUlWdGJmZ29WdTJXcEsyRHVPTElHVUNqMFdmNWtvWW5RUmFvejMyUl9iRnJFbTBGQnRMM3F5ejDSAfYBQVVfeXFMTURNZ3BBRXhiMVptU0U4b3FVR09FOTJocHZ1bUJKR3JDbXYwc2YtMURnbXNpQl91TXpoengwT1VMWGZBWDM4OFFpWHVla0lBMTlCT0RrSmFXU3ZwZWU3eS1yZmMweFhoWE9zQVJ3MmJfT0FBMWdFekRlYjNHQVhaTG5LcTlocTZnZVJraGNQdmtkam9UeXM0WnpEdVRjRjFrTFVjalp4azBGNVpOMlZoOTlCWlFSTERqc0FaZG9iWWFsOGhPWF9ZbjhwQ0VrSVcyVnpOMjItQ1BkMGZZbHo4Qm90eWFiOU96X1ZkRFNVNkl1Ukg5NFd3?oc=5",
+      "published": "2026-12-25T14:15:19+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país G1",
+      "summary": "Onda de calor põe mais de 100 milhões de pessoas sob alerta de grande perigo no país G1",
       "summary_by": "descrição da fonte"
     },
     {
@@ -52,6 +122,20 @@
       "tone": "purple",
       "dek": "A cidade de Can Tho precisa implementar 5 soluções simultaneamente para promover a ciência e a tecnologia, a inovação e a transformação digital. Vietnam.vn",
       "summary": "A cidade de Can Tho precisa implementar 5 soluções simultaneamente para promover a ciência e a tecnologia, a inovação e a transformação digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "palmeiras-vai-na-contram-o-de-rivais-brasileiros-e-inve-60d86de9af4579",
+      "category": "Esportes",
+      "title": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações - CNN Brasil",
+      "snippet": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWDhVcWNkZDZGeUJoYU4zUzZaMVAwVkJvNjJGNkhOSDFRbHRQbVE2Vlp3ZkstQjB5YTJBZWlkdEZiYnpSVXNMZ2ZFWndVbDViMWRPTklLbnhfcjR2QVhfeGZKMmtDVWFmTWtBTXF4VUI4MVNGQk9zVzA1bnF0UE1TSHBWX0VpSVhsUDFuWU0tOVVGQnkxMjJ5UlVTQUlkZWhEVUlQQWxLR1Z5V1pWRmxSZTQ4eVRsLUVjZnJzNUtuM180SEZaUzZfTkRYMEFxckhpX1dCRg?oc=5",
+      "published": "2026-12-25T08:29:54+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações CNN Brasil",
+      "summary": "Palmeiras vai na contramão de rivais brasileiros e investe pesado em contratações CNN Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -669,66 +753,7 @@
       "dek": "Com olho em Richarlison, futebol turco bate recorde de gastos TV Sim Brasil",
       "summary": "Com olho em Richarlison, futebol turco bate recorde de gastos TV Sim Brasil",
       "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-e-eua-chegam-a-acordo-sobre-embaixadores-e-d-o-f-58bb73bd252634",
-      "category": "Brasil",
-      "title": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses - BBC",
-      "snippet": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE40V3FucDIxdmdKQTlkQTdMMl9pZkFwTE5vcUNWTG9COThjMFFVQTJPd3FIZUNWRVVjemRPN1Rpb0tZcVY4eXEycF9lNHR3aXpzbk5wbkVMMjJnanc2UFlEbU5BONIBaEFVX3lxTE9OYVdRODNIdFF1M1FQUlJqT0FPQzB4RDJGdGxZckdGOHF1b2hkOGU1b1FQVEdjZW5ZRkRjNGozcHNvZC0xM0wzM2w2eGpLR0dzekp4YTBUalhPZ0VjVXBlVWxOVmVVbkFR?oc=5",
-      "published": "2026-12-23T03:16:07+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses BBC",
-      "summary": "Brasil e EUA chegam a acordo sobre embaixadores e dão fim a 'guerra fria diplomática' que já durava 4 meses BBC",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "resum-o-di-rio-do-jn-pf-investiga-fl-vio-bolsonaro-e-wi-9683556357601a",
-      "category": "Brasil",
-      "title": "Resumão diário do JN: PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro em plataformas de apostas; Brasil e EUA fecham acordo para retomar negociações sobre economia e crime organizado - G1",
-      "snippet": "Resumão diário do JN: PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro em plataformas de apostas; Brasil e EUA fecham acordo para retomar negociações sobre economia e crime organizado G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNd3F6cm01eDdLNmxZV1RqdVU0UWdaZGRYMHhwUFlIYTNtUWxRTFY1VEFuM3lJZmJRX29zWXZRa0RFR1VWN21LdGZqUnN4Vlg1blVxRmt1TFlDTi1BSnItN1ZMLTVQN3JIRl80Y2p1WVRBTWlJUkdTY2dBLVdvclI5TGZ3MEZxNjJ2YVQ3YnRjTG45Rm10d1VCTFJTMXJkODN3ZlRUNkVHSm52aGdQVm1CVG9OT3VGMnhPNDdueHRSM3p5WlExMlJvcHVjRGthazA5ejhmb05ZWko1VjR2WENINkY3YlA5M2VnMW9WVG5qbDk0c2thQ0ZYTVFMcF9oU19pdWRLbVRJRjdzTXFXYmVOOG1JblVDUlBtLVR3eTFhYWJYWDVXYWFrMDFJYTFFTHZaZ2lMSXU3aDNmdnBRenBPN2I1OVZCVHR2Wi1Cakw5QllJUzRyVF8zNC1KemUzRjd5aXFpT2ZQSHF2ckIzZV84RVlsOGJPUUstYk130gGKA0FVX3lxTE1rbTFOS2xMcmw4R09Xek1NTzNBS0pudHZ3YjVsT3F1YWs0X1BtaXQyamFPRTcxRHhRblMwNnBubnBxaHBIekxodGNQdDc1SE5Sdng1TTh6aDhQcUFNbjhseTU5MnA3cTJINmVINXdoaEtIcDhzajZfUmwtVTFvWUFINFlsdDRENFplZG9kMDZfb1RHcV8tbUpaWnV3VnE4emFXXzh6ang2SmhKZ19ZUkp1dHptRWN4MFE3bGVBcDVDVkRoUmxpR2NNb05mRV9ENUEzeHd3VWJ1VG1zU0FIQzBvVWNGS09fREhXbFdGVjMzZDFBeDBXSGY1ektOYUs3RDFsRmVQVG9nSjRaZW9aX095YnFBRTlsY1VraDBqVmI1aW95MGdBVkVTYTJhNmFlOVd3RnNYTWlqR29sdXEtT2trNzRMeDBLSGZSbHd1ZnBOeDdDX1ZkM3BvNWFQYmkzRlg3M0lqYk1SdjliOVNuRXdoWlJUUWxnQURDN21ZbXJoZEhiY2xiekdsdVE?oc=5",
-      "published": "2026-12-23T00:51:43+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Resumão diário do JN: PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro em plataformas de apostas; Brasil e EUA fecham acordo para retomar negociações sobre",
-      "summary": "Resumão diário do JN: PF investiga Flávio Bolsonaro e Willer Tomaz por lavagem de dinheiro em plataformas de apostas; Brasil e EUA fecham acordo para retomar negociações sobre economia e crime organizado G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-aceita-embaixador-dos-eua-e-pa-ses-fecham-acordo-ca531f6a841f61",
-      "category": "Brasil",
-      "title": "Brasil aceita embaixador dos EUA e países fecham acordo - Agência Brasil",
-      "snippet": "Brasil aceita embaixador dos EUA e países fecham acordo Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSzUxbmtWYlpfSHBtbVVmaWM2XzdVWjRfcXVSREZHQ09YdnNkNWVTTGtURU1YMmRzZ2Rxa2g1RHNzTTFGbVJ4elo5UmtnYy1icktHaHViRWdaVEF5dFlkM0djX3MteExUa0RKLXFtUXN1b25YamgzOTVxdHo3aVdsUmF5azVmTnNJaER4ZXFseEFtWUtKVkdqS0cxTElwTU9YU1JuVFVNWXlmTU5fd1B6czNoakx3WDlzS1E?oc=5",
-      "published": "2026-12-23T00:50:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil aceita embaixador dos EUA e países fecham acordo Agência Brasil",
-      "summary": "Brasil aceita embaixador dos EUA e países fecham acordo Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-e-eua-anunciam-acordo-para-resolver-impasse-dipl-64a1bdbdacb463",
-      "category": "Brasil",
-      "title": "Brasil e EUA anunciam acordo para resolver impasse diplomático em torno dos embaixadores dos dois países - G1",
-      "snippet": "Brasil e EUA anunciam acordo para resolver impasse diplomático em torno dos embaixadores dos dois países G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQUUpXQTUtWWw2MWRsdlR6M0pNMUJIZkVQQzh5eGZ5cjR4ajJaeHY4bHJRV2F4bElJaHhNbGU3VENicEh3OXZ4UWNYaWgtZE1ucDU0YS1ObkgydHNaZFVJN0phQWhicHhXVTR4bFVWdUNsekZRV0ZhUTNQZ21mcFdFYWZIcUhvd0JSX1c5dHNPVzZBaFJLNnduSzRMakUzVTlmVVU4RmpETnFETFNYUFRHSTZ2SU5iREdUQ196REtEOGNSR1dYdVpLODdVXzFHNmxmbWptQWt6ZjBNMmNYaWNBZkpPal9FWjNXb2J3NE1namI2bl92TEN1TnB30gGIAkFVX3lxTFByQmJSTldyRS1LcXNuaEV1b3F2dGJNSzI3RjA3Ulhlc2M5SS1sWjhub1MyeGc4c2xBNy1MeFNMcE9ibEZjLXhEV0xlYjdhdUhRVUxRckpOZXBzYmZlcENXU2hUXzdESk9PMGVfQVhlallLN0pPc2xfTWxZd1hFejl3S19EYkgzaHIxZnBQOUp5dkhFTHNfRjV4aEJRcVVSdFZNZDNhbHhBSGkwMk1iQmVjT2UwUlZKRUZ0TTFUeTdVLVBBUjAtSEwydFg3VDBuMVI3azF4Z3FIZEE5clAzMXZaU3l3bWx1Qy0yZ0lJWXc4bWhsZGVBMzNZN1JubnJnVjNYR0VveWJrYg?oc=5",
-      "published": "2026-12-23T00:19:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil e EUA anunciam acordo para resolver impasse diplomático em torno dos embaixadores dos dois países G1",
-      "summary": "Brasil e EUA anunciam acordo para resolver impasse diplomático em torno dos embaixadores dos dois países G1",
-      "summary_by": "descrição da fonte"
     }
   ],
-  "feed_warnings": [
-    "Brasil: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Brasil+not%C3%ADcias&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
-    "Entretenimento: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=entretenimento+cultura+m%C3%BAsica+cinema+Brasil&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
-  ]
+  "feed_warnings": []
 }
