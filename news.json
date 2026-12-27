@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:41:46.516234+00:00",
+  "updated_at": "2026-12-27T05:50:19.664140+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -38,6 +38,48 @@
       "tone": "teal",
       "dek": "Premier League vai proibir patrocínio de bets não licenciadas TV Sim Brasil",
       "summary": "Premier League vai proibir patrocínio de bets não licenciadas TV Sim Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "cidade-de-s-o-paulo-tem-dia-mais-quente-do-ano-com-37-2-a1af9556ed8cba",
+      "category": "Brasil",
+      "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C - Agência Brasil",
+      "snippet": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRm5xdTk3YUFxRXZhNG1DN2x3enlaMmVZLURadDhBWkJZUjJpYzN2ZTRia0JkbmRDVFlwOF9PUXMwdHlCVHZ3YjJsODJ1eU5kM0hhUkRjOXVRcDFoM3lzVTYtOFkwb01mU3JFWVlXNTJrUXNoSVVmZks4cGRkTnhuQWE1b0xtc0NSZnhLaTUteEJZcWZGOWJnaUlvYjlBNnd6SThKM3FKbFdUMEVzRGhfNXByQXVfMC1LNDl6S253?oc=5",
+      "published": "2026-12-26T20:08:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C Agência Brasil",
+      "summary": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "lula-diz-que-neymar-nico-craque-do-brasil-e-detona-n-ve-41cff2b9147b61",
+      "category": "Esportes",
+      "title": "Lula diz que Neymar é ‘único craque’ do Brasil e detona nível atual da seleção - Estadão",
+      "snippet": "Lula diz que Neymar é ‘único craque’ do Brasil e detona nível atual da seleção Estadão",
+      "source": "Estadão",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOLXB1TW9vS3lNM0ZOeXJfZm1tZUl5ZVVyQWRENTNmN0pWcUZwNy1mcU4yYmdvRF8zbnNVUVkwM29wTnY4X3p4QVhNdXdlMzlXT1Z4ZlJ1MkNEV0VIWjRZSVJZWjBtMVp4SGZyZWROWjJtSDhZczlqWHVmMEN3U1cwSk5MeWMxTTZ2N3BiZ1RvcldIVUs1Slc4aXZ0M1IwbW1aa3lqXy1FT002MGJZMUk0clVWNXR2QnfSAbwBQVVfeXFMT1Rhd1hfZmJPbk04QXNsS2FtUDRuZnhQeFdRakJkV3RhYVJucEI3SXpGNmRoTnZLQVRRRXprVVVrS25aLU9oeU1jVlZ0VnpTWGM2akFsbmtrbGxCNXJLcDJ2QUl1WWVEVkVPV0hhaEJkVGVCUF9nSTBWVHFWTHg1YjMwMHpnU2U5OHJ3WV9ES0Q0MDVseDl0UjNHSU5TaDlKcGVqb2pMS0FTWE5fRWI3NXIzYmlyTEZPLXFWd1I?oc=5",
+      "published": "2026-12-26T19:40:00+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Lula diz que Neymar é ‘único craque’ do Brasil e detona nível atual da seleção Estadão",
+      "summary": "Lula diz que Neymar é ‘único craque’ do Brasil e detona nível atual da seleção Estadão",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "principais-not-cias-internacionais-da-tarde-26-tribuna--533ac0bd7dae3b",
+      "category": "Mundo",
+      "title": "Principais notícias internacionais da tarde (26) - Tribuna do Sertão",
+      "snippet": "Principais notícias internacionais da tarde (26) Tribuna do Sertão",
+      "source": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTjh1aTJDRTVmVEtlcDdRLTNMdTJ6cVhGOW5iQWxNSW5uMkZLbTRteUR0bk5zYk9BdGxvTWZ5bEdPQlBTVGVmZEc1Nnc1QmZ2TkJRMXJNdHU2UmtoNzBtd3pQVzlvd0lCM2QxQzhZSy1mNkJIWDFjdUxZZUFEQ2pyR3E1NFA4cWN4X2xGU3NfMGVnVDhhbTNzU2NKRE9IbkFMUUl1Q21DajhLdw?oc=5",
+      "published": "2026-12-26T18:42:00+00:00",
+      "image": "",
+      "tone": "blue",
+      "dek": "Principais notícias internacionais da tarde (26) Tribuna do Sertão",
+      "summary": "Principais notícias internacionais da tarde (26) Tribuna do Sertão",
       "summary_by": "descrição da fonte"
     },
     {
@@ -94,6 +136,20 @@
       "tone": "",
       "dek": "RS registra maior temperatura do Brasil pelo segundo dia seguido; cidade chega a 42,5°C G1",
       "summary": "RS registra maior temperatura do Brasil pelo segundo dia seguido; cidade chega a 42,5°C G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "n-mero-de-cidades-em-n-vel-de-calor-extremo-deve-cair-d-d1b0fd4efa1b05",
+      "category": "Brasil",
+      "title": "Número de cidades em nível de calor extremo deve cair de 30 para 4 neste sábado (26), prevê painel do Ministério da Saúde - CNN Brasil",
+      "snippet": "Número de cidades em nível de calor extremo deve cair de 30 para 4 neste sábado (26), prevê painel do Ministério da Saúde CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQZ3NsNUJXc05wc3laSk5ZTEtrQUJjVDlkYUVOMUxvYkQtMTd0ZHJaNlROZFpvSXNvX0sxb082UnpVOWdhdW1sRHBpVFV0YklOZDQwemdYSDlHR1pLdDluYnc3NVpCWHAyNHVweWx5Q1UwYm05b0hYaXFCZmk4ZmFNb05WbVNXUVJyaXpRS2tsTmRYMTVJSFhDQnM4QXJjTmNoMGNZVkUwcWt6WmxQQ0pfdlA0Uno0T3J1eXNYem90REpYQVk3MEdzUlc2bXB2cTlzWWJBOHQ3WGNuSXpWRFFMOEVqOGJBXzFwcFJpV01nNENlQ1BjaU8w?oc=5",
+      "published": "2026-12-26T11:39:04+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Número de cidades em nível de calor extremo deve cair de 30 para 4 neste sábado (26), prevê painel do Ministério da Saúde CNN Brasil",
+      "summary": "Número de cidades em nível de calor extremo deve cair de 30 para 4 neste sábado (26), prevê painel do Ministério da Saúde CNN Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -164,6 +220,20 @@
       "tone": "purple",
       "dek": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. Vietnam.vn",
       "summary": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "efeitos-da-onda-de-calor-aumentam-m-dia-di-ria-de-consu-1baa2629724255",
+      "category": "Brasil",
+      "title": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro - G1",
+      "snippet": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro G1",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM0NMYlFpSVlyYjQyNkN4dzVWc2RON2tRTjhBYUhQUTJQQVdjLUJqdUF6Vlcyc2tkeEFobHgxRDhhYlJhMWJsREc5R0ZQZXlrdWpWc0RJdUxjaEd4UldZQXpaTEFTR0dVUVk0SjgwSG91QUJYcUIyaVBVcXpOYkY1dHJjVllueGxkZmtJMEIzN2V1UlU3TmtxRFFBanFjMEhtX0NodzkzNlRBbVRQMXV4d1BLR1FBR0xWSlQzM0thTXlkR3diWl9CeHY2d2daRnpVaWxnOG9KSlc0ZE1oNjNoX0MxbFcydE04amJkZ2FMRnRxcXFnbU4yTE5R0gGIAkFVX3lxTE5lenpmclZwTUJoNkg4cnNleDAwZkVKNFQxT3d1VGh1RkktQklUQlpybDlaZldsVXY0RTNhNFp1RW5GSlRvUno1OFlGaFdyLURVQjY2b2NKUXBMNFJqa1c4MGdCUW5IQy0xQTBucE81bnpfYmNrLVl2RE9RLXptcHkzUThXZ2VtMkM3amluNHRQbFBjb0taTUVtcUEzOVNiaEJaV1BFeXpNTmpyNF9pSTZBV1Y4MlgzcC1JbmIxUFczY1gtXzZLSVJ5OWFEazlwTEh1QnZtb1lMTWYwT2ZGa3BRc2c3ZXRWWC1zanhvLXRwV1FjZUNTRE1MdzNJbW9oRExOWFk2aDhPeA?oc=5",
+      "published": "2026-12-25T23:52:59+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro G1",
+      "summary": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro G1",
       "summary_by": "descrição da fonte"
     },
     {
