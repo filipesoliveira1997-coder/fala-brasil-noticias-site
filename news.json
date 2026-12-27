@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:53:54.943771+00:00",
+  "updated_at": "2026-12-27T23:57:48.790089+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -13,6 +13,48 @@
   ],
   "articles": [
     {
+      "id": "principais-not-cias-do-mundo-na-noite-deste-dia-27-trib-c48a69e8277b6b",
+      "category": "Mundo",
+      "title": "Principais notícias do mundo na noite deste dia 27 - Tribuna do Sertão",
+      "snippet": "Principais notícias do mundo na noite deste dia 27 Tribuna do Sertão",
+      "source": "Tribuna do Sertão",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUU4wUUxUZ3pVcVlXZ3FHaWNGZFZjRUdyMEstbWRNWk44Sm5oeDZfSmlzS0E2dUV3QTAtTDdnY1NfNXdkNk53ZlN2MnRKUmVJZFVLUkxpemQ1ZlMtYkRIOGluaEhnOXBNT0tkTGRmR2xZMUlPdGljNV9WalhaMkt3Z0FieXpVTlI5TzJsbFgyZFRhcVZ5Qnd5Mk14V05JMDdacjh0WjRQM1JOZ2l0V2dB?oc=5",
+      "published": "2026-12-27T23:42:02+00:00",
+      "image": "",
+      "tone": "blue",
+      "dek": "Principais notícias do mundo na noite deste dia 27 Tribuna do Sertão",
+      "summary": "Principais notícias do mundo na noite deste dia 27 Tribuna do Sertão",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "suposto-espi-o-russo-extraditado-em-acordo-para-volta-d-0a020568f73c78",
+      "category": "Brasil",
+      "title": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros - BBC",
+      "snippet": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTMXJzZXZfX2dUZzJFTnNTTzF1Z2VRTWg0V2lzb1FVeUNyVUg4WVdNWUUwWWhaZHNWMFk4YmhDdS1oelFubmFuVkdsVnJrbGdpNFZrZHFQMTloaVBqa04tYnpLMNIBaEFVX3lxTFBZcmRBRVZKQzB4Umo4dlBlV1FMMHJyOTk1NU41Smw5ajVwVHFHc1NoajFSb0dzRG0tS3A1cHFJempXbWVBOS1XRFF3NDRGdDlGblVkSldMSktDeHpsdE9Sa01GMTBQaThQ?oc=5",
+      "published": "2026-12-27T19:29:22+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros BBC",
+      "summary": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros BBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "atleta-brasileira-retorna-ao-pa-s-ap-s-mais-de-um-ano-p-cc9ccad961236d",
+      "category": "Brasil",
+      "title": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia - Agência Brasil",
+      "snippet": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTERNc3Q4RGlJeWxrZW5zWmpZZXJGT240anliQ1lPRW1XQktZMUtEZW1CSVpJZEx6bC1yUWtrdWxKWFRPc1lYSjk2MlhBeXF6SjdMT3E2MHVGWDhGWWI2TE1KN1c2Z0tVQnFjSVZsMGtBZll1ZzkwaFZYQXVveEVKcE1Rbk5taG5kbGNwTDBha1Y5S0JEdE5TWUc2cVNfZWRMQ2lEMUtRRUN0b2pKbXBPSzlRQW5GOXpVT1hYUWw1WS0zU3BwaVE2SERPZG8?oc=5",
+      "published": "2026-12-27T18:56:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia Agência Brasil",
+      "summary": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "atleta-brasileira-retorna-ao-brasil-ap-s-quase-um-ano-e-0dbffcefd493b5",
       "category": "Brasil",
       "title": "Atleta brasileira retorna ao Brasil após quase um ano e meio detida na Rússia - ICL Notícias",
@@ -24,6 +66,20 @@
       "tone": "",
       "dek": "Atleta brasileira retorna ao Brasil após quase um ano e meio detida na Rússia ICL Notícias",
       "summary": "Atleta brasileira retorna ao Brasil após quase um ano e meio detida na Rússia ICL Notícias",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "nota-conjunta-mjsp-e-mre-retorno-de-cidad-os-brasileiro-c5e32614d13cf5",
+      "category": "Brasil",
+      "title": "Nota conjunta MJSP e MRE: Retorno de cidadãos brasileiros presos na Rússia - Governo Federal",
+      "snippet": "Nota conjunta MJSP e MRE: Retorno de cidadãos brasileiros presos na Rússia Governo Federal",
+      "source": "Governo Federal",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclRBeXZlM3FybVFkUFNfd1JSdnJxWEU1QWRuZkVPa0tPNkxDWkNUYzlURGtxeDRpZWk1NDhNTER3N1FKTTl5aEhYMkFmYlU1c2M5dzV5Yml2bEpLUFlvWmhiNHR2QmxVZzZfUTJmQUN0dnFjbXhENVhTbUlvM09uV3NSRnZfOHRycUs0eHlPMzJKQUVoZ21Id05LekxyNWtSMURyS1F1cHlKQklaNjlyOElRMmtiQi13?oc=5",
+      "published": "2026-12-27T16:52:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Nota conjunta MJSP e MRE: Retorno de cidadãos brasileiros presos na Rússia Governo Federal",
+      "summary": "Nota conjunta MJSP e MRE: Retorno de cidadãos brasileiros presos na Rússia Governo Federal",
       "summary_by": "descrição da fonte"
     },
     {
@@ -335,6 +391,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "flamengo-lidera-ranking-de-clubes-mais-valiosos-do-bras-ca5f9627d2d32c",
+      "category": "Esportes",
+      "title": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja - UOL",
+      "snippet": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja UOL",
+      "source": "UOL",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGUwc1EtR0xlQktTXzg5V2kwRmdNd1NTaVlvOXJXRFFZQ3ZSTjN5d3hub3k4Um9NeXQzeGlsMTR4MzdVdmNYelUyRk16eENUWXhzeC1pMTMyVjVTU0cxeDAzamR2dkJuXzZLa2JxWWNPNWVhbnhUWjdWMW5WeG9saXRkcVQtMzRVSzJmZS1KOS1uTE1MS1FVNHMteW5PVDk2RkN1X2g2aDQwQmFITWpUYzB3OEtaLWRrV3BlOXozdlFUTjYzbkM5WUprMlBhb2VZUi03OUZGMkwwOGUyQjB3?oc=5",
+      "published": "2026-12-25T19:34:26+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja UOL",
+      "summary": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja UOL",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "nova-cepa-da-covid-avan-a-em-mt-e-acende-alerta-ap-s-cr-07ffc134f249d8",
       "category": "Brasil",
       "title": "Nova cepa da Covid avança em MT e acende alerta após crescimento de casos no Brasil - VG Notícias",
@@ -416,6 +486,20 @@
       "tone": "purple",
       "dek": "A cidade de Can Tho precisa implementar 5 soluções simultaneamente para promover a ciência e a tecnologia, a inovação e a transformação digital. Vietnam.vn",
       "summary": "A cidade de Can Tho precisa implementar 5 soluções simultaneamente para promover a ciência e a tecnologia, a inovação e a transformação digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "can-tho-serve-como-um-centro-de-dissemina-o-de-ci-ncia--b70420b24d5e26",
+      "category": "Tecnologia",
+      "title": "Can Tho serve como um centro de disseminação de ciência e tecnologia para apoiar o desenvolvimento da região do Delta do Mekong. - Vietnam.vn",
+      "snippet": "Can Tho serve como um centro de disseminação de ciência e tecnologia para apoiar o desenvolvimento da região do Delta do Mekong. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHBkYmEzcVVLX3diWXNoUzcya1I2VGFjWjdHQ0xOZWtQNjd2WDFGSWZjY0Q1dHJsSVRqaTJlQUtxeXhFbVZRMmJyYVV3ejM2ZXZacHd3VTFxUm9Udm1XbjB3bWRkLW5HVjAtRDBseGF0OTFDaGoyZFRXUENFZTRvZEZFT05aY0x5dm5uajZFUEZ3aTlrVnpHRzVzdDFQYk1tVF9J?oc=5",
+      "published": "2026-12-25T13:21:53+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Can Tho serve como um centro de disseminação de ciência e tecnologia para apoiar o desenvolvimento da região do Delta do Mekong. Vietnam.vn",
+      "summary": "Can Tho serve como um centro de disseminação de ciência e tecnologia para apoiar o desenvolvimento da região do Delta do Mekong. Vietnam.vn",
       "summary_by": "descrição da fonte"
     },
     {
@@ -542,34 +626,6 @@
       "tone": "",
       "dek": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
       "summary": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "ondas-de-calor-s-o-desastres-silenciosos-alerta-pesquis-4d3bbc2ac02b1c",
-      "category": "Brasil",
-      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora - Agência Brasil",
-      "snippet": "Ondas de calor são desastres silenciosos, alerta pesquisadora Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYlN6T3RhTVkwLW95TUFmVWhpZy1WQUR4SDlHcHhzQ2xBOVhEZU1pUjZqQTJKVVF0bXJhRFpHVUxULThtNHg5X2oxTXBrRG4xVW5QanhBZGFvRGNYQnJVb0s4QTRLYjg5NTJpNWhmdUNKVFZzaUxIdGxVUk5OZFJqRHZ2YlZ3VzRScURIdjFCaWg5dXNhOUpZQTA4ZDBEX21OWC1pYy1fZUlTbG9uS2JNNHk4cVF5TUxkdXl1SGZCVkk?oc=5",
-      "published": "2026-12-24T19:16:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Ondas de calor são desastres silenciosos, alerta pesquisadora Agência Brasil",
-      "summary": "Ondas de calor são desastres silenciosos, alerta pesquisadora Agência Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "nova-variante-da-covid-19-se-espalha-por-todo-o-brasil--7343dd33134179",
-      "category": "Brasil",
-      "title": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz - G1",
-      "snippet": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZzFkU1VSSFRqUlBocWhQN3hMSGZvcVNhRnFnRjRvU1NqUVB5Y1hwdkx0aHhtRTc1T1pjZktVZ3d1VlBNdzFDbTQ1NE5oelVBbVZhSTlnSnlxTEpGX3hTWUlVSGtwdDIwT0RxcXdBM2JiODVLQ3ljdGdZTEpEbUVvaEJldVhjZzFWUTRRYnE5QmdjNGpacmU4Z1FmVWNDbEpfSmFIa3Y2NUVUMUdFSFNIY1hsdmtxLW44V1FxNi1NRkdFdVdsUkYtLURhY3BTYWtTUEkwb0dIVmtGeFFIY0HSAewBQVVfeXFMT0hPWGVNa0ppOU1mTG1TWUFqSEx2VUtHTE9JV2RZLXpLVExmU0pVSGJlSTJnbnVyN3ZNZkJkQWJHNWhrLXNDRDhRMVVBdjRyNVJzSFJxNWhISzNXTXhwY2tTaDhxQm50OFBfQ3NDS2U3bWhGN2hDWVJNN2Zac3JSYUFxLWhLOWo3SFlFb1BNakd4UFRhZExXeVBtTGx2NlpwbmlPUVZramI1OHM5eHVNSEt2ZmViN3BKSUdfaTJFUVlraWl5NXdFTEtTYWdBZVhVdzh4LXBjWVhBOENEdHUwNFNPTHgyVWxoTjBleGU?oc=5",
-      "published": "2026-12-24T19:08:39+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz G1",
-      "summary": "Nova variante da Covid-19 se espalha por todo o Brasil e já é a mais frequente, aponta Fiocruz G1",
       "summary_by": "descrição da fonte"
     }
   ],
