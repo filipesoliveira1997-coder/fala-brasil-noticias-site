@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:57:48.790089+00:00",
+  "updated_at": "2026-12-28T06:42:32.574085+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -19,7 +19,7 @@
       "snippet": "Principais notícias do mundo na noite deste dia 27 Tribuna do Sertão",
       "source": "Tribuna do Sertão",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUU4wUUxUZ3pVcVlXZ3FHaWNGZFZjRUdyMEstbWRNWk44Sm5oeDZfSmlzS0E2dUV3QTAtTDdnY1NfNXdkNk53ZlN2MnRKUmVJZFVLUkxpemQ1ZlMtYkRIOGluaEhnOXBNT0tkTGRmR2xZMUlPdGljNV9WalhaMkt3Z0FieXpVTlI5TzJsbFgyZFRhcVZ5Qnd5Mk14V05JMDdacjh0WjRQM1JOZ2l0V2dB?oc=5",
-      "published": "2026-12-27T23:42:02+00:00",
+      "published": "2026-12-27T23:42:00+00:00",
       "image": "",
       "tone": "blue",
       "dek": "Principais notícias do mundo na noite deste dia 27 Tribuna do Sertão",
@@ -27,10 +27,10 @@
       "summary_by": "descrição da fonte"
     },
     {
-      "id": "suposto-espi-o-russo-extraditado-em-acordo-para-volta-d-0a020568f73c78",
+      "id": "let-cia-villar-jogadora-de-futebol-de-areia-e-outros-br-0a020568f73c78",
       "category": "Brasil",
-      "title": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros - BBC",
-      "snippet": "Suposto espião russo é extraditado em acordo para volta de jogadora de futebol de areia e outros brasileiros BBC",
+      "title": "Letícia Villar: Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo - BBC",
+      "snippet": "Letícia Villar: Jogadora de futebol de areia e outros brasileiros voltam ao Brasil em acordo que extraditou suposto espião russo BBC",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTMXJzZXZfX2dUZzJFTnNTTzF1Z2VRTWg0V2lzb1FVeUNyVUg4WVdNWUUwWWhaZHNWMFk4YmhDdS1oelFubmFuVkdsVnJrbGdpNFZrZHFQMTloaVBqa04tYnpLMNIBaEFVX3lxTFBZcmRBRVZKQzB4Umo4dlBlV1FMMHJyOTk1NU41Smw5ajVwVHFHc1NoajFSb0dzRG0tS3A1cHFJempXbWVBOS1XRFF3NDRGdDlGblVkSldMSktDeHpsdE9Sa01GMTBQaThQ?oc=5",
       "published": "2026-12-27T19:29:22+00:00",
@@ -122,6 +122,20 @@
       "tone": "",
       "dek": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade Agência Brasil",
       "summary": "Inmet faz novos alertas: calor intenso, tempestade e baixa umidade Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "jogo-das-estrelas-de-zico-re-ne-40-craques-no-pacaembu--6dc2dd5ee6e8a0",
+      "category": "Esportes",
+      "title": "Jogo das Estrelas de Zico reúne 40 craques no Pacaembu, 14 anos depois - TV Sim Brasil",
+      "snippet": "Jogo das Estrelas de Zico reúne 40 craques no Pacaembu, 14 anos depois TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVFN5Y1pmTG03T1IxVklsQXBtRUNZNU9ybFF2Mm44dkZCZWtZbFJ0aEllZkxYeDhQOUlvZjNIVUJqSWRGeXBSX285Z1lGUVBET3ZzU2lVZk9zTll5ZktLeVlFUXQ5bzJJQzNURHdWeHhXYlMwNC1PZnp1X002OTlYay0wVE16SHBwc254THF2RGxNaktHWUhQV2RrVHgxY2wwQ19IY0kzRlNmT1JESmZhZUNIb3dWbjg?oc=5",
+      "published": "2026-12-27T12:59:47+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Jogo das Estrelas de Zico reúne 40 craques no Pacaembu, 14 anos depois TV Sim Brasil",
+      "summary": "Jogo das Estrelas de Zico reúne 40 craques no Pacaembu, 14 anos depois TV Sim Brasil",
       "summary_by": "descrição da fonte"
     },
     {
@@ -556,76 +570,6 @@
       "tone": "teal",
       "dek": "Além do futebol: relembre como foi o ano de 2026 para o esporte brasileiro CNN Brasil",
       "summary": "Além do futebol: relembre como foi o ano de 2026 para o esporte brasileiro CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "transformar-can-th-no-centro-de-inova-o-e-transforma-o--82fcbd441e385b",
-      "category": "Tecnologia",
-      "title": "Transformar Can Th no centro de inovação e transformação digital da região do Delta do Mekong. - Vietnam.vn",
-      "snippet": "Transformar Can Th no centro de inovação e transformação digital da região do Delta do Mekong. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclJLR3FsVHlBSXJrU21BRmpBa2dhdjRoM0V4VzJkS2QyVE1PT0ZFZjIzcjNqTUpDNHZRZV85M0VrT253b3RTQmRHalF2NnpnZVhFTFBzV1I0X3JXU05HMjNNbkR6TFJXVkpjTVktZUdnVi1ZSXYzTTktcVRXWWl5Rmhxa1B6ekpCZDd1QkotdHp2c1F5SDVzV1pFVFZZXzlLSjljdg?oc=5",
-      "published": "2026-12-25T05:58:32+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Transformar Can Th no centro de inovação e transformação digital da região do Delta do Mekong. Vietnam.vn",
-      "summary": "Transformar Can Th no centro de inovação e transformação digital da região do Delta do Mekong. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "feriado-ter-onda-de-calor-em-todo-o-brasil-com-16-estad-e1f9e124a2efad",
-      "category": "Brasil",
-      "title": "Feriado terá onda de calor em todo o Brasil, com 16 estados em alerta vermelho - R7",
-      "snippet": "Feriado terá onda de calor em todo o Brasil, com 16 estados em alerta vermelho R7",
-      "source": "R7",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUXRXMjZJVC1JUGtybHp2QzlxdXVDbVdZS3VreXdWMHhlYmt4YnZtZUNWWHVXUFN2WXBqSFBGUXlzTzJreUhVYUE3bEwwYWs4cVJwVDFzbTRkajREbV9ySVVlRUktVzE1ZVNaWUw4UUVva2F1NjAyUnAtV0lRYUlwNTAtR0VnTzFLTkhtcU5OSzNvX0s3dWdINHNDMWRjR0tkelZVZXhheHRnN3dERjJ1dzJpYnNOYnJmWlVZ?oc=5",
-      "published": "2026-12-25T05:00:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Feriado terá onda de calor em todo o Brasil, com 16 estados em alerta vermelho R7",
-      "summary": "Feriado terá onda de calor em todo o Brasil, com 16 estados em alerta vermelho R7",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "can-tho-um-passo-inovador-para-se-tornar-o-polo-de-inov-3a778068e5bdc0",
-      "category": "Tecnologia",
-      "title": "Can Tho: Um passo inovador para se tornar o polo de inovação da região do Delta do Mekong. - Vietnam.vn",
-      "snippet": "Can Tho: Um passo inovador para se tornar o polo de inovação da região do Delta do Mekong. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOWgwYWRLZ19KNm1KNHNaV3FJOV9jNFNTd0NzcS10YnJteEtBRFJzV1dkZW0tR0hmUmpYRV94Y0xtT2R3TkJmRk01VnJ4VTQ2Q3J4TmxXMFB5ME9NaWVnNXRVVm9yamt5azBrdnVrSEpmX0pQY2VLdkRLTXVfMktMemV1RkNIeU5lbUJ4Q1V6bDRfb0ZIeUhr?oc=5",
-      "published": "2026-12-25T04:38:53+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Can Tho: Um passo inovador para se tornar o polo de inovação da região do Delta do Mekong. Vietnam.vn",
-      "summary": "Can Tho: Um passo inovador para se tornar o polo de inovação da região do Delta do Mekong. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "ciclo-de-melhora-da-renda-e-queda-da-pobreza-d-sinais-d-b72057a5b9c83b",
-      "category": "Brasil",
-      "title": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 - Folha de S.Paulo",
-      "snippet": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 Folha de S.Paulo",
-      "source": "Folha de S.Paulo",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN3dQRmZ0bXVfTFVhb09qR0duUDBDX0FpUUlZREdQVEY5ZzM2amI3MFZZeC1iWm5ldG9qOVBxM3luNU9qVEY2TjMzOVFPUU9sUWFOcGE3eldCU1JXRzVDUkFuTzdrYm5FV0RWd0otcjhSTVFTaW5PZ3p5V1FkNHB1TWlqd1p2MFFsOWQxZVp3VzJudHF5T2VESmd6N3poWmNBYXQwNjhuMVk3Y0FmcHduWW11TUFCbFBzUEU2V25GYzBJMy1nSDJUVldOMVJJVTd6UjU5b29CQ0UxVjV1Y3c?oc=5",
-      "published": "2026-12-25T02:00:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 Folha de S.Paulo",
-      "summary": "Ciclo de melhora da renda e queda da pobreza dá sinais de esgotamento e ameaça avanço em 2027 Folha de S.Paulo",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das--0c2296fc1ae48a",
-      "category": "Brasil",
-      "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets - Agência Brasil",
-      "snippet": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWUNJcjc4dHg0RVRqSFQ2U1RqdkxRbGhsLXY2bC1LQ3dTaEFJOEl0M3Y4LU9uOGtJMU5ZTjJUdGpMdkpqb0xRaExCWnBXM2kxTXc1Q0hCeVpVeDhSNmVTRElQM1NnMVAzamEtYy1NMERlX3BuY0JYTmJEMWVqdUNQZzZJNXI4WVNwWmNfM2pVSkItUmp6ampxTjd6bEVxVHB4aFE1em44UG9lNkIxX2xRSUlhUXNuSm0zcm1GUjdn?oc=5",
-      "published": "2026-12-25T00:25:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
-      "summary": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets Agência Brasil",
       "summary_by": "descrição da fonte"
     }
   ],
