@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:05:45.323224+00:00",
+  "updated_at": "2026-12-29T02:59:30.672387+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,34 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "as-mudan-as-que-v-o-redesenhar-a-seguran-a-p-blica-no-b-01a60563caef7d",
+      "category": "Polícia",
+      "title": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 - VEJA",
+      "snippet": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 VEJA",
+      "source": "VEJA",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGNZRWxVSklCblRfa2EwMTA4bHVjUUZXLWlDQUYxckp1Qmdfa1pWc2hYdjQ1VWs1OEh5OUNVUnViemxNX3h1eWJoN1hSNExBV0NweDR0ZVhHb1pCaGxWRS1LUERtY1JlX0R4cHgtUTBQQXRZZE0zSUVjR1ZRVlh0anI0RmdOSkM5UlNNY3otMVRxb3EyQ2FkYk5STjhnMFFaeWF2WWtmWHYyZmV2S3IzNlVVaw?oc=5",
+      "published": "2026-12-29T01:52:50+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 VEJA",
+      "summary": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 VEJA",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "globe-soccer-awards-2026-mbapp-vence-pr-mio-de-melhor-d-936bd9478a9ab0",
+      "category": "Esportes",
+      "title": "Globe Soccer Awards 2026: Mbappé vence prêmio de melhor do mundo, e CR7 é homenageado - CNN Brasil",
+      "snippet": "Globe Soccer Awards 2026: Mbappé vence prêmio de melhor do mundo, e CR7 é homenageado CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZTV0NE00ZG1RRXc4QUNneHVsUzg5ME02NzBfeUx1ZHJtbEJXSUxnelFIc0pmdjl6N0pEclNTTmtLTVozaG94cDA2LTlIREpYVHA5aTlicHBZSjBwQXl2S3pTb1VQcVlNeGpWTDkxbXBubG1penE2eFk1TGJ1dzJGbG5rdFQ0M21qZDVRZC12Zmlndl9yMTROY3VWc21uck11VlkxOUVvc1FQWmEzUVBJWExvS1M2NXZGaS1WMl9tNzF2ZTgtZHNOS0Q0Uzg0eDlveDVuZVFXcVMwU1E5Zy02dEY1YzYwcHc?oc=5",
+      "published": "2026-12-28T18:35:16+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Globe Soccer Awards 2026: Mbappé vence prêmio de melhor do mundo, e CR7 é homenageado CNN Brasil",
+      "summary": "Globe Soccer Awards 2026: Mbappé vence prêmio de melhor do mundo, e CR7 é homenageado CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "principais-not-cias-do-mundo-na-tarde-de-hoje-28-tribun-8cdf2b65827204",
       "category": "Mundo",
@@ -55,6 +83,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "lai-chau-criando-avan-os-na-ci-ncia-tecnologia-inova-o--fc39ad0af0fc1d",
+      "category": "Tecnologia",
+      "title": "Lai Chau: Criando avanços na ciência, tecnologia, inovação e transformação digital. - Vietnam.vn",
+      "snippet": "Lai Chau: Criando avanços na ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSF9wX250dEphZm8yUXRpUlZ4RGEwMl9UalpFMWl3STVJMkNCN1BqTHVwSTZnc281VFFMS2oydWItRlNFQzZlS3JyRmFUbTVROEU4RHRwTWVUVVZmaEFVVjdXZDBhTEpCWlVWdmZ1blZYMFRCZ2V5bHlGRTNjNWx0YWNOeF9PN1E1aEd6TFFkaWNIWVhYR2djZ2tzZXJqZ0RkUkE0Y2E4T1dBenl0bVpn?oc=5",
+      "published": "2026-12-28T13:26:11+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Lai Chau: Criando avanços na ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary": "Lai Chau: Criando avanços na ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "brasil-condena-ataques-dos-eua-a-cuba-flagrante-viola-o-9f8e129d0a917f",
       "category": "Brasil",
       "title": "Brasil condena ataques dos EUA a Cuba: “flagrante violação” - Agência Brasil",
@@ -66,6 +108,34 @@
       "tone": "",
       "dek": "Brasil condena ataques dos EUA a Cuba: “flagrante violação” Agência Brasil",
       "summary": "Brasil condena ataques dos EUA a Cuba: “flagrante violação” Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "brasil-condena-ataque-dos-eua-a-cuba-e-manifesta-preocu-bed1f3a0910aac",
+      "category": "Brasil",
+      "title": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias da ofensiva de Trump - G1",
+      "snippet": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias da ofensiva de Trump G1 Resumão diário do JN: EUA atacam Cuba; Trump acusa a ilha de testar programa de armas; Brasil e outros países condenam bombardeio G1 O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina BBC",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOG5laTUwZXRGNHNnZkZLaV9EVjNKRTJ6alB2MVMtcjhLZFFITUlFbExzaVdBbmo0Tk5MRzJHUHVsdkNtYXF4RktDSjhwX3hiajJOSVJvaEtvZ0ZxdDVURW81dkdmTUtnOWFLZ3ZfcXNGVVdEVVI5RnVNOUhMc1JjenN6bHRYUG5CUU5KalFpbU1zdTllZnfSAaQBQVVfeXFMT1N6TFc4ZGl5eWdqQm1zS1VRMjVuT2pTS2I4dVNsVnRENnZvNW9hOEFLWGFLWkpzNllqdGZUR2hvbFFvbklpcGNfb1pxeS1ybmRMRF9MS3c3dkVrVnY1YkxHWVRnZlp0X3I0YVZRUFRyOVdQUXlIeFViYWlCeDVQR1dkTGFuVExZNWthLWRwaTlEbHZHVnFpQU5ma2NsRVd1MWxrZkc?oc=5",
+      "published": "2026-12-28T11:07:11+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias da ofensiva de Trump G1 Resumão diário do JN: EUA atacam Cuba; Trump acusa a ilha d",
+      "summary": "Brasil condena ataque dos EUA a Cuba e manifesta preocupação com consequências humanitárias da ofensiva de Trump G1 Resumão diário do JN: EUA atacam Cuba; Trump acusa a ilha de testar programa de armas; Brasil e outros países condenam bombardeio G1 O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina BBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "cidade-de-han-i-promovendo-o-desenvolvimento-da-ci-ncia-a5ab5a7b8c7355",
+      "category": "Tecnologia",
+      "title": "Cidade de Hanói: Promovendo o desenvolvimento da ciência, tecnologia, inovação e transformação digital. - Vietnam.vn",
+      "snippet": "Cidade de Hanói: Promovendo o desenvolvimento da ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcUNKRkM0R3BjOExYVnNqT1Qzc3AzWUNYOGtOZXVsSU50UU1HNmhZdTRacm5temkwbGNPUVNVV2gzRloxSWNFVlNqODZhVUZEQl82VktlcndTN2IyZzIwckdwblpnQnZNU1ZzVHNJeW5Qc0lPUkJULXEzdnd0M3Q2dnY2NkNTVC1Cb0NSM2ZsSFFlWHhzb2wxMENRVEE3aURmS29xY0pnTU1Mclg3?oc=5",
+      "published": "2026-12-28T10:33:45+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Cidade de Hanói: Promovendo o desenvolvimento da ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary": "Cidade de Hanói: Promovendo o desenvolvimento da ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
       "summary_by": "descrição da fonte"
     },
     {
@@ -237,6 +307,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "quang-ninh-um-marco-da-ci-ncia-tecnologia-e-inova-o-em--d49204efea8404",
+      "category": "Tecnologia",
+      "title": "Quang Ninh: Um marco da ciência, tecnologia e inovação em 2026 - Vietnam.vn",
+      "snippet": "Quang Ninh: Um marco da ciência, tecnologia e inovação em 2026 Vietnam.vn",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSjI5a3hwSTFSZ0dnSFlOTlprOVN4UU52T2xQbXd0Y2ZNSFl0blZaWVo3UXpyUXNUUFg2SGJqTHNkRTNJTllXU1lnQW9KLTFvOVhzT29zUDRBbWVJSFlEckJHMk5ncmJ6TGlXc1pDdTBVenJlbXIwTW94UHktUDd6azdPN3pvRXo0RmM4TTZaWnA0dWI5OFE?oc=5",
+      "published": "2026-12-27T15:52:06+00:00",
+      "image": "",
+      "tone": "purple",
+      "dek": "Quang Ninh: Um marco da ciência, tecnologia e inovação em 2026 Vietnam.vn",
+      "summary": "Quang Ninh: Um marco da ciência, tecnologia e inovação em 2026 Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "brasileir-o-perde-p-blico-pelo-2-ano-seguido-e-vira-9-n-1081eaa128f170",
       "category": "Esportes",
       "title": "Brasileirão perde público pelo 2º ano seguido e vira 9º no mundo - TV Sim Brasil",
@@ -290,20 +374,6 @@
       "tone": "teal",
       "dek": "Troyes x Rennes: jogo da Ligue 1 terá transmissão ao vivo e com imagens de Itatiaia e CNN Brasil Rádio Itatiaia",
       "summary": "Troyes x Rennes: jogo da Ligue 1 terá transmissão ao vivo e com imagens de Itatiaia e CNN Brasil Rádio Itatiaia",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "as-mudan-as-que-v-o-redesenhar-a-seguran-a-p-blica-no-b-01a60563caef7d",
-      "category": "Polícia",
-      "title": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 - VEJA",
-      "snippet": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 VEJA",
-      "source": "VEJA",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcGNZRWxVSklCblRfa2EwMTA4bHVjUUZXLWlDQUYxckp1Qmdfa1pWc2hYdjQ1VWs1OEh5OUNVUnViemxNX3h1eWJoN1hSNExBV0NweDR0ZVhHb1pCaGxWRS1LUERtY1JlX0R4cHgtUTBQQXRZZE0zSUVjR1ZRVlh0anI0RmdOSkM5UlNNY3otMVRxb3EyQ2FkYk5STjhnMFFaeWF2WWtmWHYyZmV2S3IzNlVVaw?oc=5",
-      "published": "2026-12-26T21:48:11+00:00",
-      "image": "",
-      "tone": "red",
-      "dek": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 VEJA",
-      "summary": "As mudanças que vão redesenhar a segurança pública no Brasil a partir de 2027 VEJA",
       "summary_by": "descrição da fonte"
     },
     {
@@ -514,62 +584,6 @@
       "tone": "purple",
       "dek": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. Vietnam.vn",
       "summary": "Dak Lak: Fazendo da ciência, da tecnologia e da transformação digital a força motriz do crescimento. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "efeitos-da-onda-de-calor-aumentam-m-dia-di-ria-de-consu-1baa2629724255",
-      "category": "Brasil",
-      "title": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro - G1",
-      "snippet": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM0NMYlFpSVlyYjQyNkN4dzVWc2RON2tRTjhBYUhQUTJQQVdjLUJqdUF6Vlcyc2tkeEFobHgxRDhhYlJhMWJsREc5R0ZQZXlrdWpWc0RJdUxjaEd4UldZQXpaTEFTR0dVUVk0SjgwSG91QUJYcUIyaVBVcXpOYkY1dHJjVllueGxkZmtJMEIzN2V1UlU3TmtxRFFBanFjMEhtX0NodzkzNlRBbVRQMXV4d1BLR1FBR0xWSlQzM0thTXlkR3diWl9CeHY2d2daRnpVaWxnOG9KSlc0ZE1oNjNoX0MxbFcydE04amJkZ2FMRnRxcXFnbU4yTE5R0gGIAkFVX3lxTE5lenpmclZwTUJoNkg4cnNleDAwZkVKNFQxT3d1VGh1RkktQklUQlpybDlaZldsVXY0RTNhNFp1RW5GSlRvUno1OFlGaFdyLURVQjY2b2NKUXBMNFJqa1c4MGdCUW5IQy0xQTBucE81bnpfYmNrLVl2RE9RLXptcHkzUThXZ2VtMkM3amluNHRQbFBjb0taTUVtcUEzOVNiaEJaV1BFeXpNTmpyNF9pSTZBV1Y4MlgzcC1JbmIxUFczY1gtXzZLSVJ5OWFEazlwTEh1QnZtb1lMTWYwT2ZGa3BRc2c3ZXRWWC1zanhvLXRwV1FjZUNTRE1MdzNJbW9oRExOWFk2aDhPeA?oc=5",
-      "published": "2026-12-25T23:52:59+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro G1",
-      "summary": "Efeitos da onda de calor aumentam média diária de consumidores que ficaram sem luz no Brasil em dezembro G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-envia-ajuda-humanit-ria-ao-paraguai-planalto-gov-eaa5605892976d",
-      "category": "Brasil",
-      "title": "Brasil envia ajuda humanitária ao Paraguai — Planalto - Governo Federal",
-      "snippet": "Brasil envia ajuda humanitária ao Paraguai — Planalto Governo Federal",
-      "source": "Governo Federal",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZm95MFEzNkN4bklWdUVxQmxJR0NXTmY5MHgxSk9paks2VFJRY29LZWNmME8yV0hZZEFqWkE3V0RzWUZLdVNmUXRIaEtjckV2dnJoaGFwSERKQmFmQWxDU1RYVVVuR2c2UEJoNWk2RmpKMlpqdVJwX0tyQzdtaTVHVklIaU9sUzg2SDFaWnJGaEZDdWk4SVoxN2ZydFpWZmFKazNnby1wV0w2TlpPOUl3eFYzN1o?oc=5",
-      "published": "2026-12-25T23:02:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil envia ajuda humanitária ao Paraguai — Planalto Governo Federal",
-      "summary": "Brasil envia ajuda humanitária ao Paraguai — Planalto Governo Federal",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "flamengo-o-clube-mais-valioso-do-brasil-em-2026-veja-ra-327ca5bdc7de88",
-      "category": "Esportes",
-      "title": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking - Jovem Pan",
-      "snippet": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking Jovem Pan",
-      "source": "Jovem Pan",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaHZDckRpMGtfd3A5clJKZGMtT3p5Q3I2X2xlaWdBRVdha2ppLWtBX3dtR3ctZllQZjNNNV9Cczd3MjdmeW5TRkpNV3piUHdOeE9kajl5YkM0bG9ydTU0N0w1OTJDV3JJdlFiZ1hoclNlRUFabDV2bEQxUE16b0Z3Z3lNbXk1VEgtajFWQU9Dd3RtNVVpMHQ2N2xpcFAxaTQzaEVTa2s0SQ?oc=5",
-      "published": "2026-12-25T22:06:36+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking Jovem Pan",
-      "summary": "Flamengo é o clube mais valioso do Brasil em 2026; veja ranking Jovem Pan",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "flamengo-lidera-ranking-de-clubes-mais-valiosos-do-bras-ca5f9627d2d32c",
-      "category": "Esportes",
-      "title": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja - UOL",
-      "snippet": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja UOL",
-      "source": "UOL",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTGUwc1EtR0xlQktTXzg5V2kwRmdNd1NTaVlvOXJXRFFZQ3ZSTjN5d3hub3k4Um9NeXQzeGlsMTR4MzdVdmNYelUyRk16eENUWXhzeC1pMTMyVjVTU0cxeDAzamR2dkJuXzZLa2JxWWNPNWVhbnhUWjdWMW5WeG9saXRkcVQtMzRVSzJmZS1KOS1uTE1MS1FVNHMteW5PVDk2RkN1X2g2aDQwQmFITWpUYzB3OEtaLWRrV3BlOXozdlFUTjYzbkM5WUprMlBhb2VZUi03OUZGMkwwOGUyQjB3?oc=5",
-      "published": "2026-12-25T19:34:26+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja UOL",
-      "summary": "Flamengo lidera ranking de clubes mais valiosos do Brasil em 2026; veja UOL",
       "summary_by": "descrição da fonte"
     }
   ],
