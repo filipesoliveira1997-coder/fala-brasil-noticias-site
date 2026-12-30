@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:14:46.830606+00:00",
+  "updated_at": "2026-12-30T02:43:33.073283+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,48 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "clima-extremo-coloca-brasil-em-alerta-com-falta-de-luz--f41f3c09a04732",
+      "category": "Brasil",
+      "title": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS - G1",
+      "snippet": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS G1",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2I3Qk5vb2dYNVp3NmdEaWVUbVM2SUVRaG9yaHJlb0VyN1F3a2sybTRMRkVseklVaU9DellxMDJBbG5lMEhGZktBQW1LUk9BZHZKdXlfUnB2UUR4cEY0eWpoNEg2ZTRQMHRxUFZPaHZYbS1LRGU3NXBuMGt4RnU3Y0x6ZUNWeEdEMy1sVVEtMS1rdFVIdFVN0gGmAUFVX3lxTE9WM0hZNVJYNlVjOV93dFN6cHJYYUZ2RVluNm9VTEdWdWY3d2NlQnpsNi13OTVWTmtkNTVNVkIycDBib1l5T2xoUE9MWlJHSnhSNGRSZ19aWUxUeVFvQWJtY1pxdlFxUU1fMnhWRktuR0c4RUJrdDl3dUVRbHByYmVsdHp2dldQTGg3c09kS1RGUTluS1gtT1BKTEZzOTRVbEZqa3Ffcmc?oc=5",
+      "published": "2026-12-30T00:08:14+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS G1",
+      "summary": "Clima extremo coloca Brasil em alerta com falta de luz, regiões sem água e cheias no RS G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "20-acontecimentos-que-impactaram-empresas-mercados-e-a--bc526095445fac",
+      "category": "Economia",
+      "title": "20 acontecimentos que impactaram empresas, mercados e a economia em 2026 - Times Brasil | CNBC",
+      "snippet": "20 acontecimentos que impactaram empresas, mercados e a economia em 2026 Times Brasil | CNBC",
+      "source": "Times Brasil | CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSUVsa1h6MzRyYjJSYVhmTjlUcnJkdXVVUkZHVWtsaGtwTHo3Z3laZmtsdUQ4VURZOENNVE1xSkc3YmxfTng4WDN0dnFzMEFMeTNON25Mb3A4T1Zkc0hqSjJPc1RpRC1PaU5tUXR0aG1VWVB1cjVZUEdSOVdaRTJicDVraWlDTFRfS2I2RlgwVE1JQUpWY2FONjZ0d3dPWWx0c2FacXZWYlI0TGNWaHdDcTFkSXdGNDAtWTZv?oc=5",
+      "published": "2026-12-29T23:00:00+00:00",
+      "image": "",
+      "tone": "gold",
+      "dek": "20 acontecimentos que impactaram empresas, mercados e a economia em 2026 Times Brasil | CNBC",
+      "summary": "20 acontecimentos que impactaram empresas, mercados e a economia em 2026 Times Brasil | CNBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "brasil-aciona-lei-da-reciprocidade-contra-uni-o-europei-2150e3ae05001d",
+      "category": "Brasil",
+      "title": "Brasil aciona Lei da Reciprocidade contra União Europeia - Agência Brasil",
+      "snippet": "Brasil aciona Lei da Reciprocidade contra União Europeia Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUFZ0VGlZanYzM0o3MVhDLWdvZlVsbFh6VDZsVWVYSVdEV0c4RHdFNTNHUExKbzVkal8xaFlNMFVsbnMzLXZ5QmV4eFRGd1lNSlVkZmVFamhPTnhnNklGRksxZUVLTkNmejNYU19HZGpGRjE5VWJxbGVmTW5mX21vLWJlU21NYndMX2IwUHd5UXlaLTVHN0w5V3dxd3gzSnFNS2lrMUFCeUJxeHR6ZUhzWlVlWEE?oc=5",
+      "published": "2026-12-29T22:58:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil aciona Lei da Reciprocidade contra União Europeia Agência Brasil",
+      "summary": "Brasil aciona Lei da Reciprocidade contra União Europeia Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "cantor-de-k-pop-enfrenta-press-o-para-cancelar-show-de--70be6597e19d04",
       "category": "Entretenimento",
@@ -97,6 +139,34 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "sele-o-brasileira-abre-2027-com-amistosos-contra-pol-ni-3b458f76f4b003",
+      "category": "Esportes",
+      "title": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia - Agência Brasil",
+      "snippet": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLV9vSnlTOTYtVG0wRHN5OUNpRm5KTGJCMmt4eHd3XzMxXzBOcGxwcFAwZG4tOXVvdmR1T0tHbHV0eEdoRklxNE9XQTlSZnloam1mWDZ6NlVDSDFQNm4xM082ejhGZ3VITks2aUo4RmZybW51UDE3SzBvOFhvLTZ1Zkszb2JiNmRubFNaNlktS0tqd0tqVDVIaUpmc3BYcExoenltXzI4WC1JWEUxeHRBXzJjMlh6QXBZVzdnazdPQ3hiZw?oc=5",
+      "published": "2026-12-29T17:34:00+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia Agência Brasil",
+      "summary": "Seleção brasileira abre 2027 com amistosos contra Polônia e Suécia Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "quem-o-brasil-enfrentar-nos-primeiros-amistosos-de-2027-b4e11c7e3c4b31",
+      "category": "Esportes",
+      "title": "Quem o Brasil enfrentará nos primeiros amistosos de 2027 - Jovem Pan",
+      "snippet": "Quem o Brasil enfrentará nos primeiros amistosos de 2027 Jovem Pan",
+      "source": "Jovem Pan",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYzdBLVRKbHh0eXFKWFhwenJsRzJ5b2publNVcmpRNVNZSy1SVTNYS2pqVEVDYTVUaTRJeW1MSXROSEFZQnc0dTVEdmwzQjdEQllEREo0UlZ4YlpGT2NUSGdxek9MMkE0MkVUQjRWY1RGV1VMdlhsSjJ4WkFDTDR4XzZhMHloamRUN0VrdHV4c2Jrb2lKS2JkMGtQZTZIY3pidzRJNXBfMXJaT0xIZkJrTXNQbE05eF9mNldUWQ?oc=5",
+      "published": "2026-12-29T16:40:26+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Quem o Brasil enfrentará nos primeiros amistosos de 2027 Jovem Pan",
+      "summary": "Quem o Brasil enfrentará nos primeiros amistosos de 2027 Jovem Pan",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "sele-es-da-europa-anuncia-amistoso-contra-o-brasil-em-m-02578aafc92228",
       "category": "Esportes",
       "title": "Seleções da Europa anuncia amistoso contra o Brasil em março de 2027 - CNN Brasil",
@@ -170,7 +240,7 @@
       "id": "brasil-calcula-riscos-de-san-es-dos-eua-enquanto-tenta--5ee275aef720a8",
       "category": "Brasil",
       "title": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba - CNN Brasil",
-      "snippet": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba CNN Brasil Na ONU, Brasil condena ataque a Cuba e chama argumento de Trump de ‘ficção’ ICL Notícias Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva BBC",
+      "snippet": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba CNN Brasil",
       "source": "CNN Brasil",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNemhaZks3YTBKS3VBT1QySUR6SXNOYkpFS0ZZcGV3VWVKZDFQblU2cl8tb0NYWUM3YUxEWUE1ZllKVVJtcjk1Q1JXSF94T2JLa1l4SllaazYyZWJkRVo0dWdZWk55T1c3MzI3V0J6TU9nN2FlRUhCZjVCQW94MHNKcFlndGZWWmwwN1hDdWl3OERPWTU4b085ajliTF9qX1RnOTBKZEZmN1NwQmVxNWlTaVVxRHNPWWNveW03RFpXX29PM21FaTJBMQ?oc=5",
       "published": "2026-12-29T10:17:59+00:00",
@@ -178,6 +248,20 @@
       "tone": "",
       "dek": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba CNN Brasil Na ONU, Brasil condena ataque a Cuba e chama argumento de Trump de ‘ficçã",
       "summary": "Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba CNN Brasil Na ONU, Brasil condena ataque a Cuba e chama argumento de Trump de ‘ficção’ ICL Notícias Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva BBC",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "ataque-a-cuba-brasil-r-ssia-china-e-fran-a-se-unem-para-31fc919e4e96e3",
+      "category": "Brasil",
+      "title": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva - BBC",
+      "snippet": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iaFhvenFNSDJnLVhrMGk3d0JMOHhXQW9ZLXNxTk82NUxydjdGVjMwVndUakgxUVVsaGFwTmllWG1Ddld2Sm1kekQ4WGZteXdPWEowVWl6S191VFdjN2c?oc=5",
+      "published": "2026-12-29T09:20:54+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva BBC",
+      "summary": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva BBC",
       "summary_by": "descrição da fonte"
     },
     {
@@ -262,6 +346,20 @@
       "tone": "",
       "dek": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina BBC Militante do MST conta como está Havana após ataque dos EUA Agência Brasil Brasil ",
       "summary": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina BBC Militante do MST conta como está Havana após ataque dos EUA Agência Brasil Brasil calcula riscos de sanções dos EUA enquanto tenta mobilizar ajuda humanitária a Cuba CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "brasil-m-xico-e-canad-se-unem-contra-a-o-de-trump-em-cu-59a6b81e8c6896",
+      "category": "Brasil",
+      "title": "Brasil, México e Canadá se unem contra ação de Trump em Cuba - ICL Notícias",
+      "snippet": "Brasil, México e Canadá se unem contra ação de Trump em Cuba ICL Notícias",
+      "source": "ICL Notícias",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUkNFWDZWeHVnOUNzLUdVY3VlVV9pOUo5dDB5NmRwM0R4LU5uRkQyNUZKVXNIcTRVdTJTRUt4cVZWYjBSYlJNN3N3THpkZGlRSlBrMlBZMXFfVENnLTZQbE1tUy10SWxLYVV4TVZqYWFDZW1uS01PMnhiNURIUlZXejZzVVlFTXFsNUYtaWxuRGU?oc=5",
+      "published": "2026-12-28T23:13:06+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil, México e Canadá se unem contra ação de Trump em Cuba ICL Notícias",
+      "summary": "Brasil, México e Canadá se unem contra ação de Trump em Cuba ICL Notícias",
       "summary_by": "descrição da fonte"
     },
     {
@@ -388,6 +486,20 @@
       "tone": "purple",
       "dek": "Lai Chau: Criando avanços na ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
       "summary": "Lai Chau: Criando avanços na ciência, tecnologia, inovação e transformação digital. Vietnam.vn",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "pioneira-i-1-prefeitura-do-brasil-a-instituir-pol-cia-m-9bb60348225af3",
+      "category": "Polícia",
+      "title": "Pioneira I 1ª Prefeitura do Brasil a instituir Polícia Municipal abre concurso para mais 75 vagas e reforça frota com SUVs de grande porte - Partido Liberal | PL 22",
+      "snippet": "Pioneira I 1ª Prefeitura do Brasil a instituir Polícia Municipal abre concurso para mais 75 vagas e reforça frota com SUVs de grande porte Partido Liberal | PL 22",
+      "source": "Partido Liberal | PL 22",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOXJkSnIxbjVtd2Y4dTdpd2tBWkFaRE9PeVE3WUhYLXNlM2ZzM3FaQnZFbEN4Vk1aWUo0UEcwb0ZLZXI0MlZpbV9yYmdGeHhzdjhTMlVGbTZvNTRxMWRtSnRKa1dhUkQtSmxSV25xMkJld01oamVJaktQVUJ4ZmFlTVhyM0d3T0UxUUx0anB2dmJfV3BuRE1KT2xpTHl6RUJGdXVmY2hRLWQ4TTFON2ZHcWJCMFc4cW9BVWN0ZVZVZmZPZmJfN1pBVXIxa3FkMVI1SzNhcVB5VHdwVG1SUHNUcGMxQU1ZYk90U242MzB0cEt6RmFsOVpKaGREaURKUQ?oc=5",
+      "published": "2026-12-28T13:17:39+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Pioneira I 1ª Prefeitura do Brasil a instituir Polícia Municipal abre concurso para mais 75 vagas e reforça frota com SUVs de grande porte Partido Liberal | PL 22",
+      "summary": "Pioneira I 1ª Prefeitura do Brasil a instituir Polícia Municipal abre concurso para mais 75 vagas e reforça frota com SUVs de grande porte Partido Liberal | PL 22",
       "summary_by": "descrição da fonte"
     },
     {
