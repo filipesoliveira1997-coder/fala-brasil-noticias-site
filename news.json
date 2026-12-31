@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:30:00.907422+00:00",
+  "updated_at": "2026-12-31T01:05:04.993514+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,48 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudic-22ed6d91ca173d",
+      "category": "Brasil",
+      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA - Agência Brasil",
+      "snippet": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUXF2R0lMVGc1bGFZV3dqZTY1R0dqVF9tRk5ZOFlKR3AxZG1wYWQwMkp6MTlxVENCWnlwWGhRZHE4Mnl6dFhZcWt1WERWOVFRWjcxTkRtNWhFS0VVLTg4eUU5Q3R6OEh6ckVvbXo2dmZCWEo1NWlsVnZwMEwyQ2tNd2Ria2tER0h6dXpLcVZ2Rnl5amFHNHBiVFlqWkV2blFmTkdtR2pIaFRUT0hlQVlUOXRBLUEwVG40UEE?oc=5",
+      "published": "2026-12-31T00:22:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA Agência Brasil",
+      "summary": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "pf-prepara-esquema-de-seguran-a-para-posse-de-lula-ag-n-0da0a1470d240a",
+      "category": "Brasil",
+      "title": "PF prepara esquema de segurança para posse de Lula - Agência Brasil",
+      "snippet": "PF prepara esquema de segurança para posse de Lula Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOFlsbzNzQjNaTkJRRmZmd0VTaVhmdUt3QnlGZWpTNks1WnZpWmVUVWwzNDhfOWp5bEdTaDhyU1llYUdTWjBlV2czUFp4SjNfaGNicF9ibUZ5MGcxM21iSllOTzhhb0NDbTl2dEJBOS16bTlCdkpjUjN0OEdDREdzcldVOUlGaFpQRHBva0t1aVhCeFdQSzkyMG1vVFJ3bXZmMlVkUEU4NjFpa2s?oc=5",
+      "published": "2026-12-30T23:44:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "PF prepara esquema de segurança para posse de Lula Agência Brasil",
+      "summary": "PF prepara esquema de segurança para posse de Lula Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "sancionada-lei-que-cria-cota-nacional-nos-streamings-ag-954ab218c0ad82",
+      "category": "Brasil",
+      "title": "Sancionada lei que cria cota nacional nos streamings - Agência Brasil",
+      "snippet": "Sancionada lei que cria cota nacional nos streamings Agência Brasil",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSXpCalY5WTlVbWRKV3ZBRVV5ZC12NlU5SVR6ZEpUV3lRNzhkQXNVRHRjdXRMS0VfOVZ3T0d2RFFCMVVNc0kzRG5Qd3lnaVlrSmhwZEpPNk5xOU9Dd1NONDl4VWhRenpYeDRfQjJ5NjJsaEY1WHllRFZfUTlnblJTNFJyT1NaWi1oV3hsdnE0LWg0dTJUbTFua1ZPazF3a3BjZ3RDckg0cFFhRHFuMVE?oc=5",
+      "published": "2026-12-30T23:19:00+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Sancionada lei que cria cota nacional nos streamings Agência Brasil",
+      "summary": "Sancionada lei que cria cota nacional nos streamings Agência Brasil",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "bras-lia-se-prepara-para-a-posse-de-lula-4-tv-brasil-28de579b633779",
       "category": "Brasil",
@@ -27,6 +69,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "botafogo-anuncia-contrata-o-do-volante-jair-ex-vasco-cn-f3deb34639cd81",
+      "category": "Esportes",
+      "title": "Botafogo anuncia contratação do volante Jair, ex-Vasco - CNN Brasil",
+      "snippet": "Botafogo anuncia contratação do volante Jair, ex-Vasco CNN Brasil",
+      "source": "CNN Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS0FhOF9QWXRQZFR6MFZYQ2NuMmlnUWVNWk14M0ZIbW1RVERUNGpOdGJQTmNBc0djbzFacEZ5b3dUSng4eU1aRkg0aW9TU2l5Rl9mb2M5M2NUbXdBWDR2aWRrR2NPNGhzdlV5dXFiZjczZWd2MVRyLTlsX3VPQzhlcGE2THVtbFZQNWRsbUZYLW5jblFkZ2NOUkVOLVdxNENnamR5dGVrSEd3MWp2bVE?oc=5",
+      "published": "2026-12-30T20:45:05+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Botafogo anuncia contratação do volante Jair, ex-Vasco CNN Brasil",
+      "summary": "Botafogo anuncia contratação do volante Jair, ex-Vasco CNN Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "brasil-bate-recorde-de-receita-na-exporta-o-de-pimenta--a25d1a3b6c3fec",
       "category": "Brasil",
       "title": "Brasil bate recorde de receita na exportação de pimenta-do-reino com diversificação dos mercados compradores - Notícias Agrícolas",
@@ -38,6 +94,20 @@
       "tone": "",
       "dek": "Brasil bate recorde de receita na exportação de pimenta-do-reino com diversificação dos mercados compradores Notícias Agrícolas",
       "summary": "Brasil bate recorde de receita na exportação de pimenta-do-reino com diversificação dos mercados compradores Notícias Agrícolas",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "como-marco-rubio-filho-de-imigrantes-cubanos-influi-na--da9688992d61e4",
+      "category": "Brasil",
+      "title": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina - BBC",
+      "snippet": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HOFNPRy1HZzBHVDJMUnBpd3pVS19lNHV3TlYyY0gyMmxVTFQwUkozQ2w4SU1OdW92bFJfVWViaXVmd2Z4MTFwb1JUN1FLNHJBUG95THdOeHAybXdLSDkxVERUb9IBaEFVX3lxTE5QemNmRHc1THAwSXJSM2Z0MU9PZFFtNXMtYjFXSFN0cDZERDNxeTNpYlY3WmwwRmltQXdKZGlGdGJIWVRoRVJLU0RWRGhEeXMwZGlTb3EwSGNDQjRaTk1hX0RIOVhYNW9u?oc=5",
+      "published": "2026-12-30T18:09:17+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina BBC",
+      "summary": "Como Marco Rubio, filho de imigrantes cubanos, influi na política 'linha dura' de Trump para a América Latina BBC",
       "summary_by": "descrição da fonte"
     },
     {
@@ -781,77 +851,9 @@
       "dek": "Promover o desenvolvimento da ciência, tecnologia, inovação e transformação digital, construindo uma Hanói moderna e globalmente conectada. Vietnam.vn",
       "summary": "Promover o desenvolvimento da ciência, tecnologia, inovação e transformação digital, construindo uma Hanói moderna e globalmente conectada. Vietnam.vn",
       "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "problema-est-nos-r-tulos-analisa-guto-ferreira-sobre-t--0dfcf1a8cd019a",
-      "category": "Esportes",
-      "title": "\"Problema está nos rótulos\", analisa Guto Ferreira sobre técnicos estrangeiros no Brasil - CNN Brasil",
-      "snippet": "\"Problema está nos rótulos\", analisa Guto Ferreira sobre técnicos estrangeiros no Brasil CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZE9fc19wR3Q3WUpETXJXcVo3bWFKanRqbXlBOG5QZ3lOVEdqamxsTWFsN3BheG9meFB4SmZsenlia3hIaUlCWWhmOWJfOTFaTGZMQmppVF9ncnJzZlBidGF3aWk4NkJsbUJkMVQ2M25rLVhnb2hPN3VIZm1IQUp5MFdWT0F2Tk5tUE9jci1lWFJqb1docXlNTkJsbDZHSnljaVFzWjRyUTZuOEZNU3dIejNZdFJEOHZ3emcxaHlnMTBqZzdjUkh4ZnFmX0Y?oc=5",
-      "published": "2026-12-28T07:00:38+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "\"Problema está nos rótulos\", analisa Guto Ferreira sobre técnicos estrangeiros no Brasil CNN Brasil",
-      "summary": "\"Problema está nos rótulos\", analisa Guto Ferreira sobre técnicos estrangeiros no Brasil CNN Brasil",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "o-mpeto-para-o-desenvolvimento-cient-fico-e-tecnol-gico-53513a51557fb2",
-      "category": "Tecnologia",
-      "title": "\"O ímpeto para o desenvolvimento científico e tecnológico de Hanói - Parte 1: Criando impulso e alcançando avanços\" - Vietnam.vn",
-      "snippet": "\"O ímpeto para o desenvolvimento científico e tecnológico de Hanói - Parte 1: Criando impulso e alcançando avanços\" Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa0R4cVotS3RLM1NYeWd2MnczdmxOUV93cklPUXZDTmRwaHlGZDh0Sm1NWUFWRUpkTG9OeU5OYXVEUmlMWmN2WjI1eTJrUmRxYkdOZ3Y1ZmdSeERpR2RxbXBiSkE5U280VXQ2aUpSOWJmb2xjTVMxeE5lMFg2aVo0ZGUyc3lBdEk?oc=5",
-      "published": "2026-12-28T03:56:20+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "\"O ímpeto para o desenvolvimento científico e tecnológico de Hanói - Parte 1: Criando impulso e alcançando avanços\" Vietnam.vn",
-      "summary": "\"O ímpeto para o desenvolvimento científico e tecnológico de Hanói - Parte 1: Criando impulso e alcançando avanços\" Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-deve-ter-nova-onda-de-calor-j-na-primeira-quinze-ae9f85fc959ac6",
-      "category": "Brasil",
-      "title": "Brasil deve ter nova onda de calor já na primeira quinzena de janeiro; entenda por que elas estão mais frequentes - G1",
-      "snippet": "Brasil deve ter nova onda de calor já na primeira quinzena de janeiro; entenda por que elas estão mais frequentes G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcjgxdkVBQ3A3T1pTcTd1bjQ4MWE1b0NaX3o1cEZ0RnBDRUtzMmY0dXFYbUdYblo0dGVNY0VCc0hGZU93d0hCdjV4TEx0YjNOaTFjRkRlOHlyaG16RGZ4OUdBZEh4dU91MDdyM2xfN1pOZXpnUWJ4UWszdTJNRzVVRG1MTUlHZ3I1UEo4SkFKZ1YtNWRyekdrSFQtVnNoSEdxV0VSVjV0WnJBcUxGdGR0WWpRamluRThTZF9JcG9PYm9GMm94WG54YjYxLVltMW1ZdUttSEdvNEJVcGk5Qkd3bVh1amQtT0g4a3ZKWDl2elkxdkt0QUR5c1gzOTJtU1JfUkHSAZACQVVfeXFMT2FfcVdWc1hmQ0xha1QyV1BfdVFCUnA4U0xJWU5tWk8tZ1JaOVZNZ280eEozYTBicl91RzQ4M1hlUkg0LUlNQ0NNclNDSkpaaHRXWGgxTThSRldmT3NMM2ZaemlZS3ZtYXR0WHp4LXI1RU1jSlNDamZ2YUpWNGdJYW5neDRLb3NTbThCWmtHd1VCajdUU25jR0R2M01TNUg2Y0tEM1loeUphVUVIZlB6RzVRMjd6cGlwREJtSnFYek9odUN3MWEtOXo2T1Z4dmdxZ1NSMnc4OV9xSXJvR1JVRDFjelNqLWpSMTNoZW9UWnhqOGx5WDV4Z2xGYmxacjBIZ1lYbWFyMnV6RTBGWVFST1k?oc=5",
-      "published": "2026-12-28T03:01:00+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil deve ter nova onda de calor já na primeira quinzena de janeiro; entenda por que elas estão mais frequentes G1",
-      "summary": "Brasil deve ter nova onda de calor já na primeira quinzena de janeiro; entenda por que elas estão mais frequentes G1",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "brasil-tem-reas-mais-quentes-que-partes-do-saara-calor--5324b660d9bb2f",
-      "category": "Brasil",
-      "title": "Brasil tem áreas mais quentes que partes do Saara: calor pode afetar lavouras e gado leiteiro - MilkPoint",
-      "snippet": "Brasil tem áreas mais quentes que partes do Saara: calor pode afetar lavouras e gado leiteiro MilkPoint",
-      "source": "MilkPoint",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaFRpc29GeVg3aUxXUlFDcUl1bXZqTnROY25nV2E4c05fR0FqRzRSdnlaalVES3NBWWFwdEV3a3B1bmZjbXh1cnJ1TUpNaTlIUDhzLVptNURKM1o5OW92WUVwNGhCZGZtZGVseEs0UWVvZzQybW5EcHNWZS02WnBBQzFoekZzVWtPaUJHTHltckxlVWF5SmlaR3otaUl6Tml3ZUM4ZXNuNlpWckZpTllhbkdEUzIxa3d4dHJyTmcyMEFFMHR6UzdyY1ZEUkNERlk0c2tVWF96VHFlUEpvZEVEbFQ5T3F1MXhnRVlnOQ?oc=5",
-      "published": "2026-12-28T00:32:07+00:00",
-      "image": "",
-      "tone": "",
-      "dek": "Brasil tem áreas mais quentes que partes do Saara: calor pode afetar lavouras e gado leiteiro MilkPoint",
-      "summary": "Brasil tem áreas mais quentes que partes do Saara: calor pode afetar lavouras e gado leiteiro MilkPoint",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "guto-ferreira-compara-remo-ao-vila-nova-e-dispara-fomos-2fcf2f3b1e0e29",
-      "category": "Esportes",
-      "title": "Guto Ferreira compara Remo ao Vila Nova e dispara: \"Fomos respeitados\" - CNN Brasil",
-      "snippet": "Guto Ferreira compara Remo ao Vila Nova e dispara: \"Fomos respeitados\" CNN Brasil",
-      "source": "CNN Brasil",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb0JHbmFIWks1S24yem9CUHNhQ1pDbjkxdXEwQlljVTdOS0hxNE1IbVgxNHRYSGFUZmRIOFlpQ1k0RGFYNjlOZ0QzR0JNT3l5ZHR5bHV2ekpuMEduZVo1Z3E1X3FNLVNIWkdBc09VS0JYWUF6dUdKODYxaDFYY1B0aHpwbThIelpoV2IzZTMtZ1FqRGhNX1ZOZjF2T2E2eS1kMXFtTXVEcGRqUkhJWVdKa1BKRDM?oc=5",
-      "published": "2026-12-28T00:15:32+00:00",
-      "image": "",
-      "tone": "teal",
-      "dek": "Guto Ferreira compara Remo ao Vila Nova e dispara: \"Fomos respeitados\" CNN Brasil",
-      "summary": "Guto Ferreira compara Remo ao Vila Nova e dispara: \"Fomos respeitados\" CNN Brasil",
-      "summary_by": "descrição da fonte"
     }
   ],
-  "feed_warnings": []
+  "feed_warnings": [
+    "Saúde e bem-estar: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=sa%C3%BAde+ci%C3%AAncia+bem+estar+Brasil&hl=pt-BR&gl=BR&ceid=BR%3Apt-419"
+  ]
 }
