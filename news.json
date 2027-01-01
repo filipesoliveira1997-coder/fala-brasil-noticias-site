@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:39:09.750855+00:00",
+  "updated_at": "2027-01-01T06:59:22.579888+00:00",
   "timezone": "UTC",
   "categories": [
     "Brasil",
@@ -12,6 +12,48 @@
     "Saúde e bem-estar"
   ],
   "articles": [
+    {
+      "id": "calend-rio-do-futebol-brasileiro-2027-come-a-a-rodar-tv-6ba8793b87db8b",
+      "category": "Esportes",
+      "title": "Calendário do futebol brasileiro 2027 começa a rodar - TV Sim Brasil",
+      "snippet": "Calendário do futebol brasileiro 2027 começa a rodar TV Sim Brasil",
+      "source": "TV Sim Brasil",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcGZNSGRRVW9FaEpsZ19POTEyNEFBTk9RcF91Rk56Q2E0eEhJRHVlTGxBSmt1cE54emh3aUljbVNRaEx5VE41RU9kNUppWHBEbkdjSGxkTUZ4dnlWNmpfdlJjQkdYSktQLTdfYWZuS1kxY2VvN1g0aXlRYWpHcnVmbEJoYmRzaV8tVTgycjBHUXBaZzRVNlB2Ni13dlFlcTZ1SUpVRUJVZFEzcEdQX1E?oc=5",
+      "published": "2027-01-01T06:18:02+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Calendário do futebol brasileiro 2027 começa a rodar TV Sim Brasil",
+      "summary": "Calendário do futebol brasileiro 2027 começa a rodar TV Sim Brasil",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "calend-rio-esportivo-2027-brasil-no-centro-do-mundo-com-2346259665e483",
+      "category": "Esportes",
+      "title": "Calendário Esportivo 2027: Brasil no centro do mundo com Copa Feminina e futebol sem pausas desde janeiro - GF Esporte",
+      "snippet": "Calendário Esportivo 2027: Brasil no centro do mundo com Copa Feminina e futebol sem pausas desde janeiro GF Esporte",
+      "source": "GF Esporte",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNGoydDJFakhLVUppLVNEcHpweUJwMkVWVTNjZjFrWXVpdERkd0xYRkRvV2Job0dlcHpLT1lreWtPbDJiZlE4VTFhTDJTWEpPS214TkpDSFpRamZxak5ObDNRWWxMNTZmQ2Z1aG9WRjlnRl9yMHpBRW9GRk5GeFhVbFBCWkRBcXRrQTFDWUFBbFk4SXg0NEEyRmJRRG9vMG9FcjFrYUlfcjhSOG1nenlRRUNKOWNvbWgwN0tjdlhvb29UMERWSkQ5M3dYUllmeHZfZFlBb2ZKOXZKeVE0d042eVc3RTd5Q3pEQkpibDY1d2hXR3RKN1pIWQ?oc=5",
+      "published": "2026-12-31T22:11:21+00:00",
+      "image": "",
+      "tone": "teal",
+      "dek": "Calendário Esportivo 2027: Brasil no centro do mundo com Copa Feminina e futebol sem pausas desde janeiro GF Esporte",
+      "summary": "Calendário Esportivo 2027: Brasil no centro do mundo com Copa Feminina e futebol sem pausas desde janeiro GF Esporte",
+      "summary_by": "descrição da fonte"
+    },
+    {
+      "id": "eduardo-boigues-entra-para-a-lista-dos-melhores-delegad-459a4ad1a0f6ed",
+      "category": "Polícia",
+      "title": "Eduardo Boigues entra para a Lista dos Melhores Delegados de Polícia do Brasil! Censo 2026 - Portal Nacional dos Delegados",
+      "snippet": "Eduardo Boigues entra para a Lista dos Melhores Delegados de Polícia do Brasil! Censo 2026 Portal Nacional dos Delegados",
+      "source": "Portal Nacional dos Delegados",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1FJYWFSbHlwd0pELUxQLWpHMzd3elBXdDIzb2ZfdEdiV25MSjVyNEtSN2h5S2xlTW03NnI3RmhUdmpoRkdmQ0FtcnpraFNwVEgyY3JSdnVUMTlBelpjczI1Rjlmamlhbnh0RE5MMzVVdEc1OHZVdFRPNkw2MmtDSXJZMVdnZ0Z2TUNJbUhBRnBDQkxwT2x0S3dOSmd1NGgwR0Zvdk5lVzFQWkhOQUR6ckpueUl5dTlqMXdUOHlubDlmUQ?oc=5",
+      "published": "2026-12-31T20:19:19+00:00",
+      "image": "",
+      "tone": "red",
+      "dek": "Eduardo Boigues entra para a Lista dos Melhores Delegados de Polícia do Brasil! Censo 2026 Portal Nacional dos Delegados",
+      "summary": "Eduardo Boigues entra para a Lista dos Melhores Delegados de Polícia do Brasil! Censo 2026 Portal Nacional dos Delegados",
+      "summary_by": "descrição da fonte"
+    },
     {
       "id": "principais-not-cias-do-mundo-na-tarde-de-hoje-31-tribun-9e03f9ce197fd1",
       "category": "Mundo",
@@ -111,6 +153,20 @@
       "summary_by": "descrição da fonte"
     },
     {
+      "id": "ano-novo-2027-veja-fotos-e-v-deos-das-festas-de-r-veill-939f6b83c86410",
+      "category": "Brasil",
+      "title": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo Brasil e mundo - G1",
+      "snippet": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo Brasil e mundo G1",
+      "source": "G1",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVmZpaWZ5d0RXQ1FWeU52Y3NFS1JEYlpWUUd5RmRaX0hTRFRENEVkNDhWdWJtS0ZERHA1bEk1VlB2ZEtBcDF0LXlrSGlYWGJCRXpYVldDZVdNUy1EOUhtNTgweUxqZGZZZzFKZFlRNzA3ekVqUzhwVzFGbkhEeEU0YzBiXzBkQlXSAZYBQVVfeXFMT2NxWEljV2QteE1oU1VHQW5wSjlqbFhBUWF5VjlyalFaaXBfa1hrNmlrSmFDWW9YWDRTTjNuLWxKN3NTV2Y4cHhONnl5RER1N0cwWXJsQkFIZlR0Q3lWMGItOU9GeGRpVFFqME5wdHlTMTVHZWFsenZZYVlwQmdvOEpsS0VpOUNtRmUtazhBaDg2VVVoN0x3?oc=5",
+      "published": "2026-12-31T13:06:50+00:00",
+      "image": "",
+      "tone": "",
+      "dek": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo Brasil e mundo G1",
+      "summary": "Ano Novo 2027: veja FOTOS e VÍDEOS das festas de réveillon pelo Brasil e mundo G1",
+      "summary_by": "descrição da fonte"
+    },
+    {
       "id": "reforma-tribut-ria-brasil-instala-comit-que-vai-unifica-9d70815292e164",
       "category": "Brasil",
       "title": "Reforma Tributária: Brasil instala comitê que vai unificar a interpretação dos novos tributos em todo o país - Governo Federal",
@@ -131,7 +187,7 @@
       "snippet": "Brasil nunca comprou tantos carros elétricos como em 2026 InsideEVs Brasil",
       "source": "InsideEVs Brasil",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX0ItUFFKTDh2TkVtVUJVaHQxUllfcTFQal9vVll0VUNGOE04U3NtS3VYUVFfUlpydG1MbUgtTEFxSklESmNIcEd5ekVYeVFkYWNYVy0tTTFFeldVb0FhYzltZU5yMGh2WTJEdm1ORkpTc3hQRkdKdWJQek1BTFhLZEUxZTZBN2ZUbHA5OA?oc=5",
-      "published": "2026-12-31T11:02:40+00:00",
+      "published": "2026-12-31T11:00:00+00:00",
       "image": "",
       "tone": "",
       "dek": "Brasil nunca comprou tantos carros elétricos como em 2026 InsideEVs Brasil",
@@ -780,48 +836,6 @@
       "tone": "teal",
       "dek": "Copa do Mundo 2027: Brasil entra em ano chave para o desenvolvimento do futebol feminino Estadão",
       "summary": "Copa do Mundo 2027: Brasil entra em ano chave para o desenvolvimento do futebol feminino Estadão",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "8-eventos-chave-em-ci-ncia-tecnologia-inova-o-e-transfo-57d4bae195e243",
-      "category": "Tecnologia",
-      "title": "8 eventos-chave em ciência, tecnologia, inovação e transformação digital em 2026 - Vietnam.vn",
-      "snippet": "8 eventos-chave em ciência, tecnologia, inovação e transformação digital em 2026 Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNU3lzNmVwU3V3LUVwTEVtMWhFMC1BLXRLOWp1MHNGejQ4SXZIT2dNbF80MDd5X19SWF9VX1BzUm1CdWZOTWFCaVE5TEc1QVdhZWVqUVRycDFYeUFGd0c0Y183N25ydkpGZEd1SUFfX2VjdUlxcEJ6OVhYV2JOQ3ctSW1qVnhYY3VxUFg4UXhmbzNrZzdWSEhzN0tiMHktaG5ndnhjajk5cDcwY2g5bjNj?oc=5",
-      "published": "2026-12-29T05:15:20+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "8 eventos-chave em ciência, tecnologia, inovação e transformação digital em 2026 Vietnam.vn",
-      "summary": "8 eventos-chave em ciência, tecnologia, inovação e transformação digital em 2026 Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "promover-a-coopera-o-em-ci-ncia-tecnologia-e-inova-o-no-4bf7625bb653b9",
-      "category": "Tecnologia",
-      "title": "Promover a cooperação em ciência, tecnologia e inovação no âmbito da APEC 2027. - Vietnam.vn",
-      "snippet": "Promover a cooperação em ciência, tecnologia e inovação no âmbito da APEC 2027. Vietnam.vn",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2VpejM5cHNWTDBzWWtkYWVyQ1NibHloTDdHaFpYa0VXbi1ZRzJRbWNVbkRWQkljdHB6SDNIa3hjOTZpTjIyYURqX1Nwbzg4TlFMVTBxcDRvYjRoNGxFSC1pZlYtZ21zQlJ2MUp1UGx1WmxlZER6TkJFMjYxNmxEdjJJSkptYmlZQ3dxenZCZDBEQW1mLW1oX25jcGF2Vm5EQnFvY0pfNFA1cWc?oc=5",
-      "published": "2026-12-29T05:04:16+00:00",
-      "image": "",
-      "tone": "purple",
-      "dek": "Promover a cooperação em ciência, tecnologia e inovação no âmbito da APEC 2027. Vietnam.vn",
-      "summary": "Promover a cooperação em ciência, tecnologia e inovação no âmbito da APEC 2027. Vietnam.vn",
-      "summary_by": "descrição da fonte"
-    },
-    {
-      "id": "ilegal-e-irrespons-vel-trump-fora-da-lei-imprensa-inter-de9e6262177671",
-      "category": "Mundo",
-      "title": "'Ilegal e irresponsável', 'Trump fora da lei': imprensa internacional repercute ataque a Cuba - G1",
-      "snippet": "'Ilegal e irresponsável', 'Trump fora da lei': imprensa internacional repercute ataque a Cuba G1",
-      "source": "G1",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQc256dTNOWU9UUGxUUVU1ajJPbWZZSmFqWjFvWkVWem9TbF85SUxlNnBVTTBGZGVpRmZsUW00X1c5a3JMel9Zc2pKYTRnMnQ0bDh3N0FIOER4akcxOGVucExORTVDTjR5YUY0SjJOR0tMUk80bXFWdmRvYmpZM2RxTnA3a1VzX2EtTjN1cVRCUU5JR2dTRF95S2t5RUJJNW9ka20tWnl5aEYzNjBLdXptNGtub3NSWTZGbGk3aU1LSzdraHVGMzU2OXV6d2kxZ0JJczRhcWV30gHkAUFVX3lxTE1obzNDeWxrZTFyMFBDX291YmlJVlg2MFRhN01jVXpYZmhwNVBLM29ZM29hZTZpelhQS3JwTXRXdlgxb3hCQk1ySFFnUjhCc2JlRXphMlpXeEVuYVBXdTNrYXJJZ2JKRkh3ZThjWE1UMW16UndpQTg4ejVWLUFyYlh2eU8zQ0szeTZ6VEttcEhPZkZjZ0phZnp6RVhSQ3NKZFpldXowaXpZMjJMTU5NOTAyTWxRMXZ2bzdHV1NIRk9uOHBvOUZUYWh6b3VwMHhDemExQl8yWkJ0SUg0UWpkX2RiLVg5ag?oc=5",
-      "published": "2026-12-29T03:00:00+00:00",
-      "image": "",
-      "tone": "blue",
-      "dek": "'Ilegal e irresponsável', 'Trump fora da lei': imprensa internacional repercute ataque a Cuba G1",
-      "summary": "'Ilegal e irresponsável', 'Trump fora da lei': imprensa internacional repercute ataque a Cuba G1",
       "summary_by": "descrição da fonte"
     }
   ],
